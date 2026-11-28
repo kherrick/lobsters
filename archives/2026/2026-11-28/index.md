@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
+* [2026-11-28, 19:57:07](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit) - [Memory Tagging Extension (MTE) exploit mitigation for Mastodon](https://yawn.net/blog/mte-for-mastodon/)
 * [2026-11-28, 19:03:30](https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing) - [ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers](https://orcaresist.org/index.html)
 * [2026-11-28, 18:53:02](https://lobste.rs/s/lxwds4/rotating_bios_matrix) - [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)
 * [2026-11-28, 17:56:39](https://lobste.rs/s/vvfww6/subset_park_shorthands) - [Subset Park: Shorthands](https://blog.zdsmith.com/series/shorthands.html)
