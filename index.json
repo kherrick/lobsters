@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-28, 20:50:35",
+      "https://lobste.rs/s/vx6ovd/native_regions_borrow_checked"
+    ],
+    [
+      "Native regions: a borrow-checked sublanguage inside Clojure",
+      "https://yogthos.net/posts/2026-11-28-native-regions.html"
+    ]
+  ],
+  [
+    [
       "2026-11-28, 19:57:07",
       "https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit"
     ],
@@ -227,16 +237,6 @@
     [
       "Tiny Hat: a new Linux distro dedicated to retro gamedev",
       "https://roboticoverlords.org/tinyhat"
-    ]
-  ],
-  [
-    [
-      "2026-11-27, 01:50:42",
-      "https://lobste.rs/s/xsjwvi/ai_made_self_hosting_fun_again"
-    ],
-    [
-      "AI made self-hosting fun again",
-      "https://janlukas.blog/posts/ai-self-hosting"
     ]
   ],
   [
