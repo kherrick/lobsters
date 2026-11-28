@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-28, 21:55:08](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports) - [Knuth: Moratorium on Bug Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 20:50:35](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked) - [Native regions: a borrow-checked sublanguage inside Clojure](https://yogthos.net/posts/2026-11-28-native-regions.html)
 * [2026-11-28, 19:57:07](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit) - [Memory Tagging Extension (MTE) exploit mitigation for Mastodon](https://yawn.net/blog/mte-for-mastodon/)
 * [2026-11-28, 19:03:30](https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing) - [ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers](https://orcaresist.org/index.html)
@@ -14,7 +15,6 @@
 * [2026-11-28, 09:41:52](https://lobste.rs/s/82zm3l/let_me_give_you_worms) - [Let me Give You Worms](https://untested.sonnet.io/notes/let-me-give-you-worms/)
 * [2026-11-28, 09:19:47](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 * [2026-11-28, 00:12:53](https://lobste.rs/s/ulfg29/fastlanes_next_gen_file_format) - [FastLanes: Next-gen File Format](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
-* [2026-11-28, 00:12:41](https://lobste.rs/s/wkljma/best_class_ios_app_book_series) - [A Best-in-Class iOS App: The Book Series](https://www.bestinclassiosapp.com/)
 * [2026-11-27, 20:24:04](https://lobste.rs/s/kikmfz/x86_is_octal_machine) - [x86 is an octal machine](https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da)
 * [2026-11-27, 20:01:50](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive) - [Why optimistic updates are corrosive](https://datastar-instant-intent.ndyg.cross.stream/corrosive/)
 * [2026-11-27, 18:16:09](https://lobste.rs/s/d0phlt/objections_php_application_being) - [Objections to .php application being published on ICANN site](https://pub.roddie.digital/3n3aavxi6hc2g)
