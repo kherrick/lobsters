@@ -191,16 +191,6 @@
   ],
   [
     [
-      "2026-11-27, 07:00:03",
-      "https://lobste.rs/s/lmxpfo/curb_impacts_ai_on_programming_maintain"
-    ],
-    [
-      "Curb impacts of AI on programming to maintain EU sovereignty",
-      "https://www.draketo.de/software/curb-ai-impact"
-    ]
-  ],
-  [
-    [
       "2026-11-27, 01:50:42",
       "https://lobste.rs/s/xsjwvi/ai_made_self_hosting_fun_again"
     ],
@@ -237,6 +227,16 @@
     [
       "Garage v2.6.0 released with web admin, v1.x EoL & other news",
       "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/"
+    ]
+  ],
+  [
+    [
+      "2026-11-26, 11:51:23",
+      "https://lobste.rs/s/wpylec/defense_lock_poisoning_rust_2025"
+    ],
+    [
+      "In defense of lock poisoning in Rust (2025)",
+      "https://sunshowers.io/posts/on-poisoning/"
     ]
   ],
   [
