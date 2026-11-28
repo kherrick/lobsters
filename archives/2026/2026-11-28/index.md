@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
+* [2026-11-28, 17:56:39](https://lobste.rs/s/vvfww6/subset_park_shorthands) - [Subset Park: Shorthands](https://blog.zdsmith.com/series/shorthands.html)
 * [2026-11-28, 17:28:16](https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc) - [Odin's #soa Compared With ISPC](https://odin-lang.org/news/soa-and-ispc/)
 * [2026-11-28, 16:56:16](https://lobste.rs/s/m2jlyn/claude_code_sabotage) - [Claude Code sabotage](https://xinyadu.github.io/blog/claude-code-sabotage.html)
 * [2026-11-28, 16:00:29](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt) - [Spotify September Outage: What we learnt](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt)
