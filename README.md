@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 * [2026-11-28, 14:55:12](https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite) - [Classic Shift Ciphers with lens and finite-typelits](https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html)
 * [2026-11-28, 14:14:55](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent) - [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
 * [2026-11-28, 12:58:50](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl) - [A story about Minecraft, Bukkit, and the GPL](https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/)
@@ -18,7 +19,6 @@
 * [2026-11-27, 16:09:11](https://lobste.rs/s/u746hs/state_allocators_2026_finally) - [The State of Allocators in 2026 - Finally Stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 * [2026-11-27, 13:23:08](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend)
 * [2026-11-27, 13:05:30](https://lobste.rs/s/tgihkm/exception_best_practices) - [Exception Best Practices](https://www.well-typed.com/blog/2026/11/exception-best-practices/)
-* [2026-11-27, 12:22:52](https://lobste.rs/s/twxtcq/overview_go_s_tooling_version_2) - [An Overview of Go's Tooling: Version 2](https://www.alexedwards.net/blog/an-overview-of-go-tooling-v2)
 * [2026-11-27, 09:11:13](https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro) - [Tiny Hat: a new Linux distro dedicated to retro gamedev](https://roboticoverlords.org/tinyhat)
 * [2026-11-27, 08:01:31](https://lobste.rs/s/kaj037/pimalaya_goes_stable) - [Pimalaya goes stable](https://blog.pimalaya.org/pimalaya-goes-stable/)
 * [2026-11-27, 07:35:52](https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt) - [Company Culture = Slack Emoji ÷ sqrt(Headcount)](https://lia.mg/posts/measuring-company-culture-with-slack-emoji/)
