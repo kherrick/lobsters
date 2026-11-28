@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-28](index.md)
 
+* [2026-11-28, 14:55:12](https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite) - [Classic Shift Ciphers with lens and finite-typelits](https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html)
 * [2026-11-28, 14:14:55](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent) - [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
 * [2026-11-28, 12:58:50](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl) - [A story about Minecraft, Bukkit, and the GPL](https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/)
 * [2026-11-28, 09:41:52](https://lobste.rs/s/82zm3l/let_me_give_you_worms) - [Let me Give You Worms](https://untested.sonnet.io/notes/let-me-give-you-worms/)
