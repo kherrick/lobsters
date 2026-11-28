@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-28, 16:00:29](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt) - [Spotify September Outage: What we learnt](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt)
 * [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 * [2026-11-28, 14:55:12](https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite) - [Classic Shift Ciphers with lens and finite-typelits](https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html)
 * [2026-11-28, 14:14:55](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent) - [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
@@ -9,7 +10,6 @@
 * [2026-11-28, 00:12:53](https://lobste.rs/s/ulfg29/fastlanes_next_gen_file_format) - [FastLanes: Next-gen File Format](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
 * [2026-11-28, 00:12:41](https://lobste.rs/s/wkljma/best_class_ios_app_book_series) - [A Best-in-Class iOS App: The Book Series](https://www.bestinclassiosapp.com/)
 * [2026-11-27, 22:00:18](https://lobste.rs/s/cz9ecz/my_approach_alt_text_2024) - [My Approach to Alt Text (2024)](http://adrianroselli.com/2024/05/my-approach-to-alt-text.html)
-* [2026-11-27, 20:42:02](https://lobste.rs/s/ohmjfv/proof_automation_language) - [Proof automation in a language](https://www.imperialviolet.org/2026/11/15/proofauto2.html)
 * [2026-11-27, 20:24:04](https://lobste.rs/s/kikmfz/x86_is_octal_machine) - [x86 is an octal machine](https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da)
 * [2026-11-27, 20:01:50](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive) - [Why optimistic updates are corrosive](https://datastar-instant-intent.ndyg.cross.stream/corrosive/)
 * [2026-11-27, 18:16:09](https://lobste.rs/s/d0phlt/objections_php_application_being) - [Objections to .php application being published on ICANN site](https://pub.roddie.digital/3n3aavxi6hc2g)
