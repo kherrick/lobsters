@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-28, 17:28:16](https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc) - [Odin's #soa Compared With ISPC](https://odin-lang.org/news/soa-and-ispc/)
 * [2026-11-28, 16:00:29](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt) - [Spotify September Outage: What we learnt](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt)
 * [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 * [2026-11-28, 14:55:12](https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite) - [Classic Shift Ciphers with lens and finite-typelits](https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html)
@@ -23,7 +24,6 @@
 * [2026-11-27, 08:01:31](https://lobste.rs/s/kaj037/pimalaya_goes_stable) - [Pimalaya goes stable](https://blog.pimalaya.org/pimalaya-goes-stable/)
 * [2026-11-27, 07:35:52](https://lobste.rs/s/fin7at/company_culture_slack_emoji_sqrt) - [Company Culture = Slack Emoji ÷ sqrt(Headcount)](https://lia.mg/posts/measuring-company-culture-with-slack-emoji/)
 * [2026-11-27, 01:50:42](https://lobste.rs/s/xsjwvi/ai_made_self_hosting_fun_again) - [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting)
-* [2026-11-26, 20:06:50](https://lobste.rs/s/byfdgn/need_for_formally_verifiable_mainstream) - [The need for a formally verifiable mainstream programming language](https://blainehansen.me/post/mainstream-verifiable-language/)
 * [2026-11-26, 19:51:21](https://lobste.rs/s/afxeri/taking_email_back) - [Taking Email Back](http://www.linux-magazine.com/Online/Features/Taking-Email-Back)
 
 ## [Archives](archives/index.md)
