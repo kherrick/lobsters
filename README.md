@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-28, 20:50:35](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked) - [Native regions: a borrow-checked sublanguage inside Clojure](https://yogthos.net/posts/2026-11-28-native-regions.html)
 * [2026-11-28, 19:57:07](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit) - [Memory Tagging Extension (MTE) exploit mitigation for Mastodon](https://yawn.net/blog/mte-for-mastodon/)
 * [2026-11-28, 19:03:30](https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing) - [ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers](https://orcaresist.org/index.html)
 * [2026-11-28, 18:53:02](https://lobste.rs/s/lxwds4/rotating_bios_matrix) - [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)
@@ -23,7 +24,6 @@
 * [2026-11-27, 16:09:11](https://lobste.rs/s/u746hs/state_allocators_2026_finally) - [The State of Allocators in 2026 - Finally Stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 * [2026-11-27, 13:23:08](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend)
 * [2026-11-27, 09:11:13](https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro) - [Tiny Hat: a new Linux distro dedicated to retro gamedev](https://roboticoverlords.org/tinyhat)
-* [2026-11-27, 01:50:42](https://lobste.rs/s/xsjwvi/ai_made_self_hosting_fun_again) - [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting)
 * [2026-11-26, 19:51:21](https://lobste.rs/s/afxeri/taking_email_back) - [Taking Email Back](http://www.linux-magazine.com/Online/Features/Taking-Email-Back)
 
 ## [Archives](archives/index.md)
