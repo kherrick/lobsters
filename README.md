@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-28, 19:03:30](https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing) - [ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers](https://orcaresist.org/index.html)
 * [2026-11-28, 18:53:02](https://lobste.rs/s/lxwds4/rotating_bios_matrix) - [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)
 * [2026-11-28, 17:56:39](https://lobste.rs/s/vvfww6/subset_park_shorthands) - [Subset Park: Shorthands](https://blog.zdsmith.com/series/shorthands.html)
 * [2026-11-28, 17:28:16](https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc) - [Odin's #soa Compared With ISPC](https://odin-lang.org/news/soa-and-ispc/)
@@ -11,7 +12,6 @@
 * [2026-11-28, 09:41:52](https://lobste.rs/s/82zm3l/let_me_give_you_worms) - [Let me Give You Worms](https://untested.sonnet.io/notes/let-me-give-you-worms/)
 * [2026-11-28, 09:19:47](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 * [2026-11-28, 00:12:53](https://lobste.rs/s/ulfg29/fastlanes_next_gen_file_format) - [FastLanes: Next-gen File Format](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
-* [2026-11-27, 20:42:02](https://lobste.rs/s/ohmjfv/proof_automation_language) - [Proof automation in a language](https://www.imperialviolet.org/2026/11/15/proofauto2.html)
 * [2026-11-27, 20:24:04](https://lobste.rs/s/kikmfz/x86_is_octal_machine) - [x86 is an octal machine](https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da)
 * [2026-11-27, 20:01:50](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive) - [Why optimistic updates are corrosive](https://datastar-instant-intent.ndyg.cross.stream/corrosive/)
 * [2026-11-27, 18:16:09](https://lobste.rs/s/d0phlt/objections_php_application_being) - [Objections to .php application being published on ICANN site](https://pub.roddie.digital/3n3aavxi6hc2g)
