@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-28, 14:14:55](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent) - [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
 * [2026-11-28, 12:58:50](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl) - [A story about Minecraft, Bukkit, and the GPL](https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/)
 * [2026-11-28, 09:41:52](https://lobste.rs/s/82zm3l/let_me_give_you_worms) - [Let me Give You Worms](https://untested.sonnet.io/notes/let-me-give-you-worms/)
 * [2026-11-28, 09:19:47](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
@@ -24,7 +25,6 @@
 * [2026-11-26, 20:06:50](https://lobste.rs/s/byfdgn/need_for_formally_verifiable_mainstream) - [The need for a formally verifiable mainstream programming language](https://blainehansen.me/post/mainstream-verifiable-language/)
 * [2026-11-26, 19:51:21](https://lobste.rs/s/afxeri/taking_email_back) - [Taking Email Back](http://www.linux-magazine.com/Online/Features/Taking-Email-Back)
 * [2026-11-26, 12:40:23](https://lobste.rs/s/2gfpu3/garage_v2_6_0_released_with_web_admin_v1_x) - [Garage v2.6.0 released with web admin, v1.x EoL & other news](https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/)
-* [2026-11-25, 20:10:24](https://lobste.rs/s/wzlzlh/slow_ubuntu_security_response_times) - [Slow Ubuntu security response times](https://www.openwall.com/lists/oss-security/2026/11/25/9)
 
 ## [Archives](archives/index.md)
 
