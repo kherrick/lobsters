@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 18:48:55](https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division) - [A decades-old bug in Knuth's long division](https://kolja.rs/algorithm-d/)
 * [2026-11-29, 18:42:55](https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics) - [The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents](https://arxiv.org/html/2605.10754)
 * [2026-11-29, 18:36:00](https://lobste.rs/s/xqkenq/metafun_premiers_pas) - [Metafun : Premiers pas](https://www.lesfichesabebert.fr/TeX/metafun/MetaFunPremierPas.html)
 * [2026-11-29, 18:29:09](https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules) - [Donkey Sentences and ML Modules](https://pithlessly.github.io/donkey-sentences-and-modules)
@@ -24,7 +25,6 @@
 * [2026-11-28, 14:14:55](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent) - [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
 * [2026-11-28, 12:58:50](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020) - [A story about Minecraft, Bukkit, and the GPL (2020)](https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/)
 * [2026-11-28, 09:19:47](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
-* [2026-11-27, 16:15:23](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad) - [Hard Drive pricing has gotten bad](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)
 
 ## [Archives](archives/index.md)
 
