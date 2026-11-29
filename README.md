@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 18:29:09](https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules) - [Donkey Sentences and ML Modules](https://pithlessly.github.io/donkey-sentences-and-modules)
 * [2026-11-29, 17:12:33](https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking) - [Post-quantum cryptography is breaking government censors](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
 * [2026-11-29, 16:39:03](https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css) - [Would you reconsider your Tufte CSS sidenotes?](https://kyo.iroiro.party/en/posts/why-not-tufte-css/)
 * [2026-11-29, 16:16:40](https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
@@ -17,7 +18,6 @@
 * [2026-11-28, 20:50:35](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked) - [Native regions: a borrow-checked sublanguage inside Clojure](https://yogthos.net/posts/2026-11-28-native-regions.html)
 * [2026-11-28, 19:57:07](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit) - [Memory Tagging Extension (MTE) exploit mitigation for Mastodon](https://yawn.net/blog/mte-for-mastodon/)
 * [2026-11-28, 18:53:02](https://lobste.rs/s/lxwds4/rotating_bios_matrix) - [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)
-* [2026-11-28, 16:00:29](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt) - [Spotify September Outage: What we learnt](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt)
 * [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 * [2026-11-28, 14:14:55](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent) - [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
 * [2026-11-28, 12:58:50](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020) - [A story about Minecraft, Bukkit, and the GPL (2020)](https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/)
