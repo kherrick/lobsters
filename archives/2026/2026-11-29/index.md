@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 15:22:30](https://lobste.rs/s/xth3j8/everyone_here_is_person) - [Everyone Here Is a Person](https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/)
 * [2026-11-29, 14:59:19](https://lobste.rs/s/jxmudi/reimplementing_game_servers_for_fun) - [Reimplementing game servers for fun and giggles (2023)](https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711)
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
 * [2026-11-29, 13:00:30](https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for) - [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)

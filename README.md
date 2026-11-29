@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 15:22:30](https://lobste.rs/s/xth3j8/everyone_here_is_person) - [Everyone Here Is a Person](https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/)
 * [2026-11-29, 14:59:19](https://lobste.rs/s/jxmudi/reimplementing_game_servers_for_fun) - [Reimplementing game servers for fun and giggles (2023)](https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711)
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
 * [2026-11-29, 13:00:30](https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for) - [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)
@@ -24,7 +25,6 @@
 * [2026-11-27, 18:16:09](https://lobste.rs/s/d0phlt/objections_php_application_being) - [Objections to .php application being published on ICANN site](https://pub.roddie.digital/3n3aavxi6hc2g)
 * [2026-11-27, 16:15:23](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad) - [Hard Drive pricing has gotten bad](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)
 * [2026-11-27, 16:09:11](https://lobste.rs/s/u746hs/state_allocators_2026_finally) - [The State of Allocators in 2026 - Finally Stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
-* [2026-11-27, 09:11:13](https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro) - [Tiny Hat: a new Linux distro dedicated to retro gamedev](https://roboticoverlords.org/tinyhat)
 
 ## [Archives](archives/index.md)
 
