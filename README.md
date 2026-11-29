@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 14:59:19](https://lobste.rs/s/jxmudi/reimplementing_game_servers_for_fun) - [Reimplementing game servers for fun and giggles (2023)](https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711)
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
 * [2026-11-29, 13:00:30](https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for) - [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)
 * [2026-11-29, 10:40:52](https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with) - [Minimum Square Partridge Packing with MiniZinc](https://zayenz.se/blog/post/minimizing-partridge-packing/)
@@ -13,7 +14,6 @@
 * [2026-11-28, 19:57:07](https://lobste.rs/s/r2bzy3/memory_tagging_extension_mte_exploit) - [Memory Tagging Extension (MTE) exploit mitigation for Mastodon](https://yawn.net/blog/mte-for-mastodon/)
 * [2026-11-28, 18:53:02](https://lobste.rs/s/lxwds4/rotating_bios_matrix) - [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)
 * [2026-11-28, 17:56:39](https://lobste.rs/s/vvfww6/subset_park_shorthands) - [Subset Park: Shorthands](https://blog.zdsmith.com/series/shorthands.html)
-* [2026-11-28, 17:28:16](https://lobste.rs/s/k0bkyg/odin_s_soa_compared_with_ispc) - [Odin's #soa Compared With ISPC](https://odin-lang.org/news/soa-and-ispc/)
 * [2026-11-28, 16:00:29](https://lobste.rs/s/tz1uyv/spotify_september_outage_what_we_learnt) - [Spotify September Outage: What we learnt](https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt)
 * [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 * [2026-11-28, 14:55:12](https://lobste.rs/s/obmxh1/classic_shift_ciphers_with_lens_finite) - [Classic Shift Ciphers with lens and finite-typelits](https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html)
