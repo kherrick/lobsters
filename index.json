@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-29, 18:55:41",
+      "https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often"
+    ],
+    [
+      "If you want failover to work, use it often",
+      "https://bencane.com/posts/2026-11-25-failover-often/"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 18:48:55",
       "https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division"
     ],
@@ -227,16 +237,6 @@
     [
       "Optimistic Update vs. Immediate Intent",
       "https://romshark.github.io/ux-immediate-intent/"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 12:58:50",
-      "https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020"
-    ],
-    [
-      "A story about Minecraft, Bukkit, and the GPL (2020)",
-      "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/"
     ]
   ],
   [
