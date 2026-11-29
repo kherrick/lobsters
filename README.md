@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 18:55:41](https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often) - [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-29, 18:48:55](https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division) - [A decades-old bug in Knuth's long division](https://kolja.rs/algorithm-d/)
 * [2026-11-29, 18:42:55](https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics) - [The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents](https://arxiv.org/html/2605.10754)
 * [2026-11-29, 18:36:00](https://lobste.rs/s/xqkenq/metafun_premiers_pas) - [Metafun : Premiers pas](https://www.lesfichesabebert.fr/TeX/metafun/MetaFunPremierPas.html)
@@ -23,7 +24,6 @@
 * [2026-11-28, 18:53:02](https://lobste.rs/s/lxwds4/rotating_bios_matrix) - [Rotating bios in Matrix](https://nexy.blog/2026/11/13/which-bio/)
 * [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 * [2026-11-28, 14:14:55](https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent) - [Optimistic Update vs. Immediate Intent](https://romshark.github.io/ux-immediate-intent/)
-* [2026-11-28, 12:58:50](https://lobste.rs/s/rfgkyl/story_about_minecraft_bukkit_gpl_2020) - [A story about Minecraft, Bukkit, and the GPL (2020)](https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/)
 * [2026-11-28, 09:19:47](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 
 ## [Archives](archives/index.md)
