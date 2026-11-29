@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 17:12:33](https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking) - [Post-quantum cryptography is breaking government censors](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
 * [2026-11-29, 16:39:03](https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css) - [Would you reconsider your Tufte CSS sidenotes?](https://kyo.iroiro.party/en/posts/why-not-tufte-css/)
 * [2026-11-29, 16:16:40](https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
 * [2026-11-29, 16:06:27](https://lobste.rs/s/lvmlc9/database_pin_zero_downtime_database) - [The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency](https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency)
