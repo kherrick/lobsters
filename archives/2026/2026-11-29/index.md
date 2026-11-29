@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 15:38:57](https://lobste.rs/s/cwlcen/lobste_rs_unreachable_over_ipv4_from) - [lobste.rs unreachable over IPv4 from a Mullvad exit IP](https://lobste.rs/s/cwlcen/lobste_rs_unreachable_over_ipv4_from)
 * [2026-11-29, 15:22:30](https://lobste.rs/s/xth3j8/everyone_here_is_person) - [Everyone Here Is a Person](https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/)
 * [2026-11-29, 14:59:19](https://lobste.rs/s/jxmudi/reimplementing_game_servers_for_fun) - [Reimplementing game servers for fun and giggles (2023)](https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711)
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
