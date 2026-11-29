@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 10:40:52](https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with) - [Minimum Square Partridge Packing with MiniZinc](https://zayenz.se/blog/post/minimizing-partridge-packing/)
 * [2026-11-29, 10:26:16](https://lobste.rs/s/djbdzx/opus_5_5_fable_5_2_made_my_overoptimized) - [Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized](https://minimaxir.com/2026/11/opus-fable/)
 * [2026-11-29, 07:49:03](https://lobste.rs/s/eyiwej/at_protocol_spaces_field_guide) - [AT Protocol Spaces: A Field Guide](https://atproto.how/atproto-spaces-field-guide)
 * [2026-11-29, 06:21:04](https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)

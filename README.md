@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 10:40:52](https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with) - [Minimum Square Partridge Packing with MiniZinc](https://zayenz.se/blog/post/minimizing-partridge-packing/)
 * [2026-11-29, 10:26:16](https://lobste.rs/s/djbdzx/opus_5_5_fable_5_2_made_my_overoptimized) - [Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized](https://minimaxir.com/2026/11/opus-fable/)
 * [2026-11-29, 07:49:03](https://lobste.rs/s/eyiwej/at_protocol_spaces_field_guide) - [AT Protocol Spaces: A Field Guide](https://atproto.how/atproto-spaces-field-guide)
 * [2026-11-29, 06:21:04](https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
@@ -20,7 +21,6 @@
 * [2026-11-28, 09:19:47](https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/)
 * [2026-11-27, 20:01:50](https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive) - [Why optimistic updates are corrosive](https://datastar-instant-intent.ndyg.cross.stream/corrosive/)
 * [2026-11-27, 18:16:09](https://lobste.rs/s/d0phlt/objections_php_application_being) - [Objections to .php application being published on ICANN site](https://pub.roddie.digital/3n3aavxi6hc2g)
-* [2026-11-27, 16:42:50](https://lobste.rs/s/hizg2w/pop_os_26_04_lts_has_landed) - [Pop!_OS 26.04 LTS Has Landed](https://system76.com/blog/post/pop_os-26-04-lts-has-landed)
 * [2026-11-27, 16:22:36](https://lobste.rs/s/c2zrmq/build_your_own_paint) - [Build your own Paint](https://www.buildyourownpaint.com/en)
 * [2026-11-27, 16:15:23](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad) - [Hard Drive pricing has gotten bad](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)
 * [2026-11-27, 16:09:11](https://lobste.rs/s/u746hs/state_allocators_2026_finally) - [The State of Allocators in 2026 - Finally Stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
