@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-29, 00:41:34",
+      "https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally"
+    ],
+    [
+      "Verified Garbage: An experimental formally verified cryptography library",
+      "https://verified-garbage.dev/posts/announcing-verified-garbage/"
+    ]
+  ],
+  [
+    [
       "2026-11-28, 21:55:08",
       "https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports"
     ],
@@ -27,16 +37,6 @@
     [
       "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
       "https://yawn.net/blog/mte-for-mastodon/"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 19:03:30",
-      "https://lobste.rs/s/8slbeg/orca_securedrop_tor_whistleblowing"
-    ],
-    [
-      "ORCA - SecureDrop+Tor whistleblowing platform for Big Tech Workers",
-      "https://orcaresist.org/index.html"
     ]
   ],
   [
