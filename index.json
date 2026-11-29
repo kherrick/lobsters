@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-11-29, 15:38:57",
-      "https://lobste.rs/s/cwlcen/lobste_rs_unreachable_over_ipv4_from"
-    ],
-    [
-      "lobste.rs unreachable over IPv4 from a Mullvad exit IP",
-      "https://lobste.rs/s/cwlcen/lobste_rs_unreachable_over_ipv4_from"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 15:22:30",
       "https://lobste.rs/s/xth3j8/everyone_here_is_person"
     ],
@@ -247,6 +237,16 @@
     [
       "The State of Allocators in 2026 - Finally Stabilised",
       "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
+    ]
+  ],
+  [
+    [
+      "2026-11-27, 09:11:13",
+      "https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro"
+    ],
+    [
+      "Tiny Hat: a new Linux distro dedicated to retro gamedev",
+      "https://roboticoverlords.org/tinyhat"
     ]
   ]
 ]
