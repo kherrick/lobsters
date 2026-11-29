@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 03:00:00](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions) - [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
 * [2026-11-29, 00:41:34](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally) - [Verified Garbage: An experimental formally verified cryptography library](https://verified-garbage.dev/posts/announcing-verified-garbage/)
 * [2026-11-28, 21:55:08](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports) - [Knuth: Moratorium on Bug Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
 * [2026-11-28, 20:50:35](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked) - [Native regions: a borrow-checked sublanguage inside Clojure](https://yogthos.net/posts/2026-11-28-native-regions.html)
@@ -24,7 +25,6 @@
 * [2026-11-27, 16:09:11](https://lobste.rs/s/u746hs/state_allocators_2026_finally) - [The State of Allocators in 2026 - Finally Stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
 * [2026-11-27, 13:23:08](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend)
 * [2026-11-27, 09:11:13](https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro) - [Tiny Hat: a new Linux distro dedicated to retro gamedev](https://roboticoverlords.org/tinyhat)
-* [2026-11-26, 19:51:21](https://lobste.rs/s/afxeri/taking_email_back) - [Taking Email Back](http://www.linux-magazine.com/Online/Features/Taking-Email-Back)
 
 ## [Archives](archives/index.md)
 
