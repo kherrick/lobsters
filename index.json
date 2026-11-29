@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-29, 22:36:51",
+      "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one"
+    ],
+    [
+      "I ported my Vulkan game engine to macOS in one day",
+      "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/"
+    ]
+  ],
+  [
+    [
       "2026-11-29, 20:18:12",
       "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"
     ],
@@ -87,16 +97,6 @@
     [
       "An exhaustive review of design tool hover areas",
       "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 16:06:27",
-      "https://lobste.rs/s/lvmlc9/database_pin_zero_downtime_database"
-    ],
-    [
-      "The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency",
-      "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
     ]
   ],
   [
