@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 16:06:27](https://lobste.rs/s/lvmlc9/database_pin_zero_downtime_database) - [The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency](https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency)
 * [2026-11-29, 15:38:57](https://lobste.rs/s/cwlcen/lobste_rs_unreachable_over_ipv4_from) - [lobste.rs unreachable over IPv4 from a Mullvad exit IP](https://lobste.rs/s/cwlcen/lobste_rs_unreachable_over_ipv4_from)
 * [2026-11-29, 15:22:30](https://lobste.rs/s/xth3j8/everyone_here_is_person) - [Everyone Here Is a Person](https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/)
 * [2026-11-29, 14:59:19](https://lobste.rs/s/jxmudi/reimplementing_game_servers_for_fun) - [Reimplementing game servers for fun and giggles (2023)](https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711)
