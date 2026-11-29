@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 22:36:51](https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one) - [I ported my Vulkan game engine to macOS in one day](https://gamesbymason.com/blog/2026/porting-nyc-to-macos/)
 * [2026-11-29, 20:18:12](https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:55:41](https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often) - [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-29, 18:48:55](https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division) - [A decades-old bug in Knuth's long division](https://kolja.rs/algorithm-d/)
@@ -9,7 +10,6 @@
 * [2026-11-29, 17:12:33](https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking) - [Post-quantum cryptography is breaking government censors](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
 * [2026-11-29, 16:39:03](https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css) - [Would you reconsider your Tufte CSS sidenotes?](https://kyo.iroiro.party/en/posts/why-not-tufte-css/)
 * [2026-11-29, 16:16:40](https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
-* [2026-11-29, 16:06:27](https://lobste.rs/s/lvmlc9/database_pin_zero_downtime_database) - [The Database Pin: Zero-Downtime Database Migrations with Strong Read-After-Write Consistency](https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency)
 * [2026-11-29, 15:22:30](https://lobste.rs/s/xth3j8/everyone_here_is_person) - [Everyone Here Is a Person](https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/)
 * [2026-11-29, 14:59:19](https://lobste.rs/s/jxmudi/reimplementing_game_servers_for_fun) - [Reimplementing game servers for fun and giggles (2023)](https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711)
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)

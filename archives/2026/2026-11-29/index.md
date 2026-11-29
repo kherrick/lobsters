@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 22:36:51](https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one) - [I ported my Vulkan game engine to macOS in one day](https://gamesbymason.com/blog/2026/porting-nyc-to-macos/)
 * [2026-11-29, 20:18:12](https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:55:41](https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often) - [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-29, 18:48:55](https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division) - [A decades-old bug in Knuth's long division](https://kolja.rs/algorithm-d/)
