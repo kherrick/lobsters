@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 18:42:55](https://lobste.rs/s/4mt9fz/agent_use_agent_beings_agent_cybernetics) - [The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents](https://arxiv.org/html/2605.10754)
 * [2026-11-29, 18:36:00](https://lobste.rs/s/xqkenq/metafun_premiers_pas) - [Metafun : Premiers pas](https://www.lesfichesabebert.fr/TeX/metafun/MetaFunPremierPas.html)
 * [2026-11-29, 18:29:09](https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules) - [Donkey Sentences and ML Modules](https://pithlessly.github.io/donkey-sentences-and-modules)
 * [2026-11-29, 17:45:51](https://lobste.rs/s/8wij3f/deriving_black_scholes) - [Deriving Black-Scholes](https://david.alvarezrosa.com/posts/deriving-black-scholes/)
