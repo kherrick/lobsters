@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 06:21:04](https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
 * [2026-11-29, 04:29:21](https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport) - [How I came to write THAT paper with Leslie Lamport](https://lawrencecpaulson.github.io/2026/08/21/Lamport.html)
 * [2026-11-29, 03:00:00](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions) - [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
 * [2026-11-29, 00:41:34](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally) - [Verified Garbage: An experimental formally verified cryptography library](https://verified-garbage.dev/posts/announcing-verified-garbage/)
