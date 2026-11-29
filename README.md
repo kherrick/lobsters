@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-29, 07:49:03](https://lobste.rs/s/eyiwej/at_protocol_spaces_field_guide) - [AT Protocol Spaces: A Field Guide](https://atproto.how/atproto-spaces-field-guide)
 * [2026-11-29, 06:21:04](https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally) - [So You Want to Build a Mainstream Formally Verifiable Language](https://danilafe.com/blog/verifiable_language/)
 * [2026-11-29, 04:29:21](https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport) - [How I came to write THAT paper with Leslie Lamport](https://lawrencecpaulson.github.io/2026/08/21/Lamport.html)
 * [2026-11-29, 03:00:00](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions) - [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
@@ -23,7 +24,6 @@
 * [2026-11-27, 16:22:36](https://lobste.rs/s/c2zrmq/build_your_own_paint) - [Build your own Paint](https://www.buildyourownpaint.com/en)
 * [2026-11-27, 16:15:23](https://lobste.rs/s/96gu7o/hard_drive_pricing_has_gotten_bad) - [Hard Drive pricing has gotten bad](https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/)
 * [2026-11-27, 16:09:11](https://lobste.rs/s/u746hs/state_allocators_2026_finally) - [The State of Allocators in 2026 - Finally Stabilised](https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/)
-* [2026-11-27, 13:23:08](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/locqp9/what_are_you_doing_this_weekend)
 * [2026-11-27, 09:11:13](https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro) - [Tiny Hat: a new Linux distro dedicated to retro gamedev](https://roboticoverlords.org/tinyhat)
 
 ## [Archives](archives/index.md)
