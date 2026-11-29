@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-29](index.md)
 
+* [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
 * [2026-11-29, 13:00:30](https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for) - [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)
 * [2026-11-29, 10:40:52](https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with) - [Minimum Square Partridge Packing with MiniZinc](https://zayenz.se/blog/post/minimizing-partridge-packing/)
 * [2026-11-29, 10:26:16](https://lobste.rs/s/djbdzx/opus_5_5_fable_5_2_made_my_overoptimized) - [Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized](https://minimaxir.com/2026/11/opus-fable/)
