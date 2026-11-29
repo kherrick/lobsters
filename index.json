@@ -61,16 +61,6 @@
   ],
   [
     [
-      "2026-11-29, 06:21:04",
-      "https://lobste.rs/s/rybx0k/so_you_want_build_mainstream_formally"
-    ],
-    [
-      "So You Want to Build a Mainstream Formally Verifiable Language",
-      "https://danilafe.com/blog/verifiable_language/"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 04:29:21",
       "https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport"
     ],
@@ -247,6 +237,16 @@
     [
       "The State of Allocators in 2026 - Finally Stabilised",
       "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/"
+    ]
+  ],
+  [
+    [
+      "2026-11-27, 09:11:13",
+      "https://lobste.rs/s/mbm7xw/tiny_hat_new_linux_distro_dedicated_retro"
+    ],
+    [
+      "Tiny Hat: a new Linux distro dedicated to retro gamedev",
+      "https://roboticoverlords.org/tinyhat"
     ]
   ]
 ]
