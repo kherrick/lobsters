@@ -1,9 +1,9 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 15:32:28](https://lobste.rs/s/pmznhr/shellbench_what_matters_more_for_ai) - [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](https://arxiv.org/abs/2611.32946)
 * [2026-11-30, 14:32:23](https://lobste.rs/s/lmslep/what_formal_verification_is_reality) - [What formal verification is in reality](https://formalverification.fail/)
 * [2026-11-30, 14:27:32](https://lobste.rs/s/1omqhv/worms_macos_timer_fills_your_screen_with) - [Worms – A macOS timer that fills your screen with nematodes](https://worm.sonnet.io)
 * [2026-11-30, 13:59:00](https://lobste.rs/s/sohgep/contributor_pledge) - [The Contributor Pledge](https://nesbitt.io/2026/11/30/the-contributor-pledge.html)
-* [2026-11-30, 13:58:44](https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-30, 12:52:37](https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:45:02](https://lobste.rs/s/eznktc/try_incoherent_traits_on_stable_rust) - [Try incoherent traits on stable Rust today with Context-Generic Programming](https://contextgeneric.dev/blog/incoherent-rust-today/)
 * [2026-11-30, 12:18:39](https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)

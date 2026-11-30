@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 15:32:28](https://lobste.rs/s/pmznhr/shellbench_what_matters_more_for_ai) - [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](https://arxiv.org/abs/2611.32946)
 * [2026-11-30, 14:32:23](https://lobste.rs/s/lmslep/what_formal_verification_is_reality) - [What formal verification is in reality](https://formalverification.fail/)
 * [2026-11-30, 14:27:32](https://lobste.rs/s/1omqhv/worms_macos_timer_fills_your_screen_with) - [Worms – A macOS timer that fills your screen with nematodes](https://worm.sonnet.io)
 * [2026-11-30, 13:59:00](https://lobste.rs/s/sohgep/contributor_pledge) - [The Contributor Pledge](https://nesbitt.io/2026/11/30/the-contributor-pledge.html)
