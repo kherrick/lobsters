@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-30, 09:30:27",
+      "https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo"
+    ],
+    [
+      "You can use Touch ID for sudo",
+      "https://modulovalue.com/blog/touch-id-for-sudo/"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 04:44:50",
       "https://lobste.rs/s/uw0ysw/re_skilling_rather_than_de_skilling"
     ],
@@ -237,16 +247,6 @@
     [
       "Atari Homebrew Awards Cancelled",
       "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 09:19:47",
-      "https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3"
-    ],
-    [
-      "So, I rewrote my game in C3",
-      "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/"
     ]
   ]
 ]
