@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 04:44:50](https://lobste.rs/s/uw0ysw/re_skilling_rather_than_de_skilling) - [Re-Skilling rather than De-Skilling](https://www.youtube.com/watch?v=MuJ4iDO9v7w)
 * [2026-11-30, 04:27:07](https://lobste.rs/s/6ymvpf/refurb_weekend_silicon_graphics_fuel) - [Refurb weekend: Silicon Graphics Fuel ... times two](http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html)
 * [2026-11-30, 03:38:45](https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost) - [“This message has been on the screen for almost two hours now.”](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-29, 23:39:30](https://lobste.rs/s/6eokxr/gram_3_6_1_released) - [Gram 3.6.1 released](https://gram-editor.com/posts/release-3.6.1/)
@@ -17,7 +18,6 @@
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
 * [2026-11-29, 13:00:30](https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for) - [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)
 * [2026-11-29, 10:40:52](https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with) - [Minimum Square Partridge Packing with MiniZinc](https://zayenz.se/blog/post/minimizing-partridge-packing/)
-* [2026-11-29, 07:49:03](https://lobste.rs/s/eyiwej/at_protocol_spaces_field_guide) - [AT Protocol Spaces: A Field Guide](https://atproto.how/atproto-spaces-field-guide)
 * [2026-11-29, 04:29:21](https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport) - [How I came to write THAT paper with Leslie Lamport](https://lawrencecpaulson.github.io/2026/08/21/Lamport.html)
 * [2026-11-29, 03:00:00](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions) - [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
 * [2026-11-29, 00:41:34](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally) - [Verified Garbage: An experimental formally verified cryptography library](https://verified-garbage.dev/posts/announcing-verified-garbage/)
