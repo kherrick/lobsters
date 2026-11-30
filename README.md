@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 18:47:51](https://lobste.rs/s/qtjgym/introduction_probabilistic) - [An Introduction to Probabilistic Programming (2021)](https://arxiv.org/abs/1809.10756)
 * [2026-11-30, 18:29:30](https://lobste.rs/s/gmtm9a/olap_style_reporting_on_duckdb_files) - [OLAP style reporting on DuckDB files](https://markwylde.com/quackui/)
 * [2026-11-30, 17:21:22](https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root) - [How Immutable is Your Immutable Root of Trust?](https://danielmangum.com/posts/how-immutable-rot/)
 * [2026-11-30, 16:55:17](https://lobste.rs/s/mcodii/better_utf_8_automaton) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
@@ -17,7 +18,6 @@
 * [2026-11-30, 04:27:07](https://lobste.rs/s/6ymvpf/refurb_weekend_silicon_graphics_fuel) - [Refurb weekend: Silicon Graphics Fuel ... times two](http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html)
 * [2026-11-30, 03:38:45](https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost) - [“This message has been on the screen for almost two hours now.”](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
 * [2026-11-29, 23:39:30](https://lobste.rs/s/6eokxr/gram_3_6_1_released) - [Gram 3.6.1 released](https://gram-editor.com/posts/release-3.6.1/)
-* [2026-11-29, 23:37:27](https://lobste.rs/s/uxrpca/fork_2_road) - [A `fork(2)` in the road](https://brandur.org/fragments/fork-in-the-road)
 * [2026-11-29, 22:36:51](https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one) - [I ported my Vulkan game engine to macOS in one day](https://gamesbymason.com/blog/2026/porting-nyc-to-macos/)
 * [2026-11-29, 20:18:12](https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:55:41](https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often) - [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
