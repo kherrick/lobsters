@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 09:50:46](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week)
 * [2026-11-30, 09:30:27](https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo) - [You can use Touch ID for sudo](https://modulovalue.com/blog/touch-id-for-sudo/)
 * [2026-11-30, 04:44:50](https://lobste.rs/s/uw0ysw/re_skilling_rather_than_de_skilling) - [Re-Skilling rather than De-Skilling](https://www.youtube.com/watch?v=MuJ4iDO9v7w)
 * [2026-11-30, 04:27:07](https://lobste.rs/s/6ymvpf/refurb_weekend_silicon_graphics_fuel) - [Refurb weekend: Silicon Graphics Fuel ... times two](http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html)
@@ -23,7 +24,6 @@
 * [2026-11-29, 03:00:00](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions) - [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
 * [2026-11-29, 00:41:34](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally) - [Verified Garbage: An experimental formally verified cryptography library](https://verified-garbage.dev/posts/announcing-verified-garbage/)
 * [2026-11-28, 21:55:08](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports) - [Knuth: Moratorium on Bug Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
-* [2026-11-28, 20:50:35](https://lobste.rs/s/vx6ovd/native_regions_borrow_checked) - [Native regions: a borrow-checked sublanguage inside Clojure](https://yogthos.net/posts/2026-11-28-native-regions.html)
 * [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 
 ## [Archives](archives/index.md)
