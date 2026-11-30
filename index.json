@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-30, 12:52:37",
+      "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making"
+    ],
+    [
+      "Roc version 0.1.0, eight years in the making",
+      "https://rtfeldman.com/roc-0.1.0"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 12:45:02",
       "https://lobste.rs/s/eznktc/try_incoherent_traits_on_stable_rust"
     ],
@@ -237,16 +247,6 @@
     [
       "Knuth: Moratorium on Bug Reports",
       "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 15:50:53",
-      "https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled"
-    ],
-    [
-      "Atari Homebrew Awards Cancelled",
-      "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/"
     ]
   ]
 ]
