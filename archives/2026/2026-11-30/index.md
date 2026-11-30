@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 23:04:07](https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings) - [Initial Assessment of Anthropic’s Findings on Lattice Cryptography](https://cirg.org/statements/1/)
 * [2026-11-30, 22:07:15](https://lobste.rs/s/k2tzvi/advent_proof_2026_edition) - [Advent of Proof 2026 Edition](https://typesig.pl/2026/11/21/advent-of-proof-2026.html)
 * [2026-11-30, 20:51:01](https://lobste.rs/s/jm6vtf/now_it_can_be_told) - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
 * [2026-11-30, 19:28:08](https://lobste.rs/s/xugoe7/cryptography_incident_review_group) - [Cryptography Incident Review Group Review Group Review Group Review Group Review Group Review Group](https://cirgrgrgrgrgrg.org/)
