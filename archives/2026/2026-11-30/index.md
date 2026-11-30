@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 19:28:08](https://lobste.rs/s/xugoe7/cryptography_incident_review_group) - [Cryptography Incident Review Group Review Group Review Group Review Group Review Group Review Group](https://cirgrgrgrgrgrg.org/)
 * [2026-11-30, 18:47:51](https://lobste.rs/s/qtjgym/introduction_probabilistic) - [An Introduction to Probabilistic Programming (2021)](https://arxiv.org/abs/1809.10756)
 * [2026-11-30, 18:29:30](https://lobste.rs/s/gmtm9a/olap_style_reporting_on_duckdb_files) - [OLAP style reporting on DuckDB files](https://markwylde.com/quackui/)
 * [2026-11-30, 17:34:10](https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug) - [usb2shell: Root on Linux from a USB Plug-In](https://www.usb2shell.com/)

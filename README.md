@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 19:28:08](https://lobste.rs/s/xugoe7/cryptography_incident_review_group) - [Cryptography Incident Review Group Review Group Review Group Review Group Review Group Review Group](https://cirgrgrgrgrgrg.org/)
 * [2026-11-30, 18:47:51](https://lobste.rs/s/qtjgym/introduction_probabilistic) - [An Introduction to Probabilistic Programming (2021)](https://arxiv.org/abs/1809.10756)
 * [2026-11-30, 18:29:30](https://lobste.rs/s/gmtm9a/olap_style_reporting_on_duckdb_files) - [OLAP style reporting on DuckDB files](https://markwylde.com/quackui/)
-* [2026-11-30, 17:34:10](https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug) - [usb2shell: Root on Linux from a USB Plug-In](https://www.usb2shell.com/)
 * [2026-11-30, 17:21:22](https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root) - [How Immutable is Your Immutable Root of Trust?](https://danielmangum.com/posts/how-immutable-rot/)
 * [2026-11-30, 16:55:17](https://lobste.rs/s/mcodii/better_utf_8_automaton) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
 * [2026-11-30, 16:40:55](https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer) - [Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free](https://www.cs.cmu.edu/learn/index)
