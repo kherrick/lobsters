@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 12:18:39](https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-11-30, 11:25:14](https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media) - [My website is now its own social media account](https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account)
 * [2026-11-30, 10:16:45](https://lobste.rs/s/ckfcg1/advent_code_2026) - [Advent of Code 2026](https://adventofcode.com/2026/)
 * [2026-11-30, 10:05:08](https://lobste.rs/s/swc1hg/amazon_s3_now_supports_reading_parts) - [Amazon S3 now supports reading parts of multipart uploads in progress](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/)

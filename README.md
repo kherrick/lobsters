@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 12:18:39](https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-11-30, 11:25:14](https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media) - [My website is now its own social media account](https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account)
 * [2026-11-30, 10:16:45](https://lobste.rs/s/ckfcg1/advent_code_2026) - [Advent of Code 2026](https://adventofcode.com/2026/)
 * [2026-11-30, 09:50:46](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week)
@@ -20,7 +21,6 @@
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
 * [2026-11-29, 13:00:30](https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for) - [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)
 * [2026-11-29, 10:40:52](https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with) - [Minimum Square Partridge Packing with MiniZinc](https://zayenz.se/blog/post/minimizing-partridge-packing/)
-* [2026-11-29, 04:29:21](https://lobste.rs/s/h1pcxa/how_i_came_write_paper_with_leslie_lamport) - [How I came to write THAT paper with Leslie Lamport](https://lawrencecpaulson.github.io/2026/08/21/Lamport.html)
 * [2026-11-29, 03:00:00](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions) - [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
 * [2026-11-29, 00:41:34](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally) - [Verified Garbage: An experimental formally verified cryptography library](https://verified-garbage.dev/posts/announcing-verified-garbage/)
 * [2026-11-28, 21:55:08](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports) - [Knuth: Moratorium on Bug Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
