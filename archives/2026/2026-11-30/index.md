@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 16:55:17](https://lobste.rs/s/mcodii/better_utf_8_automaton) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
 * [2026-11-30, 16:46:36](https://lobste.rs/s/xxy843/review_is_not_bottleneck) - [Review is not the bottleneck](https://blog.coracle.social/p/eekrooshon9)
 * [2026-11-30, 16:40:55](https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer) - [Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free](https://www.cs.cmu.edu/learn/index)
 * [2026-11-30, 15:52:24](https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
