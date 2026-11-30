@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 10:16:45](https://lobste.rs/s/ckfcg1/advent_code_2026) - [Advent of Code 2026](https://adventofcode.com/2026/)
 * [2026-11-30, 10:05:08](https://lobste.rs/s/swc1hg/amazon_s3_now_supports_reading_parts) - [Amazon S3 now supports reading parts of multipart uploads in progress](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/)
 * [2026-11-30, 09:50:46](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week)
 * [2026-11-30, 09:30:27](https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo) - [You can use Touch ID for sudo](https://modulovalue.com/blog/touch-id-for-sudo/)
@@ -12,7 +13,6 @@
 * [2026-11-29, 20:18:12](https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox) - [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/)
 * [2026-11-29, 18:55:41](https://lobste.rs/s/ofk8po/if_you_want_failover_work_use_it_often) - [If you want failover to work, use it often](https://bencane.com/posts/2026-11-25-failover-often/)
 * [2026-11-29, 18:48:55](https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division) - [A decades-old bug in Knuth's long division](https://kolja.rs/algorithm-d/)
-* [2026-11-29, 18:29:09](https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules) - [Donkey Sentences and ML Modules](https://pithlessly.github.io/donkey-sentences-and-modules)
 * [2026-11-29, 17:12:33](https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking) - [Post-quantum cryptography is breaking government censors](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
 * [2026-11-29, 16:39:03](https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css) - [Would you reconsider your Tufte CSS sidenotes?](https://kyo.iroiro.party/en/posts/why-not-tufte-css/)
 * [2026-11-29, 16:16:40](https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
