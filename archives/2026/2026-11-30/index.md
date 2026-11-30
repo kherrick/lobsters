@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 09:30:27](https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo) - [You can use Touch ID for sudo](https://modulovalue.com/blog/touch-id-for-sudo/)
 * [2026-11-30, 04:44:50](https://lobste.rs/s/uw0ysw/re_skilling_rather_than_de_skilling) - [Re-Skilling rather than De-Skilling](https://www.youtube.com/watch?v=MuJ4iDO9v7w)
 * [2026-11-30, 04:27:07](https://lobste.rs/s/6ymvpf/refurb_weekend_silicon_graphics_fuel) - [Refurb weekend: Silicon Graphics Fuel ... times two](http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html)
 * [2026-11-30, 03:38:45](https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost) - [“This message has been on the screen for almost two hours now.”](https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/)
