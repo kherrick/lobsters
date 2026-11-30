@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 17:21:22](https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root) - [How Immutable is Your Immutable Root of Trust?](https://danielmangum.com/posts/how-immutable-rot/)
 * [2026-11-30, 16:55:17](https://lobste.rs/s/mcodii/better_utf_8_automaton) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
 * [2026-11-30, 16:46:36](https://lobste.rs/s/xxy843/review_is_not_bottleneck) - [Review is not the bottleneck](https://blog.coracle.social/p/eekrooshon9)
 * [2026-11-30, 16:40:55](https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer) - [Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free](https://www.cs.cmu.edu/learn/index)
