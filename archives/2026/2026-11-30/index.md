@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 22:07:15](https://lobste.rs/s/k2tzvi/advent_proof_2026_edition) - [Advent of Proof 2026 Edition](https://typesig.pl/2026/11/21/advent-of-proof-2026.html)
 * [2026-11-30, 20:51:01](https://lobste.rs/s/jm6vtf/now_it_can_be_told) - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
 * [2026-11-30, 19:28:08](https://lobste.rs/s/xugoe7/cryptography_incident_review_group) - [Cryptography Incident Review Group Review Group Review Group Review Group Review Group Review Group](https://cirgrgrgrgrgrg.org/)
 * [2026-11-30, 18:47:51](https://lobste.rs/s/qtjgym/introduction_probabilistic) - [An Introduction to Probabilistic Programming (2021)](https://arxiv.org/abs/1809.10756)
