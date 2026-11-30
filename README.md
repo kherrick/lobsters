@@ -1,12 +1,12 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 18:29:30](https://lobste.rs/s/gmtm9a/olap_style_reporting_on_duckdb_files) - [OLAP style reporting on DuckDB files](https://markwylde.com/quackui/)
 * [2026-11-30, 17:21:22](https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root) - [How Immutable is Your Immutable Root of Trust?](https://danielmangum.com/posts/how-immutable-rot/)
 * [2026-11-30, 16:55:17](https://lobste.rs/s/mcodii/better_utf_8_automaton) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
 * [2026-11-30, 16:40:55](https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer) - [Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free](https://www.cs.cmu.edu/learn/index)
 * [2026-11-30, 15:52:24](https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
 * [2026-11-30, 14:32:23](https://lobste.rs/s/lmslep/what_formal_verification_is_reality) - [What formal verification is in reality](https://formalverification.fail/)
 * [2026-11-30, 14:27:32](https://lobste.rs/s/1omqhv/let_me_give_you_worms) - [Let me Give You Worms ·](https://untested.sonnet.io/notes/let-me-give-you-worms/)
-* [2026-11-30, 13:59:00](https://lobste.rs/s/sohgep/contributor_pledge) - [The Contributor Pledge](https://nesbitt.io/2026/11/30/the-contributor-pledge.html)
 * [2026-11-30, 13:58:44](https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-30, 12:52:37](https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:18:39](https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
