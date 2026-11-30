@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-30, 18:47:51",
+      "https://lobste.rs/s/qtjgym/introduction_probabilistic"
+    ],
+    [
+      "An Introduction to Probabilistic Programming (2021)",
+      "https://arxiv.org/abs/1809.10756"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 18:29:30",
       "https://lobste.rs/s/gmtm9a/olap_style_reporting_on_duckdb_files"
     ],
@@ -167,16 +177,6 @@
     [
       "Gram 3.6.1 released",
       "https://gram-editor.com/posts/release-3.6.1/"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 23:37:27",
-      "https://lobste.rs/s/uxrpca/fork_2_road"
-    ],
-    [
-      "A `fork(2)` in the road",
-      "https://brandur.org/fragments/fork-in-the-road"
     ]
   ],
   [
