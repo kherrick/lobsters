@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 15:52:24](https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux) - [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
 * [2026-11-30, 15:32:28](https://lobste.rs/s/pmznhr/shellbench_what_matters_more_for_ai) - [ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday Tasks](https://arxiv.org/abs/2611.32946)
 * [2026-11-30, 14:32:23](https://lobste.rs/s/lmslep/what_formal_verification_is_reality) - [What formal verification is in reality](https://formalverification.fail/)
 * [2026-11-30, 14:27:32](https://lobste.rs/s/1omqhv/worms_macos_timer_fills_your_screen_with) - [Worms – A macOS timer that fills your screen with nematodes](https://worm.sonnet.io)
