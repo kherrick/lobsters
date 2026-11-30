@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 10:05:08](https://lobste.rs/s/swc1hg/amazon_s3_now_supports_reading_parts) - [Amazon S3 now supports reading parts of multipart uploads in progress](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/)
 * [2026-11-30, 09:50:46](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/pupf4s/what_are_you_doing_this_week)
 * [2026-11-30, 09:30:27](https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo) - [You can use Touch ID for sudo](https://modulovalue.com/blog/touch-id-for-sudo/)
 * [2026-11-30, 04:44:50](https://lobste.rs/s/uw0ysw/re_skilling_rather_than_de_skilling) - [Re-Skilling rather than De-Skilling](https://www.youtube.com/watch?v=MuJ4iDO9v7w)
