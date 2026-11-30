@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 14:32:23](https://lobste.rs/s/lmslep/what_formal_verification_is_reality) - [What formal verification is in reality](https://formalverification.fail/)
 * [2026-11-30, 14:27:32](https://lobste.rs/s/1omqhv/worms_macos_timer_fills_your_screen_with) - [Worms – A macOS timer that fills your screen with nematodes](https://worm.sonnet.io)
 * [2026-11-30, 13:58:44](https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-30, 12:52:37](https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
