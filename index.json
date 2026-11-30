@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-30, 17:21:22",
+      "https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root"
+    ],
+    [
+      "How Immutable is Your Immutable Root of Trust?",
+      "https://danielmangum.com/posts/how-immutable-rot/"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 16:55:17",
       "https://lobste.rs/s/mcodii/better_utf_8_automaton"
     ],
@@ -227,16 +237,6 @@
     [
       "Would you reconsider your Tufte CSS sidenotes?",
       "https://kyo.iroiro.party/en/posts/why-not-tufte-css/"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 13:12:06",
-      "https://lobste.rs/s/rrfyeb/go_proposal_tracker"
-    ],
-    [
-      "Go proposal tracker",
-      "https://antonz.org/go-proposals/"
     ]
   ],
   [
