@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-11-30, 10:05:08",
-      "https://lobste.rs/s/swc1hg/amazon_s3_now_supports_reading_parts"
-    ],
-    [
-      "Amazon S3 now supports reading parts of multipart uploads in progress",
-      "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/"
-    ]
-  ],
-  [
-    [
       "2026-11-30, 09:50:46",
       "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week"
     ],
@@ -127,6 +117,16 @@
     [
       "A decades-old bug in Knuth's long division",
       "https://kolja.rs/algorithm-d/"
+    ]
+  ],
+  [
+    [
+      "2026-11-29, 18:29:09",
+      "https://lobste.rs/s/fhlkud/donkey_sentences_ml_modules"
+    ],
+    [
+      "Donkey Sentences and ML Modules",
+      "https://pithlessly.github.io/donkey-sentences-and-modules"
     ]
   ],
   [
