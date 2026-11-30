@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 12:52:37](https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:45:02](https://lobste.rs/s/eznktc/try_incoherent_traits_on_stable_rust) - [Try incoherent traits on stable Rust today with Context-Generic Programming](https://contextgeneric.dev/blog/incoherent-rust-today/)
 * [2026-11-30, 12:18:39](https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
 * [2026-11-30, 11:25:14](https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media) - [My website is now its own social media account](https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account)
@@ -24,7 +25,6 @@
 * [2026-11-29, 03:00:00](https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions) - [BugStage - Git web server and discussions board for single-maintainers](https://bugstage.dev)
 * [2026-11-29, 00:41:34](https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally) - [Verified Garbage: An experimental formally verified cryptography library](https://verified-garbage.dev/posts/announcing-verified-garbage/)
 * [2026-11-28, 21:55:08](https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports) - [Knuth: Moratorium on Bug Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
-* [2026-11-28, 15:50:53](https://lobste.rs/s/3dinjq/atari_homebrew_awards_cancelled) - [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
 
 ## [Archives](archives/index.md)
 
