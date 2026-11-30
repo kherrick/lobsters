@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-11-30](index.md)
 
+* [2026-11-30, 13:58:44](https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-30, 12:52:37](https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:45:02](https://lobste.rs/s/eznktc/try_incoherent_traits_on_stable_rust) - [Try incoherent traits on stable Rust today with Context-Generic Programming](https://contextgeneric.dev/blog/incoherent-rust-today/)
 * [2026-11-30, 12:18:39](https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)

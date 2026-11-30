@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-11-30, 13:58:44](https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing) - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing)
 * [2026-11-30, 12:52:37](https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making) - [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 * [2026-11-30, 12:45:02](https://lobste.rs/s/eznktc/try_incoherent_traits_on_stable_rust) - [Try incoherent traits on stable Rust today with Context-Generic Programming](https://contextgeneric.dev/blog/incoherent-rust-today/)
 * [2026-11-30, 12:18:39](https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch) - [An O(N) implicit representation for the Koch Snowflake](https://www.mattkeeter.com/blog/2026-11-23-snowflake/)
@@ -18,7 +19,6 @@
 * [2026-11-29, 17:12:33](https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking) - [Post-quantum cryptography is breaking government censors](https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors)
 * [2026-11-29, 16:39:03](https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css) - [Would you reconsider your Tufte CSS sidenotes?](https://kyo.iroiro.party/en/posts/why-not-tufte-css/)
 * [2026-11-29, 16:16:40](https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover) - [An exhaustive review of design tool hover areas](https://tldraw.dev/blog/a-review-of-design-tool-hover-areas)
-* [2026-11-29, 15:22:30](https://lobste.rs/s/xth3j8/everyone_here_is_person) - [Everyone Here Is a Person](https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/)
 * [2026-11-29, 13:12:06](https://lobste.rs/s/rrfyeb/go_proposal_tracker) - [Go proposal tracker](https://antonz.org/go-proposals/)
 * [2026-11-29, 13:00:30](https://lobste.rs/s/abzfxx/i_wrote_free_book_on_quantum_computing_for) - [I wrote a (free) book on Quantum Computing for Software Engineers](https://leanpub.com/quantum-computing-for-software-engineers)
 * [2026-11-29, 10:40:52](https://lobste.rs/s/sou4rd/minimum_square_partridge_packing_with) - [Minimum Square Partridge Packing with MiniZinc](https://zayenz.se/blog/post/minimizing-partridge-packing/)
