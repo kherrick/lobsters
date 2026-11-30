@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-11-30, 16:55:17",
+      "https://lobste.rs/s/mcodii/better_utf_8_automaton"
+    ],
+    [
+      "A Better UTF-8 Automaton",
+      "https://orlp.net/blog/utf8-dfa/"
+    ]
+  ],
+  [
+    [
       "2026-11-30, 16:40:55",
       "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"
     ],
@@ -237,16 +247,6 @@
     [
       "I wrote a (free) book on Quantum Computing for Software Engineers",
       "https://leanpub.com/quantum-computing-for-software-engineers"
-    ]
-  ],
-  [
-    [
-      "2026-11-28, 21:55:08",
-      "https://lobste.rs/s/xkvuyy/knuth_moratorium_on_bug_reports"
-    ],
-    [
-      "Knuth: Moratorium on Bug Reports",
-      "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
     ]
   ]
 ]
