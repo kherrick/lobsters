@@ -1,12 +1,122 @@
 [
   [
     [
-      "2026-11-30, 23:04:07",
-      "https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings"
+      "2026-12-01, 20:31:42",
+      "https://lobste.rs/s/9m96am/advent_microarchitecture"
     ],
     [
-      "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
-      "https://cirg.org/statements/1/"
+      "Advent of microarchitecture",
+      "https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 20:17:18",
+      "https://lobste.rs/s/jzpnds/atproto_s_private_data_protocol_is_now"
+    ],
+    [
+      "ATProto's private data protocol is now in beta",
+      "https://atproto.com/blog/the-spaces-public-beta-is-now-live"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 20:14:09",
+      "https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos"
+    ],
+    [
+      "Tecolot - Native terminal for macOS",
+      "https://tecolot.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 17:50:44",
+      "https://lobste.rs/s/aqpucu/duckdb_scales_duckdb_for_long_tail"
+    ],
+    [
+      "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+      "https://ducklabs.com/news/2026/12/01/duckdb-scales"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 17:11:20",
+      "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"
+    ],
+    [
+      "ty 1.0: an extremely fast Python type checker and language server",
+      "https://astral.sh/blog/ty-1.0"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 16:41:19",
+      "https://lobste.rs/s/t9cnft/killed_any_mutants_lately"
+    ],
+    [
+      "Killed any mutants lately?",
+      "https://entropicthoughts.com/killed-any-mutants-recently"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 15:42:22",
+      "https://lobste.rs/s/5kmyma/big_list_slop"
+    ],
+    [
+      "The Big List of Slop",
+      "https://ohadravid.github.io/posts/2026-11-list-of-slop/"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 15:15:00",
+      "https://lobste.rs/s/ewbkdu/microcontroland_project"
+    ],
+    [
+      "The Microcontrôland project",
+      "https://www.microcontroland.org/en/projet.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 14:56:05",
+      "https://lobste.rs/s/r3jksp/age_post_quantum_cryptography"
+    ],
+    [
+      "age and post-quantum cryptography",
+      "https://age-encryption.org/pq-warning"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 14:34:46",
+      "https://lobste.rs/s/uxlier/design_for_mechanical_computer"
+    ],
+    [
+      "A design for a mechanical computer",
+      "https://timhutton.github.io/2026/11/30/mechanical-computer.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 12:26:10",
+      "https://lobste.rs/s/bmrool/proof_is_checked_lean"
+    ],
+    [
+      "“…and the proof is checked in Lean”",
+      "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 11:56:10",
+      "https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser"
+    ],
+    [
+      "Trace a recursive DNS lookup in your browser",
+      "https://dunin.dundns.eu/"
     ]
   ],
   [
@@ -27,36 +137,6 @@
     [
       "Now It Can Be Told",
       "https://scottaaronson.blog/?p=10405"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 18:47:51",
-      "https://lobste.rs/s/qtjgym/introduction_probabilistic"
-    ],
-    [
-      "An Introduction to Probabilistic Programming (2021)",
-      "https://arxiv.org/abs/1809.10756"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 17:34:10",
-      "https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug"
-    ],
-    [
-      "usb2shell: Root on Linux from a USB Plug-In",
-      "https://www.usb2shell.com/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 17:21:22",
-      "https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root"
-    ],
-    [
-      "How Immutable is Your Immutable Root of Trust?",
-      "https://danielmangum.com/posts/how-immutable-rot/"
     ]
   ],
   [
@@ -91,26 +171,6 @@
   ],
   [
     [
-      "2026-11-30, 14:32:23",
-      "https://lobste.rs/s/lmslep/what_formal_verification_is_reality"
-    ],
-    [
-      "What formal verification is in reality",
-      "https://formalverification.fail/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 14:27:32",
-      "https://lobste.rs/s/1omqhv/let_me_give_you_worms"
-    ],
-    [
-      "Let me Give You Worms ·",
-      "https://untested.sonnet.io/notes/let-me-give-you-worms/"
-    ]
-  ],
-  [
-    [
       "2026-11-30, 13:58:44",
       "https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing"
     ],
@@ -127,16 +187,6 @@
     [
       "Roc version 0.1.0, eight years in the making",
       "https://rtfeldman.com/roc-0.1.0"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 12:18:39",
-      "https://lobste.rs/s/ui1ugn/o_n_implicit_representation_for_koch"
-    ],
-    [
-      "An O(N) implicit representation for the Koch Snowflake",
-      "https://www.mattkeeter.com/blog/2026-11-23-snowflake/"
     ]
   ],
   [
@@ -161,16 +211,6 @@
   ],
   [
     [
-      "2026-11-30, 09:50:46",
-      "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week"
-    ],
-    [
-      "What are you doing this week?",
-      "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week"
-    ]
-  ],
-  [
-    [
       "2026-11-30, 09:30:27",
       "https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo"
     ],
@@ -191,26 +231,6 @@
   ],
   [
     [
-      "2026-11-29, 23:39:30",
-      "https://lobste.rs/s/6eokxr/gram_3_6_1_released"
-    ],
-    [
-      "Gram 3.6.1 released",
-      "https://gram-editor.com/posts/release-3.6.1/"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 22:36:51",
-      "https://lobste.rs/s/refvpj/i_ported_my_vulkan_game_engine_macos_one"
-    ],
-    [
-      "I ported my Vulkan game engine to macOS in one day",
-      "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 20:18:12",
       "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"
     ],
@@ -221,32 +241,12 @@
   ],
   [
     [
-      "2026-11-29, 18:48:55",
-      "https://lobste.rs/s/jdzzdn/decades_old_bug_knuth_s_long_division"
-    ],
-    [
-      "A decades-old bug in Knuth's long division",
-      "https://kolja.rs/algorithm-d/"
-    ]
-  ],
-  [
-    [
       "2026-11-29, 17:12:33",
       "https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking"
     ],
     [
       "Post-quantum cryptography is breaking government censors",
       "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 16:39:03",
-      "https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css"
-    ],
-    [
-      "Would you reconsider your Tufte CSS sidenotes?",
-      "https://kyo.iroiro.party/en/posts/why-not-tufte-css/"
     ]
   ]
 ]
