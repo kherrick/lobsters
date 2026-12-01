@@ -1,9 +1,9 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-01, 00:51:19](https://lobste.rs/s/7kquc0/alpoge_x_claude_x_riemann_happened_now_i_m) - [alpöge x claude x riemann happened and now i'm drowning in the ocean of history](https://arbustoemchamas.substack.com/p/alpoge-x-claude-x-riemann-happened)
 * [2026-11-30, 23:04:07](https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings) - [Initial Assessment of Anthropic’s Findings on Lattice Cryptography](https://cirg.org/statements/1/)
 * [2026-11-30, 22:07:15](https://lobste.rs/s/k2tzvi/advent_proof_2026_edition) - [Advent of Proof 2026 Edition](https://typesig.pl/2026/11/21/advent-of-proof-2026.html)
 * [2026-11-30, 20:51:01](https://lobste.rs/s/jm6vtf/now_it_can_be_told) - [Now It Can Be Told](https://scottaaronson.blog/?p=10405)
-* [2026-11-30, 18:47:51](https://lobste.rs/s/qtjgym/introduction_probabilistic) - [An Introduction to Probabilistic Programming (2021)](https://arxiv.org/abs/1809.10756)
 * [2026-11-30, 17:34:10](https://lobste.rs/s/mwpze1/usb2shell_root_on_linux_from_usb_plug) - [usb2shell: Root on Linux from a USB Plug-In](https://www.usb2shell.com/)
 * [2026-11-30, 17:21:22](https://lobste.rs/s/f3putv/how_immutable_is_your_immutable_root) - [How Immutable is Your Immutable Root of Trust?](https://danielmangum.com/posts/how-immutable-rot/)
 * [2026-11-30, 16:55:17](https://lobste.rs/s/mcodii/better_utf_8_automaton) - [A Better UTF-8 Automaton](https://orlp.net/blog/utf8-dfa/)
