@@ -4,5 +4,17 @@
 
 ### [Archives](../../index.md) for [2026-12-01](index.md)
 
+* [2026-12-01, 20:31:42](https://lobste.rs/s/9m96am/advent_microarchitecture) - [Advent of microarchitecture](https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc)
+* [2026-12-01, 20:17:18](https://lobste.rs/s/jzpnds/atproto_s_private_data_protocol_is_now) - [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
+* [2026-12-01, 20:14:09](https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos) - [Tecolot - Native terminal for macOS](https://tecolot.com/)
+* [2026-12-01, 17:50:44](https://lobste.rs/s/aqpucu/duckdb_scales_duckdb_for_long_tail) - [DuckDB Scales: DuckDB for the Long-Tail of Workloads](https://ducklabs.com/news/2026/12/01/duckdb-scales)
+* [2026-12-01, 17:11:20](https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker) - [ty 1.0: an extremely fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
+* [2026-12-01, 16:41:19](https://lobste.rs/s/t9cnft/killed_any_mutants_lately) - [Killed any mutants lately?](https://entropicthoughts.com/killed-any-mutants-recently)
+* [2026-12-01, 15:42:22](https://lobste.rs/s/5kmyma/big_list_slop) - [The Big List of Slop](https://ohadravid.github.io/posts/2026-11-list-of-slop/)
+* [2026-12-01, 15:15:00](https://lobste.rs/s/ewbkdu/microcontroland_project) - [The Microcontrôland project](https://www.microcontroland.org/en/projet.html)
+* [2026-12-01, 14:56:05](https://lobste.rs/s/r3jksp/age_post_quantum_cryptography) - [age and post-quantum cryptography](https://age-encryption.org/pq-warning)
+* [2026-12-01, 14:34:46](https://lobste.rs/s/uxlier/design_for_mechanical_computer) - [A design for a mechanical computer](https://timhutton.github.io/2026/11/30/mechanical-computer.html)
+* [2026-12-01, 12:26:10](https://lobste.rs/s/bmrool/proof_is_checked_lean) - [“…and the proof is checked in Lean”](https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/)
+* [2026-12-01, 11:56:10](https://lobste.rs/s/owumrh/trace_recursive_dns_lookup_your_browser) - [Trace a recursive DNS lookup in your browser](https://dunin.dundns.eu/)
 * [2026-12-01, 00:51:19](https://lobste.rs/s/7kquc0/alpoge_x_claude_x_riemann_happened_now_i_m) - [alpöge x claude x riemann happened and now i'm drowning in the ocean of history](https://arbustoemchamas.substack.com/p/alpoge-x-claude-x-riemann-happened)
 * [2026-12-01, 00:09:01](https://lobste.rs/s/3pbdks/visual_guide_agent_harnesses) - [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
