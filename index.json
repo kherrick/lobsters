@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-01, 00:09:01",
-      "https://lobste.rs/s/3pbdks/visual_guide_agent_harnesses"
-    ],
-    [
-      "A Visual Guide to Agent Harnesses",
-      "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
-    ]
-  ],
-  [
-    [
       "2026-11-30, 23:04:07",
       "https://lobste.rs/s/zoulel/initial_assessment_anthropic_s_findings"
     ],
@@ -37,6 +27,16 @@
     [
       "Now It Can Be Told",
       "https://scottaaronson.blog/?p=10405"
+    ]
+  ],
+  [
+    [
+      "2026-11-30, 18:47:51",
+      "https://lobste.rs/s/qtjgym/introduction_probabilistic"
+    ],
+    [
+      "An Introduction to Probabilistic Programming (2021)",
+      "https://arxiv.org/abs/1809.10756"
     ]
   ],
   [
