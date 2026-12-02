@@ -1,6 +1,146 @@
 [
   [
     [
+      "2026-12-02, 17:12:43",
+      "https://lobste.rs/s/4or74i/4_filesystem_performance_traps_standard"
+    ],
+    [
+      "4 filesystem performance traps in the standard library",
+      "https://mropert.github.io/2026/11/24/filesystem_traps/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 16:29:47",
+      "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"
+    ],
+    [
+      "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 16:21:15",
+      "https://lobste.rs/s/azufox/counting_large_numbers_events_small"
+    ],
+    [
+      "counting large numbers of events in small floating point registers",
+      "https://dotat.at/@/2026-12-02-approx-count.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 15:30:00",
+      "https://lobste.rs/s/51e1sh/implementing_128_bit_atomics_cranelift"
+    ],
+    [
+      "Implementing 128-bit atomics in Cranelift",
+      "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 13:26:41",
+      "https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0"
+    ],
+    [
+      "Continuwuity v26.11.0",
+      "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 10:35:55",
+      "https://lobste.rs/s/0errbn/creating_beveled_corners_with_corner"
+    ],
+    [
+      "Creating Beveled Corners with “corner-shape”",
+      "https://www.joshwcomeau.com/css/bevel-corners/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 09:04:44",
+      "https://lobste.rs/s/m91a8e/cabinet_keyboard_curiosities"
+    ],
+    [
+      "The Cabinet of Keyboard Curiosities",
+      "https://www.datagubbe.se/keycurcab/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 07:16:08",
+      "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"
+    ],
+    [
+      "Take care redacting WebP images",
+      "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 06:17:15",
+      "https://lobste.rs/s/rqzjdt/ddd_3_5_0_debugger_gui_released"
+    ],
+    [
+      "DDD-3.5.0 - Debugger GUI released",
+      "https://sourceware.org/pipermail/gdb/2026-December/052392.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 05:03:47",
+      "https://lobste.rs/s/dxno7i/shokado_gpu_compiler_infrastructure"
+    ],
+    [
+      "Shokado GPU Compiler Infrastructure",
+      "https://shokado.org/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 03:05:05",
+      "https://lobste.rs/s/ilslmt/hare_0_26_3_released"
+    ],
+    [
+      "Hare 0.26.3 released",
+      "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 02:15:26",
+      "https://lobste.rs/s/lxrinx/nesdev_compo_26"
+    ],
+    [
+      "NESDev Compo '26",
+      "https://itch.io/jam/nesdev-compo-2026"
+    ]
+  ],
+  [
+    [
+      "2026-12-02, 00:02:31",
+      "https://lobste.rs/s/7fwlip/advent_sysadmin_2026"
+    ],
+    [
+      "Advent of Sysadmin 2026",
+      "https://sadservers.com/advent2026"
+    ]
+  ],
+  [
+    [
+      "2026-12-01, 23:33:38",
+      "https://lobste.rs/s/olmjh7/introducing_laravel_rust"
+    ],
+    [
+      "Introducing Laravel Rust",
+      "https://laravel.com/blog/introducing-laravel-for-rust"
+    ]
+  ],
+  [
+    [
       "2026-12-01, 20:31:42",
       "https://lobste.rs/s/9m96am/advent_microarchitecture"
     ],
@@ -31,16 +171,6 @@
   ],
   [
     [
-      "2026-12-01, 17:50:44",
-      "https://lobste.rs/s/aqpucu/duckdb_scales_duckdb_for_long_tail"
-    ],
-    [
-      "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
-      "https://ducklabs.com/news/2026/12/01/duckdb-scales"
-    ]
-  ],
-  [
-    [
       "2026-12-01, 17:11:20",
       "https://lobste.rs/s/iwhqyc/ty_1_0_extremely_fast_python_type_checker"
     ],
@@ -67,16 +197,6 @@
     [
       "The Big List of Slop",
       "https://ohadravid.github.io/posts/2026-11-list-of-slop/"
-    ]
-  ],
-  [
-    [
-      "2026-12-01, 15:15:00",
-      "https://lobste.rs/s/ewbkdu/microcontroland_project"
-    ],
-    [
-      "The Microcontrôland project",
-      "https://www.microcontroland.org/en/projet.html"
     ]
   ],
   [
@@ -121,132 +241,12 @@
   ],
   [
     [
-      "2026-11-30, 22:07:15",
-      "https://lobste.rs/s/k2tzvi/advent_proof_2026_edition"
-    ],
-    [
-      "Advent of Proof 2026 Edition",
-      "https://typesig.pl/2026/11/21/advent-of-proof-2026.html"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 20:51:01",
-      "https://lobste.rs/s/jm6vtf/now_it_can_be_told"
-    ],
-    [
-      "Now It Can Be Told",
-      "https://scottaaronson.blog/?p=10405"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 16:55:17",
-      "https://lobste.rs/s/mcodii/better_utf_8_automaton"
-    ],
-    [
-      "A Better UTF-8 Automaton",
-      "https://orlp.net/blog/utf8-dfa/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 16:40:55",
-      "https://lobste.rs/s/nahfmq/carnegie_mellon_s_school_computer"
-    ],
-    [
-      "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
-      "https://www.cs.cmu.edu/learn/index"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 15:52:24",
-      "https://lobste.rs/s/5tvkbt/uncovering_hidden_tcp_throttling_linux"
-    ],
-    [
-      "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "https://www.cdn77.com/blog/debugging-nginx-linux-contribution"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 13:58:44",
-      "https://lobste.rs/s/8tyiy7/math_behind_counter_strike_surfing"
-    ],
-    [
-      "The Math Behind Counter-Strike Surfing",
-      "https://healeycodes.com/the-math-behind-counter-strike-surfing"
-    ]
-  ],
-  [
-    [
       "2026-11-30, 12:52:37",
       "https://lobste.rs/s/bbo39t/roc_version_0_1_0_eight_years_making"
     ],
     [
       "Roc version 0.1.0, eight years in the making",
       "https://rtfeldman.com/roc-0.1.0"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 11:25:14",
-      "https://lobste.rs/s/qktfqs/my_website_is_now_its_own_social_media"
-    ],
-    [
-      "My website is now its own social media account",
-      "https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 10:16:45",
-      "https://lobste.rs/s/ckfcg1/advent_code_2026"
-    ],
-    [
-      "Advent of Code 2026",
-      "https://adventofcode.com/2026/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 09:30:27",
-      "https://lobste.rs/s/xsci5l/you_can_use_touch_id_for_sudo"
-    ],
-    [
-      "You can use Touch ID for sudo",
-      "https://modulovalue.com/blog/touch-id-for-sudo/"
-    ]
-  ],
-  [
-    [
-      "2026-11-30, 03:38:45",
-      "https://lobste.rs/s/thxyni/this_message_has_been_on_screen_for_almost"
-    ],
-    [
-      "“This message has been on the screen for almost two hours now.”",
-      "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 20:18:12",
-      "https://lobste.rs/s/foohpo/why_i_can_t_sell_you_1_email_inbox"
-    ],
-    [
-      "Why I can't sell you a €1 email inbox",
-      "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
-    ]
-  ],
-  [
-    [
-      "2026-11-29, 17:12:33",
-      "https://lobste.rs/s/jjotej/post_quantum_cryptography_is_breaking"
-    ],
-    [
-      "Post-quantum cryptography is breaking government censors",
-      "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"
     ]
   ]
 ]
