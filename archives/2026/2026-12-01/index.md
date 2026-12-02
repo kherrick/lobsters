@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-01](index.md)
 
+* [2026-12-01, 23:33:38](https://lobste.rs/s/olmjh7/introducing_laravel_rust) - [Introducing Laravel Rust](https://laravel.com/blog/introducing-laravel-for-rust)
 * [2026-12-01, 20:31:42](https://lobste.rs/s/9m96am/advent_microarchitecture) - [Advent of microarchitecture](https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc)
 * [2026-12-01, 20:17:18](https://lobste.rs/s/jzpnds/atproto_s_private_data_protocol_is_now) - [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
 * [2026-12-01, 20:14:09](https://lobste.rs/s/ayjx8b/tecolot_native_terminal_for_macos) - [Tecolot - Native terminal for macOS](https://tecolot.com/)
