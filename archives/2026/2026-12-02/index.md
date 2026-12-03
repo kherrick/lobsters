@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-02](index.md)
 
+* [2026-12-02, 22:38:34](https://lobste.rs/s/7d5wao/nixos_specialisations) - [NixOS specialisations](https://nobe4.fr/posts/nixos-specialisations/)
+* [2026-12-02, 22:25:01](https://lobste.rs/s/mvjmqo/post_quantum_wireguard_wireguard_v2) - [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
 * [2026-12-02, 17:12:43](https://lobste.rs/s/4or74i/4_filesystem_performance_traps_standard) - [4 filesystem performance traps in the standard library](https://mropert.github.io/2026/11/24/filesystem_traps/)
 * [2026-12-02, 16:29:47](https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post) - [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 * [2026-12-02, 16:21:15](https://lobste.rs/s/azufox/counting_large_numbers_events_small) - [counting large numbers of events in small floating point registers](https://dotat.at/@/2026-12-02-approx-count.html)
