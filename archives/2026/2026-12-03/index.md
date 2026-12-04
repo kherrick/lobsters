@@ -4,6 +4,11 @@
 
 ### [Archives](../../index.md) for [2026-12-03](index.md)
 
+* [2026-12-03, 22:42:18](https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly) - [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/)
+* [2026-12-03, 22:33:57](https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key) - [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+* [2026-12-03, 20:56:06](https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal) - [I can’t type Hindustani into my terminal emulator, and that makes me very sad](https://ankursethi.com/blog/terminal-emulators-complex-scripts/)
+* [2026-12-03, 19:21:28](https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based) - [Ephyra: A new agentic property-based testing library to find the bugs you missed](https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/)
+* [2026-12-03, 19:04:00](https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp) - [An interactive reading of the leaked Windows XP source code](https://lr0.org/blog/p/winxp/)
 * [2026-12-03, 18:47:42](https://lobste.rs/s/0niwef/interview_with_dov_alperin_from) - [Interview with Dov Alperin from Materialize on (streaming) databases](https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1)
 * [2026-12-03, 18:37:43](https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone) - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
 * [2026-12-03, 17:57:20](https://lobste.rs/s/bjeq2x/webgpu_futhark_on_your_gpu_your_browser) - [WebGPU - Futhark on your GPU in your browser](https://futhark-lang.org/blog/2026-12-04-webgpu.html)
