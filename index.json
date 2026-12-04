@@ -1,6 +1,106 @@
 [
   [
     [
+      "2026-12-04, 09:24:24",
+      "https://lobste.rs/s/wqttkg/odin_just_broke_its_abi_on_purpose"
+    ],
+    [
+      "Odin Just Broke Its ABI (On Purpose)",
+      "https://youtu.be/OC0j7A2hn3A"
+    ]
+  ],
+  [
+    [
+      "2026-12-04, 06:30:39",
+      "https://lobste.rs/s/5ohtaw/your_phone_is_kubernetes_node"
+    ],
+    [
+      "Your phone is a Kubernetes node",
+      "https://fzakaria.com/2026/11/27/your-phone-is-a-kubernetes-node"
+    ]
+  ],
+  [
+    [
+      "2026-12-04, 05:40:31",
+      "https://lobste.rs/s/3ytu82/keeping_https_connections_safe_chrome"
+    ],
+    [
+      "Keeping HTTPS Connections Safe in Chrome",
+      "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    ]
+  ],
+  [
+    [
+      "2026-12-04, 04:33:51",
+      "https://lobste.rs/s/xeu5xp/formally_verifying_erlang_elixir"
+    ],
+    [
+      "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
+    ]
+  ],
+  [
+    [
+      "2026-12-04, 03:32:54",
+      "https://lobste.rs/s/bvav1e/from_paper_screen_harfbuzz_shaping"
+    ],
+    [
+      "from paper to screen: HarfBuzz and the shaping of digital text",
+      "https://behdad.org/doc/from-paper-to-screen.pdf"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 22:42:18",
+      "https://lobste.rs/s/qdmolf/wax_user_friendly_syntax_for_webassembly"
+    ],
+    [
+      "Wax: A User-Friendly Syntax for WebAssembly",
+      "https://tarides.com/blog/2026-11-26-wax/"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 22:33:57",
+      "https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key"
+    ],
+    [
+      "How I almost found the eMudhra d=4 Private Key",
+      "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 20:56:06",
+      "https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal"
+    ],
+    [
+      "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
+      "https://ankursethi.com/blog/terminal-emulators-complex-scripts/"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 19:21:28",
+      "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based"
+    ],
+    [
+      "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+      "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/"
+    ]
+  ],
+  [
+    [
+      "2026-12-03, 19:04:00",
+      "https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp"
+    ],
+    [
+      "An interactive reading of the leaked Windows XP source code",
+      "https://lr0.org/blog/p/winxp/"
+    ]
+  ],
+  [
+    [
       "2026-12-03, 18:47:42",
       "https://lobste.rs/s/0niwef/interview_with_dov_alperin_from"
     ],
@@ -41,32 +141,12 @@
   ],
   [
     [
-      "2026-12-03, 17:22:52",
-      "https://lobste.rs/s/mwhrta/2027_gem_fellowship_applications_are"
-    ],
-    [
-      "2027 Gem Fellowship: Applications are Open",
-      "https://www.mikeperham.com/2026/12/03/2027-gem-fellowship-applications-are-open/"
-    ]
-  ],
-  [
-    [
       "2026-12-03, 17:15:25",
       "https://lobste.rs/s/q0vhdo/why_x86_is_unfathomably_bloated"
     ],
     [
       "Why x86 is unfathomably bloated",
       "https://oxetene.net/why-x86-is-unfathomably-bloated/"
-    ]
-  ],
-  [
-    [
-      "2026-12-03, 16:12:53",
-      "https://lobste.rs/s/wdc2vi/behind_tools_made_thief_system_shock"
-    ],
-    [
-      "Behind the tools that made Thief and System Shock",
-      "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock"
     ]
   ],
   [
@@ -121,16 +201,6 @@
   ],
   [
     [
-      "2026-12-03, 11:30:42",
-      "https://lobste.rs/s/1wfx9v/xfce3_now_100_free_software_linux_gazette"
-    ],
-    [
-      "XFce3: Now 100% Free Software! Linux Gazette #43 (July 1999)",
-      "https://linuxgazette.net/issue43/jacobowitz.xfce.html"
-    ]
-  ],
-  [
-    [
       "2026-12-03, 11:25:04",
       "https://lobste.rs/s/zuymji/tabnet_intranet_you_join_by_opening_tab"
     ],
@@ -151,52 +221,12 @@
   ],
   [
     [
-      "2026-12-03, 05:08:23",
-      "https://lobste.rs/s/du4lhu/proof_oriented_programming_verus_vs_lean"
-    ],
-    [
-      "Proof-Oriented Programming in Verus vs. Lean",
-      "https://willcrichton.net/notes/verus-lean-bitset/"
-    ]
-  ],
-  [
-    [
       "2026-12-03, 03:49:09",
       "https://lobste.rs/s/cytisv/solving_1_billion_concurrent"
     ],
     [
       "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
       "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/"
-    ]
-  ],
-  [
-    [
-      "2026-12-03, 02:49:30",
-      "https://lobste.rs/s/seegdh/html_esoterica_en_gb_vs_en_gb"
-    ],
-    [
-      "HTML esoterica - en-GB vs en_GB",
-      "https://www.htmhell.dev/adventcalendar/2026/1/"
-    ]
-  ],
-  [
-    [
-      "2026-12-03, 01:33:01",
-      "https://lobste.rs/s/ltlc5f/collision_for_38_step_sha_256"
-    ],
-    [
-      "A Collision for 38-Step SHA-256",
-      "https://eprint.iacr.org/2026/2913"
-    ]
-  ],
-  [
-    [
-      "2026-12-02, 22:38:34",
-      "https://lobste.rs/s/7d5wao/nixos_specialisations"
-    ],
-    [
-      "NixOS specialisations",
-      "https://nobe4.fr/posts/nixos-specialisations/"
     ]
   ],
   [
@@ -217,36 +247,6 @@
     [
       "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
       "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-    ]
-  ],
-  [
-    [
-      "2026-12-02, 13:26:41",
-      "https://lobste.rs/s/qn9kvg/continuwuity_v26_11_0"
-    ],
-    [
-      "Continuwuity v26.11.0",
-      "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0"
-    ]
-  ],
-  [
-    [
-      "2026-12-02, 07:16:08",
-      "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"
-    ],
-    [
-      "Take care redacting WebP images",
-      "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-01, 15:42:22",
-      "https://lobste.rs/s/5kmyma/big_list_slop"
-    ],
-    [
-      "The Big List of Slop",
-      "https://ohadravid.github.io/posts/2026-11-list-of-slop/"
     ]
   ]
 ]
