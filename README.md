@@ -1,6 +1,9 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-04, 23:45:10](https://lobste.rs/s/vie7rg/introducing_tanstack_oracles) - [Introducing TanStack Oracles](https://tanstack.com/blog/introducing-tanstack-oracles)
+* [2026-12-05, 08:24:22](https://lobste.rs/s/k9tob0/rust_post_quantum_cryptography_you) - [Rust, Post-Quantum Cryptography, and You](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/)
+* [2026-12-05, 07:57:55](https://lobste.rs/s/9brqxl/software_purpose_built_for_nix) - [Software purpose built for Nix](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix)
+* [2026-12-05, 07:20:33](https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing) - [Snapshot tests in Gleam: smarter testing, less work](https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW)
+* [2026-12-05, 02:27:35](https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd) - [ASCII Validation from 2.5 to 114 GB/s with SIMD](https://modulovalue.com/blog/vectorizing-ascii-decoding/)
 * [2026-12-04, 23:18:19](https://lobste.rs/s/cujf0y/zx_spectrum_next_why_speccy_still_has) - [ZX Spectrum Next: why the Speccy still has a future](https://www.spritefountain.com/zx-spectrum-next/)
 * [2026-12-04, 21:51:50](https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on) - [A Statement on Replacing Ed25519, and on Quantum-Secure polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation)
 * [2026-12-04, 21:50:51](https://lobste.rs/s/m0ralg/package_conflict_management_build) - [Package Conflict Management and Build System Documentation](https://ziglang.org/devlog/2026/#2026-12-04)
@@ -18,13 +21,10 @@
 * [2026-12-03, 22:33:57](https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key) - [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
 * [2026-12-03, 20:56:06](https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal) - [I can’t type Hindustani into my terminal emulator, and that makes me very sad](https://ankursethi.com/blog/terminal-emulators-complex-scripts/)
 * [2026-12-03, 19:04:00](https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp) - [An interactive reading of the leaked Windows XP source code](https://lr0.org/blog/p/winxp/)
-* [2026-12-03, 18:47:42](https://lobste.rs/s/0niwef/interview_with_dov_alperin_from) - [Interview with Dov Alperin from Materialize on (streaming) databases](https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1)
 * [2026-12-03, 18:37:43](https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone) - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-* [2026-12-03, 17:15:25](https://lobste.rs/s/q0vhdo/why_x86_is_unfathomably_bloated) - [Why x86 is unfathomably bloated](https://oxetene.net/why-x86-is-unfathomably-bloated/)
 * [2026-12-03, 15:23:49](https://lobste.rs/s/ikt7eo/demise_deno) - [The Demise of Deno](https://kitsonkelly.com/posts/demise-of-deno)
 * [2026-12-03, 13:56:27](https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome) - [1.1.1.1 is a palindrome](https://cachebag.sh/journal/palindrome/)
 * [2026-12-03, 10:40:52](https://lobste.rs/s/pqbxd3/nixos_26_11_released) - [NixOS 26.11 released](https://nixos.org/blog/announcements/2026/nixos-2611/)
-* [2026-12-02, 16:29:47](https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post) - [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
 ## [Archives](archives/index.md)
 
