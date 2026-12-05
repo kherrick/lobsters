@@ -1,10 +1,11 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-05, 08:24:22](https://lobste.rs/s/k9tob0/rust_post_quantum_cryptography_you) - [Rust, Post-Quantum Cryptography, and You](https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/)
+* [2026-12-05, 17:50:49](https://lobste.rs/s/kywhgy/metronomes_javascript_2019) - [Metronomes in JavaScript (2019)](https://meowni.ca/posts/metronomes/)
+* [2026-12-05, 17:09:10](https://lobste.rs/s/0ltzfu/capitulation_address_realise_software) - [Capitulation Address: Realise Software for Social Need](https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html)
+* [2026-12-05, 13:59:52](https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with) - [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
 * [2026-12-05, 07:57:55](https://lobste.rs/s/9brqxl/software_purpose_built_for_nix) - [Software purpose built for Nix](https://fzakaria.com/2026/12/04/software-purpose-built-for-nix)
 * [2026-12-05, 07:20:33](https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing) - [Snapshot tests in Gleam: smarter testing, less work](https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW)
 * [2026-12-05, 02:27:35](https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd) - [ASCII Validation from 2.5 to 114 GB/s with SIMD](https://modulovalue.com/blog/vectorizing-ascii-decoding/)
-* [2026-12-04, 23:18:19](https://lobste.rs/s/cujf0y/zx_spectrum_next_why_speccy_still_has) - [ZX Spectrum Next: why the Speccy still has a future](https://www.spritefountain.com/zx-spectrum-next/)
 * [2026-12-04, 21:51:50](https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on) - [A Statement on Replacing Ed25519, and on Quantum-Secure polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation)
 * [2026-12-04, 21:50:51](https://lobste.rs/s/m0ralg/package_conflict_management_build) - [Package Conflict Management and Build System Documentation](https://ziglang.org/devlog/2026/#2026-12-04)
 * [2026-12-04, 21:30:04](https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings) - [Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta](https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta)
@@ -22,7 +23,6 @@
 * [2026-12-03, 20:56:06](https://lobste.rs/s/o2hrj6/i_can_t_type_hindustani_into_my_terminal) - [I can’t type Hindustani into my terminal emulator, and that makes me very sad](https://ankursethi.com/blog/terminal-emulators-complex-scripts/)
 * [2026-12-03, 19:04:00](https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp) - [An interactive reading of the leaked Windows XP source code](https://lr0.org/blog/p/winxp/)
 * [2026-12-03, 18:37:43](https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone) - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-* [2026-12-03, 15:23:49](https://lobste.rs/s/ikt7eo/demise_deno) - [The Demise of Deno](https://kitsonkelly.com/posts/demise-of-deno)
 * [2026-12-03, 13:56:27](https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome) - [1.1.1.1 is a palindrome](https://cachebag.sh/journal/palindrome/)
 * [2026-12-03, 10:40:52](https://lobste.rs/s/pqbxd3/nixos_26_11_released) - [NixOS 26.11 released](https://nixos.org/blog/announcements/2026/nixos-2611/)
 
