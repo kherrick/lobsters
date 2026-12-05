@@ -1,12 +1,32 @@
 [
   [
     [
-      "2026-12-05, 08:24:22",
-      "https://lobste.rs/s/k9tob0/rust_post_quantum_cryptography_you"
+      "2026-12-05, 17:50:49",
+      "https://lobste.rs/s/kywhgy/metronomes_javascript_2019"
     ],
     [
-      "Rust, Post-Quantum Cryptography, and You",
-      "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/"
+      "Metronomes in JavaScript (2019)",
+      "https://meowni.ca/posts/metronomes/"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 17:09:10",
+      "https://lobste.rs/s/0ltzfu/capitulation_address_realise_software"
+    ],
+    [
+      "Capitulation Address: Realise Software for Social Need",
+      "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 13:59:52",
+      "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"
+    ],
+    [
+      "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
     ]
   ],
   [
@@ -37,16 +57,6 @@
     [
       "ASCII Validation from 2.5 to 114 GB/s with SIMD",
       "https://modulovalue.com/blog/vectorizing-ascii-decoding/"
-    ]
-  ],
-  [
-    [
-      "2026-12-04, 23:18:19",
-      "https://lobste.rs/s/cujf0y/zx_spectrum_next_why_speccy_still_has"
-    ],
-    [
-      "ZX Spectrum Next: why the Speccy still has a future",
-      "https://www.spritefountain.com/zx-spectrum-next/"
     ]
   ],
   [
@@ -217,16 +227,6 @@
     [
       "Rex is now available to everyone",
       "https://www.superlogical.com/updates/rex-available-to-everyone"
-    ]
-  ],
-  [
-    [
-      "2026-12-03, 15:23:49",
-      "https://lobste.rs/s/ikt7eo/demise_deno"
-    ],
-    [
-      "The Demise of Deno",
-      "https://kitsonkelly.com/posts/demise-of-deno"
     ]
   ],
   [
