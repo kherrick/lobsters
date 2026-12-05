@@ -4,6 +4,14 @@
 
 ### [Archives](../../index.md) for [2026-12-04](index.md)
 
+* [2026-12-04, 23:45:10](https://lobste.rs/s/vie7rg/introducing_tanstack_oracles) - [Introducing TanStack Oracles](https://tanstack.com/blog/introducing-tanstack-oracles)
+* [2026-12-04, 23:18:19](https://lobste.rs/s/cujf0y/zx_spectrum_next_why_speccy_still_has) - [ZX Spectrum Next: why the Speccy still has a future](https://www.spritefountain.com/zx-spectrum-next/)
+* [2026-12-04, 21:51:50](https://lobste.rs/s/uir4sf/statement_on_replacing_ed25519_on) - [A Statement on Replacing Ed25519, and on Quantum-Secure polyproto](https://polyproto.org/blog/2026/12/04/pqc-situation)
+* [2026-12-04, 21:50:51](https://lobste.rs/s/m0ralg/package_conflict_management_build) - [Package Conflict Management and Build System Documentation](https://ziglang.org/devlog/2026/#2026-12-04)
+* [2026-12-04, 21:30:04](https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings) - [Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta](https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta)
+* [2026-12-04, 21:08:11](https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me) - [luaj, an implementation of Lua for JVM/J2ME](http://luaj.org/luaj/3.0/README.html)
+* [2026-12-04, 20:34:00](https://lobste.rs/s/xibh7v/post_quantum_github_ssh) - [Post-Quantum GitHub SSH](https://bauer.codes/post/2026/12/post-quantum-github-ssh/)
+* [2026-12-04, 20:27:31](https://lobste.rs/s/emsxni/towards_proof_authorship) - [Towards Proof of Authorship](https://evancz.dev/towards-proof-of-authorship)
 * [2026-12-04, 18:05:06](https://lobste.rs/s/nbq8tf/future_lume) - [The future of Lume](https://lume.land/blog/posts/lume-4/)
 * [2026-12-04, 17:56:41](https://lobste.rs/s/i5xgee/t480_is_back_my_freebsd_15_1_laptop_from) - [The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser](https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser/)
 * [2026-12-04, 12:13:36](https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model) - [An OS with no threads - The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
