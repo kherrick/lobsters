@@ -1,12 +1,42 @@
 [
   [
     [
-      "2026-12-04, 23:45:10",
-      "https://lobste.rs/s/vie7rg/introducing_tanstack_oracles"
+      "2026-12-05, 08:24:22",
+      "https://lobste.rs/s/k9tob0/rust_post_quantum_cryptography_you"
     ],
     [
-      "Introducing TanStack Oracles",
-      "https://tanstack.com/blog/introducing-tanstack-oracles"
+      "Rust, Post-Quantum Cryptography, and You",
+      "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 07:57:55",
+      "https://lobste.rs/s/9brqxl/software_purpose_built_for_nix"
+    ],
+    [
+      "Software purpose built for Nix",
+      "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 07:20:33",
+      "https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing"
+    ],
+    [
+      "Snapshot tests in Gleam: smarter testing, less work",
+      "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW"
+    ]
+  ],
+  [
+    [
+      "2026-12-05, 02:27:35",
+      "https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd"
+    ],
+    [
+      "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "https://modulovalue.com/blog/vectorizing-ascii-decoding/"
     ]
   ],
   [
@@ -181,32 +211,12 @@
   ],
   [
     [
-      "2026-12-03, 18:47:42",
-      "https://lobste.rs/s/0niwef/interview_with_dov_alperin_from"
-    ],
-    [
-      "Interview with Dov Alperin from Materialize on (streaming) databases",
-      "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1"
-    ]
-  ],
-  [
-    [
       "2026-12-03, 18:37:43",
       "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"
     ],
     [
       "Rex is now available to everyone",
       "https://www.superlogical.com/updates/rex-available-to-everyone"
-    ]
-  ],
-  [
-    [
-      "2026-12-03, 17:15:25",
-      "https://lobste.rs/s/q0vhdo/why_x86_is_unfathomably_bloated"
-    ],
-    [
-      "Why x86 is unfathomably bloated",
-      "https://oxetene.net/why-x86-is-unfathomably-bloated/"
     ]
   ],
   [
@@ -237,16 +247,6 @@
     [
       "NixOS 26.11 released",
       "https://nixos.org/blog/announcements/2026/nixos-2611/"
-    ]
-  ],
-  [
-    [
-      "2026-12-02, 16:29:47",
-      "https://lobste.rs/s/ysw16u/nsa_advises_immediate_transition_post"
-    ],
-    [
-      "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
-      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
     ]
   ]
 ]
