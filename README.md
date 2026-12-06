@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-06, 06:13:39](https://lobste.rs/s/lzzjns/aseprite_model_maker_3d) - [Aseprite Model Maker 3D](https://puszke.itch.io/asepritemodelmaker)
 * [2026-12-05, 22:41:52](https://lobste.rs/s/q13ncs/why_we_fail_build_software) - [Why we fail to build software](https://www.youtube.com/watch?v=vwCx2FraWYg)
 * [2026-12-05, 21:54:51](https://lobste.rs/s/z7o2fl/nixos_deployment_tool_colmena_0_6_0) - [NixOS deployment tool Colmena 0.6.0 released](https://discourse.nixos.org/t/colmena-0-6-0-released/81681)
 * [2026-12-05, 21:49:17](https://lobste.rs/s/iczq80/minisign_2_is_here) - [Minisign 2 is here](https://00f.net/2026/12/04/minisign2/)
@@ -24,7 +25,6 @@
 * [2026-12-03, 22:33:57](https://lobste.rs/s/rwi43l/how_i_almost_found_emudhra_d_4_private_key) - [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
 * [2026-12-03, 19:04:00](https://lobste.rs/s/9evvol/interactive_reading_leaked_windows_xp) - [An interactive reading of the leaked Windows XP source code](https://lr0.org/blog/p/winxp/)
 * [2026-12-03, 18:37:43](https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone) - [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-* [2026-12-03, 13:56:27](https://lobste.rs/s/fyhs2z/1_1_1_1_is_palindrome) - [1.1.1.1 is a palindrome](https://cachebag.sh/journal/palindrome/)
 
 ## [Archives](archives/index.md)
 
