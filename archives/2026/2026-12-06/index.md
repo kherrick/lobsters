@@ -4,6 +4,10 @@
 
 ### [Archives](../../index.md) for [2026-12-06](index.md)
 
+* [2026-12-06, 21:35:36](https://lobste.rs/s/cljmxt/last_human_release_sqlite) - [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite)
+* [2026-12-06, 20:37:24](https://lobste.rs/s/msspgy/expert_commentaries_on_ai_generated) - [Expert commentaries on AI-generated mathematical proofs](https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf)
+* [2026-12-06, 18:51:47](https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling) - [What are the filter / map / reduce of error handling?](https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/)
+* [2026-12-06, 16:56:33](https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core) - [Intel Hyper-Threading bug in multiple Core CPU generations](https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html)
 * [2026-12-06, 15:03:52](https://lobste.rs/s/hsfd0y/for_random_numbers_on_gpu_encrypt_counter) - [For random numbers on the GPU, encrypt a counter](https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/)
 * [2026-12-06, 14:27:51](https://lobste.rs/s/qlrrtq/turning_bird_configuration_language) - [Turning BIRD configuration language into NixOS modules through lexer and parser specifications](https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302)
 * [2026-12-06, 12:24:28](https://lobste.rs/s/y3rwr8/programming_domain_warping_water_fire) - [Programming Domain Warping: Water, Fire and everything in between](https://www.youtube.com/watch?v=AVTuFuE55Pg)

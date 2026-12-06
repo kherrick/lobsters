@@ -1,5 +1,9 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-06, 21:35:36](https://lobste.rs/s/cljmxt/last_human_release_sqlite) - [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite)
+* [2026-12-06, 20:37:24](https://lobste.rs/s/msspgy/expert_commentaries_on_ai_generated) - [Expert commentaries on AI-generated mathematical proofs](https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf)
+* [2026-12-06, 18:51:47](https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling) - [What are the filter / map / reduce of error handling?](https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/)
+* [2026-12-06, 16:56:33](https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core) - [Intel Hyper-Threading bug in multiple Core CPU generations](https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html)
 * [2026-12-06, 15:03:52](https://lobste.rs/s/hsfd0y/for_random_numbers_on_gpu_encrypt_counter) - [For random numbers on the GPU, encrypt a counter](https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/)
 * [2026-12-06, 14:27:51](https://lobste.rs/s/qlrrtq/turning_bird_configuration_language) - [Turning BIRD configuration language into NixOS modules through lexer and parser specifications](https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302)
 * [2026-12-06, 12:24:28](https://lobste.rs/s/y3rwr8/programming_domain_warping_water_fire) - [Programming Domain Warping: Water, Fire and everything in between](https://www.youtube.com/watch?v=AVTuFuE55Pg)
@@ -20,10 +24,6 @@
 * [2026-12-05, 07:20:33](https://lobste.rs/s/xeds0u/snapshot_tests_gleam_smarter_testing) - [Snapshot tests in Gleam: smarter testing, less work](https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW)
 * [2026-12-05, 02:27:35](https://lobste.rs/s/1xfdnt/ascii_validation_from_2_5_114_gb_s_with_simd) - [ASCII Validation from 2.5 to 114 GB/s with SIMD](https://modulovalue.com/blog/vectorizing-ascii-decoding/)
 * [2026-12-04, 21:50:51](https://lobste.rs/s/m0ralg/package_conflict_management_build) - [Package Conflict Management and Build System Documentation](https://ziglang.org/devlog/2026/#2026-12-04)
-* [2026-12-04, 21:30:04](https://lobste.rs/s/3uef4o/easy_anti_cheat_for_linux_v2_brings) - [Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta](https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta)
-* [2026-12-04, 21:08:11](https://lobste.rs/s/ynzpcm/luaj_implementation_lua_for_jvm_j2me) - [luaj, an implementation of Lua for JVM/J2ME](http://luaj.org/luaj/3.0/README.html)
-* [2026-12-04, 20:27:31](https://lobste.rs/s/emsxni/towards_proof_authorship) - [Towards Proof of Authorship](https://evancz.dev/towards-proof-of-authorship)
-* [2026-12-04, 18:05:06](https://lobste.rs/s/nbq8tf/future_lume) - [The future of Lume](https://lume.land/blog/posts/lume-4/)
 * [2026-12-04, 12:13:36](https://lobste.rs/s/kr9sku/os_with_no_threads_actor_model) - [An OS with no threads - The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
 
 ## [Archives](archives/index.md)
