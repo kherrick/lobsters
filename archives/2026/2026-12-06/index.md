@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-06](index.md)
 
+* [2026-12-06, 23:25:42](https://lobste.rs/s/l0hqnc/create_your_own_tla_tools) - [Create your own TLA+ tools](https://ahelwer.ca/post/2026-12-06-tla-tutorial/)
 * [2026-12-06, 21:35:36](https://lobste.rs/s/cljmxt/last_human_release_sqlite) - [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite)
 * [2026-12-06, 20:37:24](https://lobste.rs/s/msspgy/expert_commentaries_on_ai_generated) - [Expert commentaries on AI-generated mathematical proofs](https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf)
 * [2026-12-06, 18:51:47](https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling) - [What are the filter / map / reduce of error handling?](https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/)
