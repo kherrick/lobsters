@@ -4,6 +4,15 @@
 
 ### [Archives](../../index.md) for [2026-12-07](index.md)
 
+* [2026-12-07, 22:33:54](https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override) - [If you use Tokio, you should override the default allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/)
+* [2026-12-07, 22:03:33](https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve) - [Unprivileged Linux TCP port hijack (CVE-2026-143532)](https://agus.red/writeups/tcp-port-hijack/)
+* [2026-12-07, 21:41:47](https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul) - [Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies](https://arxiv.org/abs/2612.07426)
+* [2026-12-07, 20:28:11](https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust) - [How to Stop Generic Type Explosion in Rust](https://edvong.com/stop-generic-type-explosion/)
+* [2026-12-07, 20:22:45](https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no) - [Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly](https://kerkour.com/rust-fast-cryptography)
+* [2026-12-07, 18:40:33](https://lobste.rs/s/5bvl2n/more_progress_on_book) - [More progress on the book](https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/)
+* [2026-12-07, 17:28:30](https://lobste.rs/s/xjqjem/github_needs_collective_moderation) - [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
+* [2026-12-07, 16:25:49](https://lobste.rs/s/kyajp0/security_incident_follow_up) - [Security incident follow-up](https://hex.pm/blog/security-incident-follow-up)
+* [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
 * [2026-12-07, 14:08:49](https://lobste.rs/s/hcx5ym/certirocq_verified_compiler) - [The CertiRocq Verified Compiler](https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/)
 * [2026-12-07, 13:58:27](https://lobste.rs/s/y9vqdq/document_everything) - [Document Everything](https://gracefulliberty.com/articles/document-everything/)
 * [2026-12-07, 13:32:28](https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all) - [Sans AI reads fine to AI. It doesn't read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai)
