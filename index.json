@@ -1,6 +1,126 @@
 [
   [
     [
+      "2026-12-08, 03:14:49",
+      "https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann"
+    ],
+    [
+      "Gödel’s letter to von Neumann",
+      "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 01:29:41",
+      "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"
+    ],
+    [
+      "Finding a zero-day RCE in Zoom's custom video codec",
+      "https://mrbruh.com/zoom/"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 00:14:13",
+      "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n"
+    ],
+    [
+      "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 22:33:54",
+      "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
+    ],
+    [
+      "If you use Tokio, you should override the default allocator",
+      "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 22:03:33",
+      "https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve"
+    ],
+    [
+      "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+      "https://agus.red/writeups/tcp-port-hijack/"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 21:41:47",
+      "https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul"
+    ],
+    [
+      "Exit Signs: a Deep Dive into the Backhaul Infrastructure of User-Installed Residential Proxies",
+      "https://arxiv.org/abs/2612.07426"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 20:28:11",
+      "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust"
+    ],
+    [
+      "How to Stop Generic Type Explosion in Rust",
+      "https://edvong.com/stop-generic-type-explosion/"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 20:22:45",
+      "https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no"
+    ],
+    [
+      "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+      "https://kerkour.com/rust-fast-cryptography"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 18:40:33",
+      "https://lobste.rs/s/5bvl2n/more_progress_on_book"
+    ],
+    [
+      "More progress on the book",
+      "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 17:28:30",
+      "https://lobste.rs/s/xjqjem/github_needs_collective_moderation"
+    ],
+    [
+      "GitHub needs collective moderation primitives",
+      "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 16:25:49",
+      "https://lobste.rs/s/kyajp0/security_incident_follow_up"
+    ],
+    [
+      "Security incident follow-up",
+      "https://hex.pm/blog/security-incident-follow-up"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 15:58:54",
+      "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"
+    ],
+    [
+      "The Tech Stack for My First Book",
+      "https://refactoringenglish.com/blog/tech-stack-first-book/"
+    ]
+  ],
+  [
+    [
       "2026-12-07, 14:08:49",
       "https://lobste.rs/s/hcx5ym/certirocq_verified_compiler"
     ],
@@ -31,32 +151,12 @@
   ],
   [
     [
-      "2026-12-07, 12:59:28",
-      "https://lobste.rs/s/85jkza/you_really_shouldn_t_vibe_code_newsletter"
-    ],
-    [
-      "You really shouldn't vibe code a newsletter app",
-      "https://buttondown.com/blog/vibe-coding-a-newsletter-app"
-    ]
-  ],
-  [
-    [
       "2026-12-07, 12:49:53",
       "https://lobste.rs/s/7qmuih/shallow_dive_into_formal_verification"
     ],
     [
       "A shallow dive into formal verification",
       "https://vitalik.eth.limo/general/2026/05/18/fv.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 12:44:15",
-      "https://lobste.rs/s/crqqwj/algebra_pixels"
-    ],
-    [
-      "The Algebra of Pixels",
-      "https://ddawnlll.github.io/hokka-browser/blog/the-algebra-of-pixels.html?lang=en"
     ]
   ],
   [
@@ -81,16 +181,6 @@
   ],
   [
     [
-      "2026-12-07, 11:15:07",
-      "https://lobste.rs/s/l0g9fr/test_19_llms_for_compliance_with_agents_md"
-    ],
-    [
-      "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
-      "https://blog.goose.love/posts/agents-md-benchmarks/"
-    ]
-  ],
-  [
-    [
       "2026-12-07, 11:00:16",
       "https://lobste.rs/s/umppdv/economics_be_damned"
     ],
@@ -111,16 +201,6 @@
   ],
   [
     [
-      "2026-12-07, 09:57:31",
-      "https://lobste.rs/s/rmmym3/command_element"
-    ],
-    [
-      "The command element",
-      "https://heydonworks.com/article/the-command-element/"
-    ]
-  ],
-  [
-    [
       "2026-12-07, 08:50:45",
       "https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous"
     ],
@@ -131,32 +211,12 @@
   ],
   [
     [
-      "2026-12-07, 08:44:45",
-      "https://lobste.rs/s/w8bjt1/wave_data_leaks_japan_comes_from_single"
-    ],
-    [
-      "A Wave of Data Leaks in Japan Comes From a Single Marketing Tool",
-      "https://unseen-japan.com/karte-data-leak-japan-banks/"
-    ]
-  ],
-  [
-    [
       "2026-12-07, 08:18:16",
       "https://lobste.rs/s/e9pgdz/steadfast_update_iii_it_s_coming_together"
     ],
     [
       "Steadfast Update III - It's Coming Together",
       "https://noteflakes.com/articles/2026-12-07-steadfast-update-3"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 02:04:23",
-      "https://lobste.rs/s/8cy20r/avent_tinygo_go_inline"
-    ],
-    [
-      "Avent of TinyGo: //go:inline",
-      "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline"
     ]
   ],
   [
@@ -187,66 +247,6 @@
     [
       "What are the filter / map / reduce of error handling?",
       "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 16:56:33",
-      "https://lobste.rs/s/kghacv/intel_hyper_threading_bug_multiple_core"
-    ],
-    [
-      "Intel Hyper-Threading bug in multiple Core CPU generations",
-      "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 15:03:52",
-      "https://lobste.rs/s/hsfd0y/for_random_numbers_on_gpu_encrypt_counter"
-    ],
-    [
-      "For random numbers on the GPU, encrypt a counter",
-      "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 11:46:49",
-      "https://lobste.rs/s/k23mxz/intel_xe3_vs_apple_m2_bfloat16_gap"
-    ],
-    [
-      "Intel Xe3 vs Apple M2 bfloat16 gap",
-      "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 06:52:30",
-      "https://lobste.rs/s/m5f4ly/embedded_rust_from_scratch"
-    ],
-    [
-      "Embedded Rust from Scratch",
-      "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 06:13:39",
-      "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"
-    ],
-    [
-      "Aseprite Model Maker 3D",
-      "https://puszke.itch.io/asepritemodelmaker"
-    ]
-  ],
-  [
-    [
-      "2026-12-05, 13:59:52",
-      "https://lobste.rs/s/zr7ndo/my_second_hand_5g_router_came_with"
-    ],
-    [
-      "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
     ]
   ]
 ]
