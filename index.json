@@ -1,6 +1,76 @@
 [
   [
     [
+      "2026-12-08, 14:37:00",
+      "https://lobste.rs/s/vzrw2t/donald_knuth_near_end_lesswrong"
+    ],
+    [
+      "Donald Knuth, Near The End — LessWrong",
+      "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 14:09:31",
+      "https://lobste.rs/s/gkzv9c/life_fastlanes_2024"
+    ],
+    [
+      "Life in the fastlanes (2024)",
+      "https://spiraldb.com/blog/life-in-the-fastlanes"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 13:53:19",
+      "https://lobste.rs/s/trcolx/incident_report_ingestion_outage"
+    ],
+    [
+      "Incident Report: Ingestion Outage",
+      "https://www.honeycomb.io/blog/incident-report-ingestion-outage"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 12:55:39",
+      "https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum"
+    ],
+    [
+      "From Sequential to Parallel Maximum Subarray Sum",
+      "https://liljedue.dk/blog/maximum-subarray-sum/"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 12:40:52",
+      "https://lobste.rs/s/ho8uxc/how_find_upgrade_ssh_pgp_keys_using_p_256"
+    ],
+    [
+      "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 08:17:16",
+      "https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux"
+    ],
+    [
+      "Playing Whack-a-Mole with Syslinux",
+      "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 04:37:20",
+      "https://lobste.rs/s/htwgu1/practical_recommendations_from_nsa"
+    ],
+    [
+      "Practical recommendations from the NSA cryptography advisory",
+      "https://hashman.ca/nsa-advisory/"
+    ]
+  ],
+  [
+    [
       "2026-12-08, 03:14:49",
       "https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann"
     ],
@@ -81,16 +151,6 @@
   ],
   [
     [
-      "2026-12-07, 18:40:33",
-      "https://lobste.rs/s/5bvl2n/more_progress_on_book"
-    ],
-    [
-      "More progress on the book",
-      "https://patternsinfp.wordpress.com/2026/11/29/more-progress-on-the-book/"
-    ]
-  ],
-  [
-    [
       "2026-12-07, 17:28:30",
       "https://lobste.rs/s/xjqjem/github_needs_collective_moderation"
     ],
@@ -151,16 +211,6 @@
   ],
   [
     [
-      "2026-12-07, 12:49:53",
-      "https://lobste.rs/s/7qmuih/shallow_dive_into_formal_verification"
-    ],
-    [
-      "A shallow dive into formal verification",
-      "https://vitalik.eth.limo/general/2026/05/18/fv.html"
-    ]
-  ],
-  [
-    [
       "2026-12-07, 12:34:03",
       "https://lobste.rs/s/31am7r/what_are_you_doing_this_week"
     ],
@@ -197,56 +247,6 @@
     [
       "Yes, P-256 is probably cooked",
       "https://www.int08h.com/post/how-cooked-are-your-keys/"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 08:50:45",
-      "https://lobste.rs/s/rrb90x/using_4016017_threads_asynchronous"
-    ],
-    [
-      "Using 4016017 threads and asynchronous exceptions to solve AoC1.1",
-      "https://alt-romes.github.io/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 08:18:16",
-      "https://lobste.rs/s/e9pgdz/steadfast_update_iii_it_s_coming_together"
-    ],
-    [
-      "Steadfast Update III - It's Coming Together",
-      "https://noteflakes.com/articles/2026-12-07-steadfast-update-3"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 23:25:42",
-      "https://lobste.rs/s/l0hqnc/create_your_own_tla_tools"
-    ],
-    [
-      "Create your own TLA+ tools",
-      "https://ahelwer.ca/post/2026-12-06-tla-tutorial/"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 21:35:36",
-      "https://lobste.rs/s/cljmxt/last_human_release_sqlite"
-    ],
-    [
-      "The Last Human Release of SQLite",
-      "https://hackernoon.com/the-last-human-release-of-sqlite"
-    ]
-  ],
-  [
-    [
-      "2026-12-06, 18:51:47",
-      "https://lobste.rs/s/s0vewy/what_are_filter_map_reduce_error_handling"
-    ],
-    [
-      "What are the filter / map / reduce of error handling?",
-      "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/"
     ]
   ]
 ]
