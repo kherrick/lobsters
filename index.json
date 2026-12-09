@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 08:15:30",
+      "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis"
+    ],
+    [
+      "NemesIIS: The Path to RCE in Microsoft IIS",
+      "https://www.slcyber.io/research/nemesiis-writeup"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 03:39:36",
       "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting"
     ],
@@ -187,16 +197,6 @@
     [
       "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
       "https://agus.red/writeups/tcp-port-hijack/"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 20:28:11",
-      "https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust"
-    ],
-    [
-      "How to Stop Generic Type Explosion in Rust",
-      "https://edvong.com/stop-generic-type-explosion/"
     ]
   ],
   [
