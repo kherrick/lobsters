@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
+* [2026-12-09, 14:28:04](https://lobste.rs/s/i6eqse/hardware_state_read_out_kernel_mode) - [Hardware State Read-Out in Kernel Mode-Setting (KMS)](https://www.mripard.dev/2026/12/09/drm-state-readout.html)
 * [2026-12-09, 13:16:50](https://lobste.rs/s/wyzljm/ant_programming_language) - [Ant Programming Language](https://ant-lang.org)
 * [2026-12-09, 11:44:20](https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680) - [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 * [2026-12-09, 11:32:59](https://lobste.rs/s/xgseza/chrome_switched_config_signing_from_p_256) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://chromium-review.googlesource.com/c/chromium/src/+/8845209)
@@ -15,9 +17,7 @@
 * [2026-12-08, 16:16:08](https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust) - [Anneal : Formal verification for Rust programs in Lean 4](https://anneal.rs/)
 * [2026-12-08, 16:14:06](https://lobste.rs/s/cghdnp/open_letter_web_framework_authors) - [An open letter to web framework authors](https://open-letter-web-devs.stardustdb.com/)
 * [2026-12-08, 15:53:10](https://lobste.rs/s/1uvn7d/formatting_code_blocks_html) - [Formatting code blocks in HTML](https://ratfactor.com/cards/html-code-blocks)
-* [2026-12-08, 14:09:31](https://lobste.rs/s/gkzv9c/life_fastlanes_2024) - [Life in the fastlanes (2024)](https://spiraldb.com/blog/life-in-the-fastlanes)
 * [2026-12-08, 13:53:19](https://lobste.rs/s/trcolx/incident_report_ingestion_outage) - [Incident Report: Ingestion Outage](https://www.honeycomb.io/blog/incident-report-ingestion-outage)
-* [2026-12-08, 12:55:39](https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum) - [From Sequential to Parallel Maximum Subarray Sum](https://liljedue.dk/blog/maximum-subarray-sum/)
 * [2026-12-08, 08:17:16](https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux) - [Playing Whack-a-Mole with Syslinux](https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/)
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
 * [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)

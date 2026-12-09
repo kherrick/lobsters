@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
+* [2026-12-09, 14:28:04](https://lobste.rs/s/i6eqse/hardware_state_read_out_kernel_mode) - [Hardware State Read-Out in Kernel Mode-Setting (KMS)](https://www.mripard.dev/2026/12/09/drm-state-readout.html)
 * [2026-12-09, 13:16:50](https://lobste.rs/s/wyzljm/ant_programming_language) - [Ant Programming Language](https://ant-lang.org)
 * [2026-12-09, 11:44:20](https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680) - [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 * [2026-12-09, 11:34:53](https://lobste.rs/s/ydknen/how_write_philosophy_essay) - [How To Write a Philosophy Essay](https://www.philosophy-olympiad.org/wp-content/uploads/2017/01/IPO_Essay_Guide.pdf)
