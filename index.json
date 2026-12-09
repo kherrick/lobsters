@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 18:36:16",
+      "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"
+    ],
+    [
+      "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "https://neovim.io/news/release-0.13/"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 18:32:59",
       "https://lobste.rs/s/o9d9yn/hologram_v0_13_r_i_p_loading_spinner"
     ],
@@ -207,16 +217,6 @@
     [
       "Incident Report: Ingestion Outage",
       "https://www.honeycomb.io/blog/incident-report-ingestion-outage"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 08:17:16",
-      "https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux"
-    ],
-    [
-      "Playing Whack-a-Mole with Syslinux",
-      "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/"
     ]
   ],
   [
