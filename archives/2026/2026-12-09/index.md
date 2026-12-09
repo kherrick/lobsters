@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 15:39:34](https://lobste.rs/s/undly4/deriving_transducers) - [Deriving Transducers](https://jnkr.tech/blog/deriving-transducers)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 14:28:04](https://lobste.rs/s/i6eqse/hardware_state_read_out_kernel_mode) - [Hardware State Read-Out in Kernel Mode-Setting (KMS)](https://www.mripard.dev/2026/12/09/drm-state-readout.html)
 * [2026-12-09, 13:16:50](https://lobste.rs/s/wyzljm/ant_programming_language) - [Ant Programming Language](https://ant-lang.org)
