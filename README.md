@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 17:19:05](https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem) - [Solving the k8s-1m Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-09, 16:40:28](https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops) - [Managing Ubuntu desktops](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
 * [2026-12-09, 16:15:47](https://lobste.rs/s/ycaufc/post_quantum_cryptography_for_engineers) - [Post-Quantum Cryptography for Engineers (RFC 9958)](https://www.rfc-editor.org/rfc/rfc9958.html)
 * [2026-12-09, 15:39:34](https://lobste.rs/s/undly4/deriving_transducers) - [Deriving Transducers](https://jnkr.tech/blog/deriving-transducers)
@@ -21,7 +22,6 @@
 * [2026-12-08, 08:17:16](https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux) - [Playing Whack-a-Mole with Syslinux](https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/)
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
 * [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
-* [2026-12-07, 22:33:54](https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override) - [If you use Tokio, you should override the default allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/)
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
 * [2026-12-07, 13:58:27](https://lobste.rs/s/y9vqdq/document_everything) - [Document Everything](https://gracefulliberty.com/articles/document-everything/)
 * [2026-12-07, 13:32:28](https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all) - [Sans AI reads fine to AI. It doesn't read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai)
