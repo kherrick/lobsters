@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-09, 20:51:04",
+      "https://lobste.rs/s/jp9nh6/building_home_wifi_router"
+    ],
+    [
+      "Building a home wifi router",
+      "https://www.youtube.com/watch?v=XJ351LOvpf0"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 20:45:37",
+      "https://lobste.rs/s/uq89wc/et_tu_net"
+    ],
+    [
+      "Et tu .NET?",
+      "https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 20:44:26",
       "https://lobste.rs/s/t6xnxf/welcome_all_new_bluefin"
     ],
@@ -141,16 +161,6 @@
   ],
   [
     [
-      "2026-12-09, 03:30:39",
-      "https://lobste.rs/s/99gsup/homebrew_16k_sord_m5_cartridge_board"
-    ],
-    [
-      "A homebrew 16K Sord M5 cartridge board",
-      "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html"
-    ]
-  ],
-  [
-    [
       "2026-12-08, 23:03:28",
       "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"
     ],
@@ -227,16 +237,6 @@
     [
       "Gödel’s letter to von Neumann (1956)",
       "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 01:29:41",
-      "https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video"
-    ],
-    [
-      "Finding a zero-day RCE in Zoom's custom video codec",
-      "https://mrbruh.com/zoom/"
     ]
   ],
   [
