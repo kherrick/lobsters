@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
+* [2026-12-09, 20:45:37](https://lobste.rs/s/uq89wc/et_tu_net) - [Et tu .NET?](https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html)
 * [2026-12-09, 20:44:26](https://lobste.rs/s/t6xnxf/welcome_all_new_bluefin) - [Welcome to the all new Bluefin](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)
 * [2026-12-09, 20:03:53](https://lobste.rs/s/fsmvdh/systems_specs) - [Systems & Specs](https://people.csail.mit.edu/rachit/post/specs/)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
@@ -14,7 +16,6 @@
 * [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
 * [2026-12-09, 08:15:30](https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis) - [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup)
 * [2026-12-09, 03:39:36](https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting) - [Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
-* [2026-12-09, 03:30:39](https://lobste.rs/s/99gsup/homebrew_16k_sord_m5_cartridge_board) - [A homebrew 16K Sord M5 cartridge board](https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html)
 * [2026-12-08, 23:03:28](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde) - [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
 * [2026-12-08, 20:27:03](https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml) - [Who compiled the compiler? Verifying the OCaml bootstrap](https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/)
 * [2026-12-08, 18:49:35](https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm) - [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
@@ -23,7 +24,6 @@
 * [2026-12-08, 16:14:06](https://lobste.rs/s/cghdnp/open_letter_web_framework_authors) - [An open letter to web framework authors](https://open-letter-web-devs.stardustdb.com/)
 * [2026-12-08, 15:53:10](https://lobste.rs/s/1uvn7d/formatting_code_blocks_html) - [Formatting code blocks in HTML](https://ratfactor.com/cards/html-code-blocks)
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
-* [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
 
 ## [Archives](archives/index.md)

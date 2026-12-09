@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
+* [2026-12-09, 20:45:37](https://lobste.rs/s/uq89wc/et_tu_net) - [Et tu .NET?](https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html)
 * [2026-12-09, 20:44:26](https://lobste.rs/s/t6xnxf/welcome_all_new_bluefin) - [Welcome to the all new Bluefin](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)
 * [2026-12-09, 20:03:53](https://lobste.rs/s/fsmvdh/systems_specs) - [Systems & Specs](https://people.csail.mit.edu/rachit/post/specs/)
 * [2026-12-09, 19:56:56](https://lobste.rs/s/vtj53y/change_anything_on_this_site) - [Change anything on this site](https://levmiseri.com/changeme)
