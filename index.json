@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 11:32:59",
+      "https://lobste.rs/s/xgseza/chrome_switched_config_signing_from_p_256"
+    ],
+    [
+      "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "https://chromium-review.googlesource.com/c/chromium/src/+/8845209"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 10:38:00",
       "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup"
     ],
@@ -177,16 +187,6 @@
     [
       "Finding a zero-day RCE in Zoom's custom video codec",
       "https://mrbruh.com/zoom/"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 00:14:13",
-      "https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n"
-    ],
-    [
-      "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
     ]
   ],
   [
