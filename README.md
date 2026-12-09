@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 18:32:59](https://lobste.rs/s/o9d9yn/hologram_v0_13_r_i_p_loading_spinner) - [Hologram v0.13: R.I.P. Loading Spinner](https://hologram.page/blog/hologram-v0-13)
 * [2026-12-09, 18:17:21](https://lobste.rs/s/qg0sap/quantum_attacks_on_elliptic_curve) - [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 17:19:05](https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem) - [Solving the k8s-1m Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-09, 16:40:28](https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops) - [Managing Ubuntu desktops](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
@@ -24,7 +25,6 @@
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
 * [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
-* [2026-12-07, 13:58:27](https://lobste.rs/s/y9vqdq/document_everything) - [Document Everything](https://gracefulliberty.com/articles/document-everything/)
 
 ## [Archives](archives/index.md)
 
