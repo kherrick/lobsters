@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-09, 03:39:36",
+      "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting"
+    ],
+    [
+      "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+      "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-09, 03:30:39",
+      "https://lobste.rs/s/99gsup/homebrew_16k_sord_m5_cartridge_board"
+    ],
+    [
+      "A homebrew 16K Sord M5 cartridge board",
+      "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html"
+    ]
+  ],
+  [
+    [
       "2026-12-08, 23:03:28",
       "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"
     ],
@@ -187,26 +207,6 @@
     [
       "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
       "https://kerkour.com/rust-fast-cryptography"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 17:28:30",
-      "https://lobste.rs/s/xjqjem/github_needs_collective_moderation"
-    ],
-    [
-      "GitHub needs collective moderation primitives",
-      "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 16:25:49",
-      "https://lobste.rs/s/kyajp0/security_incident_follow_up"
-    ],
-    [
-      "Security incident follow-up",
-      "https://hex.pm/blog/security-incident-follow-up"
     ]
   ],
   [
