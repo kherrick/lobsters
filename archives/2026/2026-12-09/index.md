@@ -4,5 +4,6 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 08:15:30](https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis) - [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup)
 * [2026-12-09, 03:39:36](https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting) - [Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-09, 03:30:39](https://lobste.rs/s/99gsup/homebrew_16k_sord_m5_cartridge_board) - [A homebrew 16K Sord M5 cartridge board](https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html)
