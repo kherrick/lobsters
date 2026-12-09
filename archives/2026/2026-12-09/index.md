@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 18:32:59](https://lobste.rs/s/o9d9yn/hologram_v0_13_r_i_p_loading_spinner) - [Hologram v0.13: R.I.P. Loading Spinner](https://hologram.page/blog/hologram-v0-13)
 * [2026-12-09, 18:17:21](https://lobste.rs/s/qg0sap/quantum_attacks_on_elliptic_curve) - [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 17:19:05](https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem) - [Solving the k8s-1m Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
