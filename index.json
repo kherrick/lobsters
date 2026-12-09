@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 17:19:05",
+      "https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem"
+    ],
+    [
+      "Solving the k8s-1m Problem",
+      "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 16:40:28",
       "https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops"
     ],
@@ -207,16 +217,6 @@
     [
       "Finding a zero-day RCE in Zoom's custom video codec",
       "https://mrbruh.com/zoom/"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 22:33:54",
-      "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
-    ],
-    [
-      "If you use Tokio, you should override the default allocator",
-      "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"
     ]
   ],
   [
