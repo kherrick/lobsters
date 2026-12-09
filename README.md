@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 16:15:47](https://lobste.rs/s/ycaufc/post_quantum_cryptography_for_engineers) - [Post-Quantum Cryptography for Engineers (RFC 9958)](https://www.rfc-editor.org/rfc/rfc9958.html)
 * [2026-12-09, 15:39:34](https://lobste.rs/s/undly4/deriving_transducers) - [Deriving Transducers](https://jnkr.tech/blog/deriving-transducers)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 14:28:04](https://lobste.rs/s/i6eqse/hardware_state_read_out_kernel_mode) - [Hardware State Read-Out in Kernel Mode-Setting (KMS)](https://www.mripard.dev/2026/12/09/drm-state-readout.html)
@@ -15,7 +16,6 @@
 * [2026-12-08, 16:16:08](https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust) - [Anneal : Formal verification for Rust programs in Lean 4](https://anneal.rs/)
 * [2026-12-08, 16:14:06](https://lobste.rs/s/cghdnp/open_letter_web_framework_authors) - [An open letter to web framework authors](https://open-letter-web-devs.stardustdb.com/)
 * [2026-12-08, 15:53:10](https://lobste.rs/s/1uvn7d/formatting_code_blocks_html) - [Formatting code blocks in HTML](https://ratfactor.com/cards/html-code-blocks)
-* [2026-12-08, 14:09:31](https://lobste.rs/s/gkzv9c/life_fastlanes_2024) - [Life in the fastlanes (2024)](https://spiraldb.com/blog/life-in-the-fastlanes)
 * [2026-12-08, 13:53:19](https://lobste.rs/s/trcolx/incident_report_ingestion_outage) - [Incident Report: Ingestion Outage](https://www.honeycomb.io/blog/incident-report-ingestion-outage)
 * [2026-12-08, 12:55:39](https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum) - [From Sequential to Parallel Maximum Subarray Sum](https://liljedue.dk/blog/maximum-subarray-sum/)
 * [2026-12-08, 08:17:16](https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux) - [Playing Whack-a-Mole with Syslinux](https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/)

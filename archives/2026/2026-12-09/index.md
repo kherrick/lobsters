@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 16:15:47](https://lobste.rs/s/ycaufc/post_quantum_cryptography_for_engineers) - [Post-Quantum Cryptography for Engineers (RFC 9958)](https://www.rfc-editor.org/rfc/rfc9958.html)
 * [2026-12-09, 15:39:34](https://lobste.rs/s/undly4/deriving_transducers) - [Deriving Transducers](https://jnkr.tech/blog/deriving-transducers)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 14:28:04](https://lobste.rs/s/i6eqse/hardware_state_read_out_kernel_mode) - [Hardware State Read-Out in Kernel Mode-Setting (KMS)](https://www.mripard.dev/2026/12/09/drm-state-readout.html)
