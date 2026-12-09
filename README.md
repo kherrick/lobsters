@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-09, 21:15:59](https://lobste.rs/s/dles2i/dynamicland_at_eyeo_2018) - [Dynamicland at Eyeo (2018)](https://dynamicland.org/2018/Dynamicland_at_Eyeo/)
+* [2026-12-09, 22:17:42](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets) - [Why UUIDs won't protect your secrets](https://alexsci.com/blog/uuids-and-idor/)
+* [2026-12-09, 22:11:29](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025) - [What type of UUID should I use? (2025)](https://owl.billpg.com/what-type-of-uuid-should-i-use/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
 * [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
 * [2026-12-09, 20:45:37](https://lobste.rs/s/uq89wc/et_tu_net) - [Et tu .NET?](https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html)
@@ -20,7 +21,6 @@
 * [2026-12-09, 03:39:36](https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting) - [Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
 * [2026-12-08, 23:03:28](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde) - [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
 * [2026-12-08, 20:27:03](https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml) - [Who compiled the compiler? Verifying the OCaml bootstrap](https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/)
-* [2026-12-08, 18:49:35](https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm) - [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
 * [2026-12-08, 18:09:06](https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job) - [Zig, C, Rust and Go: Which One for Which Job](https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/)
 * [2026-12-08, 16:16:08](https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust) - [Anneal : Formal verification for Rust programs in Lean 4](https://anneal.rs/)
 * [2026-12-08, 16:14:06](https://lobste.rs/s/cghdnp/open_letter_web_framework_authors) - [An open letter to web framework authors](https://open-letter-web-devs.stardustdb.com/)

@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 22:17:42](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets) - [Why UUIDs won't protect your secrets](https://alexsci.com/blog/uuids-and-idor/)
+* [2026-12-09, 22:11:29](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025) - [What type of UUID should I use? (2025)](https://owl.billpg.com/what-type-of-uuid-should-i-use/)
 * [2026-12-09, 21:29:00](https://lobste.rs/s/m0qv6p/state_post_quantum_cryptography_zig) - [The state of post-quantum cryptography in Zig](https://00f.net/2026/12/09/post-quantum-cryptography-in-zig/)
 * [2026-12-09, 21:15:59](https://lobste.rs/s/dles2i/dynamicland_at_eyeo_2018) - [Dynamicland at Eyeo (2018)](https://dynamicland.org/2018/Dynamicland_at_Eyeo/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
