@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
 * [2026-12-09, 10:05:03](https://lobste.rs/s/nz3htz/goldilocks_elliptic_curve_cryptography) - [Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
 * [2026-12-09, 08:15:30](https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis) - [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup)
 * [2026-12-09, 03:39:36](https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting) - [Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
@@ -18,7 +19,6 @@
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
 * [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
 * [2026-12-08, 00:14:13](https://lobste.rs/s/hrz9tm/what_ai_math_is_like_look_into_sub_n_log_n) - [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
-* [2026-12-08, 00:11:48](https://lobste.rs/s/biy6xo/understanding_is_compression_problem) - [Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching](https://ncase.me/alexnot-paper/AlexNot2026.pdf)
 * [2026-12-07, 22:33:54](https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override) - [If you use Tokio, you should override the default allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/)
 * [2026-12-07, 22:03:33](https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve) - [Unprivileged Linux TCP port hijack (CVE-2026-143532)](https://agus.red/writeups/tcp-port-hijack/)
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)

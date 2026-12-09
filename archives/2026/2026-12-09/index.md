@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
 * [2026-12-09, 10:05:03](https://lobste.rs/s/nz3htz/goldilocks_elliptic_curve_cryptography) - [Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
 * [2026-12-09, 08:15:30](https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis) - [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup)
 * [2026-12-09, 03:39:36](https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting) - [Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
