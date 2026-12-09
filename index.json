@@ -221,16 +221,6 @@
   ],
   [
     [
-      "2026-12-07, 22:33:54",
-      "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
-    ],
-    [
-      "If you use Tokio, you should override the default allocator",
-      "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/"
-    ]
-  ],
-  [
-    [
       "2026-12-07, 15:58:54",
       "https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book"
     ],
@@ -247,6 +237,16 @@
     [
       "Document Everything",
       "https://gracefulliberty.com/articles/document-everything/"
+    ]
+  ],
+  [
+    [
+      "2026-12-07, 13:32:28",
+      "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"
+    ],
+    [
+      "Sans AI reads fine to AI. It doesn't read at all to me",
+      "https://xogium.me/sans-ai-reads-fine-to-ai"
     ]
   ]
 ]
