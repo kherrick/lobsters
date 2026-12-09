@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 21:29:00](https://lobste.rs/s/m0qv6p/state_post_quantum_cryptography_zig) - [The state of post-quantum cryptography in Zig](https://00f.net/2026/12/09/post-quantum-cryptography-in-zig/)
 * [2026-12-09, 21:15:59](https://lobste.rs/s/dles2i/dynamicland_at_eyeo_2018) - [Dynamicland at Eyeo (2018)](https://dynamicland.org/2018/Dynamicland_at_Eyeo/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
 * [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
