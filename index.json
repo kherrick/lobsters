@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 18:17:21",
+      "https://lobste.rs/s/qg0sap/quantum_attacks_on_elliptic_curve"
+    ],
+    [
+      "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
+      "https://arxiv.org/abs/2612.13694"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 17:19:05",
       "https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem"
     ],
@@ -237,16 +247,6 @@
     [
       "Document Everything",
       "https://gracefulliberty.com/articles/document-everything/"
-    ]
-  ],
-  [
-    [
-      "2026-12-07, 13:32:28",
-      "https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all"
-    ],
-    [
-      "Sans AI reads fine to AI. It doesn't read at all to me",
-      "https://xogium.me/sans-ai-reads-fine-to-ai"
     ]
   ]
 ]
