@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-09, 15:39:34",
+      "https://lobste.rs/s/undly4/deriving_transducers"
+    ],
+    [
+      "Deriving Transducers",
+      "https://jnkr.tech/blog/deriving-transducers"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 14:33:41",
       "https://lobste.rs/s/rdrc21/proofs_for_free"
     ],
@@ -167,16 +177,6 @@
     [
       "Incident Report: Ingestion Outage",
       "https://www.honeycomb.io/blog/incident-report-ingestion-outage"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 12:55:39",
-      "https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum"
-    ],
-    [
-      "From Sequential to Parallel Maximum Subarray Sum",
-      "https://liljedue.dk/blog/maximum-subarray-sum/"
     ]
   ],
   [
