@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 11:44:20](https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680) - [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 * [2026-12-09, 11:34:53](https://lobste.rs/s/ydknen/how_write_philosophy_essay) - [How To Write a Philosophy Essay](https://www.philosophy-olympiad.org/wp-content/uploads/2017/01/IPO_Essay_Guide.pdf)
 * [2026-12-09, 11:32:59](https://lobste.rs/s/xgseza/chrome_switched_config_signing_from_p_256) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://chromium-review.googlesource.com/c/chromium/src/+/8845209)
 * [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
@@ -24,7 +25,6 @@
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
 * [2026-12-07, 13:58:27](https://lobste.rs/s/y9vqdq/document_everything) - [Document Everything](https://gracefulliberty.com/articles/document-everything/)
 * [2026-12-07, 13:32:28](https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all) - [Sans AI reads fine to AI. It doesn't read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai)
-* [2026-12-07, 11:00:16](https://lobste.rs/s/umppdv/economics_be_damned) - [Economics be damned](https://blog.happyfellow.dev/economics-be-damned/)
 
 ## [Archives](archives/index.md)
 
