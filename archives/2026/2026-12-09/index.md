@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 20:44:26](https://lobste.rs/s/t6xnxf/welcome_all_new_bluefin) - [Welcome to the all new Bluefin](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)
 * [2026-12-09, 20:03:53](https://lobste.rs/s/fsmvdh/systems_specs) - [Systems & Specs](https://people.csail.mit.edu/rachit/post/specs/)
 * [2026-12-09, 19:56:56](https://lobste.rs/s/vtj53y/change_anything_on_this_site) - [Change anything on this site](https://levmiseri.com/changeme)
 * [2026-12-09, 19:44:42](https://lobste.rs/s/znxndv/peertube_org_is_now_open_for_sign_ups) - [PeerTube.org is now open for sign-ups](https://joinpeertube.org/news/peertube-org)

@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 20:44:26](https://lobste.rs/s/t6xnxf/welcome_all_new_bluefin) - [Welcome to the all new Bluefin](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/)
 * [2026-12-09, 20:03:53](https://lobste.rs/s/fsmvdh/systems_specs) - [Systems & Specs](https://people.csail.mit.edu/rachit/post/specs/)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 18:32:59](https://lobste.rs/s/o9d9yn/hologram_v0_13_r_i_p_loading_spinner) - [Hologram v0.13: R.I.P. Loading Spinner](https://hologram.page/blog/hologram-v0-13)
@@ -21,7 +22,6 @@
 * [2026-12-08, 16:16:08](https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust) - [Anneal : Formal verification for Rust programs in Lean 4](https://anneal.rs/)
 * [2026-12-08, 16:14:06](https://lobste.rs/s/cghdnp/open_letter_web_framework_authors) - [An open letter to web framework authors](https://open-letter-web-devs.stardustdb.com/)
 * [2026-12-08, 15:53:10](https://lobste.rs/s/1uvn7d/formatting_code_blocks_html) - [Formatting code blocks in HTML](https://ratfactor.com/cards/html-code-blocks)
-* [2026-12-08, 13:53:19](https://lobste.rs/s/trcolx/incident_report_ingestion_outage) - [Incident Report: Ingestion Outage](https://www.honeycomb.io/blog/incident-report-ingestion-outage)
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
 * [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
