@@ -51,16 +51,6 @@
   ],
   [
     [
-      "2026-12-09, 16:15:47",
-      "https://lobste.rs/s/ycaufc/post_quantum_cryptography_for_engineers"
-    ],
-    [
-      "Post-Quantum Cryptography for Engineers (RFC 9958)",
-      "https://www.rfc-editor.org/rfc/rfc9958.html"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 15:39:34",
       "https://lobste.rs/s/undly4/deriving_transducers"
     ],
@@ -217,6 +207,16 @@
     [
       "Incident Report: Ingestion Outage",
       "https://www.honeycomb.io/blog/incident-report-ingestion-outage"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 08:17:16",
+      "https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux"
+    ],
+    [
+      "Playing Whack-a-Mole with Syslinux",
+      "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/"
     ]
   ],
   [
