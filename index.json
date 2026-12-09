@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-09, 13:16:50",
-      "https://lobste.rs/s/wyzljm/ant_programming_language"
-    ],
-    [
-      "Ant Programming Language",
-      "https://ant-lang.org"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 11:44:20",
       "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680"
     ],
@@ -177,6 +167,16 @@
     [
       "Incident Report: Ingestion Outage",
       "https://www.honeycomb.io/blog/incident-report-ingestion-outage"
+    ]
+  ],
+  [
+    [
+      "2026-12-08, 12:55:39",
+      "https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum"
+    ],
+    [
+      "From Sequential to Parallel Maximum Subarray Sum",
+      "https://liljedue.dk/blog/maximum-subarray-sum/"
     ]
   ],
   [
