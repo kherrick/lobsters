@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 16:40:28](https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops) - [Managing Ubuntu desktops](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
 * [2026-12-09, 16:15:47](https://lobste.rs/s/ycaufc/post_quantum_cryptography_for_engineers) - [Post-Quantum Cryptography for Engineers (RFC 9958)](https://www.rfc-editor.org/rfc/rfc9958.html)
 * [2026-12-09, 15:39:34](https://lobste.rs/s/undly4/deriving_transducers) - [Deriving Transducers](https://jnkr.tech/blog/deriving-transducers)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
@@ -17,7 +18,6 @@
 * [2026-12-08, 16:14:06](https://lobste.rs/s/cghdnp/open_letter_web_framework_authors) - [An open letter to web framework authors](https://open-letter-web-devs.stardustdb.com/)
 * [2026-12-08, 15:53:10](https://lobste.rs/s/1uvn7d/formatting_code_blocks_html) - [Formatting code blocks in HTML](https://ratfactor.com/cards/html-code-blocks)
 * [2026-12-08, 13:53:19](https://lobste.rs/s/trcolx/incident_report_ingestion_outage) - [Incident Report: Ingestion Outage](https://www.honeycomb.io/blog/incident-report-ingestion-outage)
-* [2026-12-08, 12:55:39](https://lobste.rs/s/slm5p9/from_sequential_parallel_maximum) - [From Sequential to Parallel Maximum Subarray Sum](https://liljedue.dk/blog/maximum-subarray-sum/)
 * [2026-12-08, 08:17:16](https://lobste.rs/s/rmsuoi/playing_whack_mole_with_syslinux) - [Playing Whack-a-Mole with Syslinux](https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/)
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
 * [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
