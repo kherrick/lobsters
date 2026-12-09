@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 11:34:53](https://lobste.rs/s/ydknen/how_write_philosophy_essay) - [How To Write a Philosophy Essay](https://www.philosophy-olympiad.org/wp-content/uploads/2017/01/IPO_Essay_Guide.pdf)
 * [2026-12-09, 11:32:59](https://lobste.rs/s/xgseza/chrome_switched_config_signing_from_p_256) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://chromium-review.googlesource.com/c/chromium/src/+/8845209)
 * [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
 * [2026-12-09, 10:05:03](https://lobste.rs/s/nz3htz/goldilocks_elliptic_curve_cryptography) - [Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/)
@@ -20,7 +21,6 @@
 * [2026-12-08, 03:14:49](https://lobste.rs/s/7v6byd/godel_s_letter_von_neumann_1956) - [Gödel’s letter to von Neumann (1956)](https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf)
 * [2026-12-08, 01:29:41](https://lobste.rs/s/8fy0mt/finding_zero_day_rce_zoom_s_custom_video) - [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
 * [2026-12-07, 22:33:54](https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override) - [If you use Tokio, you should override the default allocator](https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/)
-* [2026-12-07, 22:03:33](https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve) - [Unprivileged Linux TCP port hijack (CVE-2026-143532)](https://agus.red/writeups/tcp-port-hijack/)
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
 * [2026-12-07, 13:58:27](https://lobste.rs/s/y9vqdq/document_everything) - [Document Everything](https://gracefulliberty.com/articles/document-everything/)
 * [2026-12-07, 13:32:28](https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all) - [Sans AI reads fine to AI. It doesn't read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai)
