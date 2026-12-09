@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-09, 03:39:36](https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting) - [Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
+* [2026-12-09, 03:30:39](https://lobste.rs/s/99gsup/homebrew_16k_sord_m5_cartridge_board) - [A homebrew 16K Sord M5 cartridge board](https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html)
 * [2026-12-08, 23:03:28](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde) - [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
 * [2026-12-08, 20:27:03](https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml) - [Who compiled the compiler? Verifying the OCaml bootstrap](https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/)
 * [2026-12-08, 18:49:35](https://lobste.rs/s/g2hqby/inside_intel_8087_chip_logarithm) - [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
@@ -19,8 +21,6 @@
 * [2026-12-07, 22:03:33](https://lobste.rs/s/cwtdvk/unprivileged_linux_tcp_port_hijack_cve) - [Unprivileged Linux TCP port hijack (CVE-2026-143532)](https://agus.red/writeups/tcp-port-hijack/)
 * [2026-12-07, 20:28:11](https://lobste.rs/s/gx3op0/how_stop_generic_type_explosion_rust) - [How to Stop Generic Type Explosion in Rust](https://edvong.com/stop-generic-type-explosion/)
 * [2026-12-07, 20:22:45](https://lobste.rs/s/2rjlel/modern_cryptography_is_fast_so_you_have_no) - [Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly](https://kerkour.com/rust-fast-cryptography)
-* [2026-12-07, 17:28:30](https://lobste.rs/s/xjqjem/github_needs_collective_moderation) - [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives)
-* [2026-12-07, 16:25:49](https://lobste.rs/s/kyajp0/security_incident_follow_up) - [Security incident follow-up](https://hex.pm/blog/security-incident-follow-up)
 * [2026-12-07, 15:58:54](https://lobste.rs/s/kffzv8/tech_stack_for_my_first_book) - [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/)
 * [2026-12-07, 13:58:27](https://lobste.rs/s/y9vqdq/document_everything) - [Document Everything](https://gracefulliberty.com/articles/document-everything/)
 * [2026-12-07, 13:32:28](https://lobste.rs/s/zvdlk0/sans_ai_reads_fine_ai_it_doesn_t_read_at_all) - [Sans AI reads fine to AI. It doesn't read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai)
