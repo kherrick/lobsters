@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-09](index.md)
 
+* [2026-12-09, 13:16:50](https://lobste.rs/s/wyzljm/ant_programming_language) - [Ant Programming Language](https://ant-lang.org)
 * [2026-12-09, 11:44:20](https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680) - [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 * [2026-12-09, 11:34:53](https://lobste.rs/s/ydknen/how_write_philosophy_essay) - [How To Write a Philosophy Essay](https://www.philosophy-olympiad.org/wp-content/uploads/2017/01/IPO_Essay_Guide.pdf)
 * [2026-12-09, 11:32:59](https://lobste.rs/s/xgseza/chrome_switched_config_signing_from_p_256) - [Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256](https://chromium-review.googlesource.com/c/chromium/src/+/8845209)
