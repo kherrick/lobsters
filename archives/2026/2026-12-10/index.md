@@ -4,4 +4,6 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 05:38:23](https://lobste.rs/s/wymcc8/made_by_humans_for_humans) - [Made by humans, for humans](https://idlip.in/log/made-by-humans/)
+* [2026-12-10, 05:31:31](https://lobste.rs/s/ywxsxr/cheerio_pyio) - [Cheerio, _pyio](https://hugovk.dev/blog/2026/cheerio-pyio/)
 * [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
