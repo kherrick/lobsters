@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 16:48:06](https://lobste.rs/s/tcqbhl/post_quantum_mls) - [Post-quantum MLS](https://blog.phoenixrd.com/post-quantum-mls/)
 * [2026-12-10, 16:16:55](https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly) - [CertCheck: Firefox extension to quickly identify websites using ECC P-256](https://addons.mozilla.org/en-US/firefox/addon/certchecker/)
 * [2026-12-10, 15:52:39](https://lobste.rs/s/v4zlpd/better_description_lsm_trees) - [A better description of lsm trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
