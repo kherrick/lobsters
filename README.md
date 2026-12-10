@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 16:48:06](https://lobste.rs/s/tcqbhl/post_quantum_mls) - [Post-quantum MLS](https://blog.phoenixrd.com/post-quantum-mls/)
 * [2026-12-10, 16:16:55](https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly) - [CertCheck: Firefox extension to quickly identify websites using ECC P-256](https://addons.mozilla.org/en-US/firefox/addon/certchecker/)
@@ -18,7 +19,6 @@
 * [2026-12-09, 22:11:29](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025) - [What type of UUID should I use? (2025)](https://owl.billpg.com/what-type-of-uuid-should-i-use/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
 * [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
-* [2026-12-09, 20:03:53](https://lobste.rs/s/fsmvdh/systems_specs) - [Systems & Specs](https://people.csail.mit.edu/rachit/post/specs/)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 17:19:05](https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem) - [Solving the k8s-1m Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-09, 16:40:28](https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops) - [Managing Ubuntu desktops](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
