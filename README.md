@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 18:17:03](https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion) - [Load shedding: how we protect ingestion from one customer](https://www.honeybadger.io/blog/load-shedding/)
 * [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 16:48:06](https://lobste.rs/s/tcqbhl/post_quantum_mls) - [Post-quantum MLS](https://blog.phoenixrd.com/post-quantum-mls/)
@@ -16,7 +17,6 @@
 * [2026-12-10, 06:22:26](https://lobste.rs/s/e3739j/why_nobody_made_c_memory_safe_until_now) - [Why Nobody Made C Memory Safe, Until Now](https://www.youtube.com/watch?v=_SGloEchcog)
 * [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
 * [2026-12-09, 22:17:42](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets) - [Why UUIDs won't protect your secrets](https://alexsci.com/blog/uuids-and-idor/)
-* [2026-12-09, 22:11:29](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025) - [What type of UUID should I use? (2025)](https://owl.billpg.com/what-type-of-uuid-should-i-use/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
 * [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
