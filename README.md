@@ -1,9 +1,9 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 16:48:06](https://lobste.rs/s/tcqbhl/post_quantum_mls) - [Post-quantum MLS](https://blog.phoenixrd.com/post-quantum-mls/)
 * [2026-12-10, 16:16:55](https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly) - [CertCheck: Firefox extension to quickly identify websites using ECC P-256](https://addons.mozilla.org/en-US/firefox/addon/certchecker/)
 * [2026-12-10, 15:52:39](https://lobste.rs/s/v4zlpd/better_description_lsm_trees) - [A better description of lsm trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-10, 15:31:49](https://lobste.rs/s/ms6c9d/what_s_rush_postgres_19_0_at_planetscale) - [What's the rush? Postgres 19.0 at PlanetScale](https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale)
-* [2026-12-10, 15:22:32](https://lobste.rs/s/cuvqr5/cross_tenant_escape_neoclouds_from_one) - [Cross-Tenant Escape in Neoclouds: From One GPU to 164 TB of Data in Runpod](https://lava.security/blog/runpod-security-vulnerability)
 * [2026-12-10, 15:16:49](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities) - [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
 * [2026-12-10, 15:06:24](https://lobste.rs/s/mqurj7/pure_css_windows_solitaire_no_javascript) - [Pure CSS Windows Solitaire (no JavaScript)](https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa)
 * [2026-12-10, 13:45:45](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team) - [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
