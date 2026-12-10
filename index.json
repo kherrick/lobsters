@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 19:08:39",
+      "https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about"
+    ],
+    [
+      "Rust Tokio Mutex vs Std Mutex: It's not about performance",
+      "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 18:17:03",
       "https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion"
     ],
@@ -227,16 +237,6 @@
     [
       "Proofs for free",
       "https://elm-lang.org/news/proofs-for-free"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 11:44:20",
-      "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680"
-    ],
-    [
-      "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
-      "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/"
     ]
   ],
   [
