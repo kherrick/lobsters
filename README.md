@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 13:34:29](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from) - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 * [2026-12-10, 12:14:16](https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set) - [Formal verification of Elixir's set-theoretic types](https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types)
 * [2026-12-10, 11:42:37](https://lobste.rs/s/d11dew/rebuild_what_exactly) - [Rebuild What, Exactly?](https://samhenri.gold/blog/20261209-rebuild-what-exactly/)
 * [2026-12-10, 09:30:05](https://lobste.rs/s/qk4vuv/gpui_has_its_own_repository) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
@@ -24,7 +25,6 @@
 * [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
 * [2026-12-09, 08:15:30](https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis) - [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup)
 * [2026-12-08, 23:03:28](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde) - [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
-* [2026-12-08, 18:09:06](https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job) - [Zig, C, Rust and Go: Which One for Which Job](https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/)
 
 ## [Archives](archives/index.md)
 
