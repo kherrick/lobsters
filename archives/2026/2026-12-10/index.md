@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 15:06:24](https://lobste.rs/s/mqurj7/pure_css_windows_solitaire_no_javascript) - [Pure CSS Windows Solitaire (no JavaScript)](https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa)
 * [2026-12-10, 14:06:33](https://lobste.rs/s/togtxa/github_sponsors_took_1_000_fee_on_1_000) - [GitHub Sponsors took a $1,000 fee on a $1,000 donation](https://hyperknot.com/blog/github-sponsors-fee-bug/)
 * [2026-12-10, 13:45:45](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team) - [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
 * [2026-12-10, 13:34:29](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from) - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
