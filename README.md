@@ -1,6 +1,5 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-10, 15:32:31](https://lobste.rs/s/ge0zlq/mobee_easy_use_entity_component_system) - [mobee - easy to use entity component system crafted with C3](https://lobste.rs/s/ge0zlq/mobee_easy_use_entity_component_system)
 * [2026-12-10, 15:31:49](https://lobste.rs/s/ms6c9d/what_s_rush_postgres_19_0_at_planetscale) - [What's the rush? Postgres 19.0 at PlanetScale](https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale)
 * [2026-12-10, 15:22:32](https://lobste.rs/s/cuvqr5/cross_tenant_escape_neoclouds_from_one) - [Cross-Tenant Escape in Neoclouds: From One GPU to 164 TB of Data in Runpod](https://lava.security/blog/runpod-security-vulnerability)
 * [2026-12-10, 15:16:49](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities) - [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
@@ -17,6 +16,7 @@
 * [2026-12-09, 22:11:29](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025) - [What type of UUID should I use? (2025)](https://owl.billpg.com/what-type-of-uuid-should-i-use/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
 * [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
+* [2026-12-09, 20:45:37](https://lobste.rs/s/uq89wc/et_tu_net) - [Et tu .NET?](https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html)
 * [2026-12-09, 20:03:53](https://lobste.rs/s/fsmvdh/systems_specs) - [Systems & Specs](https://people.csail.mit.edu/rachit/post/specs/)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 17:19:05](https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem) - [Solving the k8s-1m Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
