@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 11:42:37",
+      "https://lobste.rs/s/d11dew/rebuild_what_exactly"
+    ],
+    [
+      "Rebuild What, Exactly?",
+      "https://samhenri.gold/blog/20261209-rebuild-what-exactly/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 09:30:05",
       "https://lobste.rs/s/qk4vuv/gpui_has_its_own_repository"
     ],
@@ -227,16 +237,6 @@
     [
       "Making rustc faster with TPDE",
       "https://technop.org/blog/tpde/"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 20:27:03",
-      "https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml"
-    ],
-    [
-      "Who compiled the compiler? Verifying the OCaml bootstrap",
-      "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/"
     ]
   ],
   [
