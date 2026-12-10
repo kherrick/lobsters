@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 08:14:55](https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction) - [PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly](https://notatallshaw.dev/specifiers/)
 * [2026-12-10, 06:22:26](https://lobste.rs/s/e3739j/why_nobody_made_c_memory_safe_until_now) - [Why Nobody Made C Memory Safe, Until Now](https://www.youtube.com/watch?v=_SGloEchcog)
 * [2026-12-10, 05:38:23](https://lobste.rs/s/wymcc8/made_by_humans_for_humans) - [Made by humans, for humans](https://idlip.in/log/made-by-humans/)
 * [2026-12-10, 05:31:31](https://lobste.rs/s/ywxsxr/cheerio_pyio) - [Cheerio, _pyio](https://hugovk.dev/blog/2026/cheerio-pyio/)

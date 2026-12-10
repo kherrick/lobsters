@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 08:14:55](https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction) - [PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly](https://notatallshaw.dev/specifiers/)
 * [2026-12-10, 06:22:26](https://lobste.rs/s/e3739j/why_nobody_made_c_memory_safe_until_now) - [Why Nobody Made C Memory Safe, Until Now](https://www.youtube.com/watch?v=_SGloEchcog)
 * [2026-12-10, 05:38:23](https://lobste.rs/s/wymcc8/made_by_humans_for_humans) - [Made by humans, for humans](https://idlip.in/log/made-by-humans/)
 * [2026-12-10, 05:31:31](https://lobste.rs/s/ywxsxr/cheerio_pyio) - [Cheerio, _pyio](https://hugovk.dev/blog/2026/cheerio-pyio/)
@@ -24,7 +25,6 @@
 * [2026-12-08, 23:03:28](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde) - [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
 * [2026-12-08, 20:27:03](https://lobste.rs/s/nx1gyj/who_compiled_compiler_verifying_ocaml) - [Who compiled the compiler? Verifying the OCaml bootstrap](https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/)
 * [2026-12-08, 18:09:06](https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job) - [Zig, C, Rust and Go: Which One for Which Job](https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/)
-* [2026-12-08, 15:53:10](https://lobste.rs/s/1uvn7d/formatting_code_blocks_html) - [Formatting code blocks in HTML](https://ratfactor.com/cards/html-code-blocks)
 
 ## [Archives](archives/index.md)
 
