@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 13:34:29",
+      "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"
+    ],
+    [
+      "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 12:14:16",
       "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set"
     ],
@@ -237,16 +247,6 @@
     [
       "Making rustc faster with TPDE",
       "https://technop.org/blog/tpde/"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 18:09:06",
-      "https://lobste.rs/s/3z3qdb/zig_c_rust_go_which_one_for_which_job"
-    ],
-    [
-      "Zig, C, Rust and Go: Which One for Which Job",
-      "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/"
     ]
   ]
 ]
