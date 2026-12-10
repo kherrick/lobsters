@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 16:16:55",
+      "https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly"
+    ],
+    [
+      "CertCheck: Firefox extension to quickly identify websites using ECC P-256",
+      "https://addons.mozilla.org/en-US/firefox/addon/certchecker/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 15:52:39",
       "https://lobste.rs/s/v4zlpd/better_description_lsm_trees"
     ],
@@ -237,16 +247,6 @@
     [
       "What is your personal infosec setup?",
       "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 23:03:28",
-      "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"
-    ],
-    [
-      "Making rustc faster with TPDE",
-      "https://technop.org/blog/tpde/"
     ]
   ]
 ]
