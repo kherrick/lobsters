@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 18:17:03",
+      "https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion"
+    ],
+    [
+      "Load shedding: how we protect ingestion from one customer",
+      "https://www.honeybadger.io/blog/load-shedding/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 17:56:27",
       "https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware"
     ],
@@ -157,16 +167,6 @@
     [
       "Why UUIDs won't protect your secrets",
       "https://alexsci.com/blog/uuids-and-idor/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 22:11:29",
-      "https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025"
-    ],
-    [
-      "What type of UUID should I use? (2025)",
-      "https://owl.billpg.com/what-type-of-uuid-should-i-use/"
     ]
   ],
   [
