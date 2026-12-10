@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 15:32:31](https://lobste.rs/s/ge0zlq/mobee_easy_use_entity_component_system) - [mobee - easy to use entity component system crafted with C3](https://lobste.rs/s/ge0zlq/mobee_easy_use_entity_component_system)
+* [2026-12-10, 15:31:49](https://lobste.rs/s/ms6c9d/what_s_rush_postgres_19_0_at_planetscale) - [What's the rush? Postgres 19.0 at PlanetScale](https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale)
 * [2026-12-10, 15:22:32](https://lobste.rs/s/cuvqr5/cross_tenant_escape_neoclouds_from_one) - [Cross-Tenant Escape in Neoclouds: From One GPU to 164 TB of Data in Runpod](https://lava.security/blog/runpod-security-vulnerability)
 * [2026-12-10, 15:16:49](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities) - [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
 * [2026-12-10, 15:06:24](https://lobste.rs/s/mqurj7/pure_css_windows_solitaire_no_javascript) - [Pure CSS Windows Solitaire (no JavaScript)](https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa)
