@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-10, 05:38:23",
+      "https://lobste.rs/s/wymcc8/made_by_humans_for_humans"
+    ],
+    [
+      "Made by humans, for humans",
+      "https://idlip.in/log/made-by-humans/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 05:31:31",
+      "https://lobste.rs/s/ywxsxr/cheerio_pyio"
+    ],
+    [
+      "Cheerio, _pyio",
+      "https://hugovk.dev/blog/2026/cheerio-pyio/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 04:19:40",
       "https://lobste.rs/s/ojdbod/this_month_redox_november_2026"
     ],
@@ -181,16 +201,6 @@
   ],
   [
     [
-      "2026-12-09, 03:39:36",
-      "https://lobste.rs/s/fibogi/un_cri_de_coeur_chiffre_why_restricting"
-    ],
-    [
-      "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
-      "https://web.eecs.umich.edu/~paulgrub/essay.html"
-    ]
-  ],
-  [
-    [
       "2026-12-08, 23:03:28",
       "https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde"
     ],
@@ -217,16 +227,6 @@
     [
       "Zig, C, Rust and Go: Which One for Which Job",
       "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/"
-    ]
-  ],
-  [
-    [
-      "2026-12-08, 16:16:08",
-      "https://lobste.rs/s/kyccuk/anneal_formal_verification_for_rust"
-    ],
-    [
-      "Anneal : Formal verification for Rust programs in Lean 4",
-      "https://anneal.rs/"
     ]
   ],
   [
