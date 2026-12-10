@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 17:21:09",
+      "https://lobste.rs/s/lcytmk/nix_quiz"
+    ],
+    [
+      "nix quiz",
+      "https://figsoda.github.io/nix-quiz/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 16:48:06",
       "https://lobste.rs/s/tcqbhl/post_quantum_mls"
     ],
@@ -27,16 +37,6 @@
     [
       "A better description of lsm trees",
       "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 15:31:49",
-      "https://lobste.rs/s/ms6c9d/what_s_rush_postgres_19_0_at_planetscale"
-    ],
-    [
-      "What's the rush? Postgres 19.0 at PlanetScale",
-      "https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale"
     ]
   ],
   [
