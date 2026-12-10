@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 19:08:39](https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about) - [Rust Tokio Mutex vs Std Mutex: It's not about performance](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-10, 18:17:03](https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion) - [Load shedding: how we protect ingestion from one customer](https://www.honeybadger.io/blog/load-shedding/)
 * [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
@@ -23,7 +24,6 @@
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 16:40:28](https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops) - [Managing Ubuntu desktops](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
-* [2026-12-09, 11:44:20](https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680) - [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 * [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
 
 ## [Archives](archives/index.md)

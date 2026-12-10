@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 19:08:39](https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about) - [Rust Tokio Mutex vs Std Mutex: It's not about performance](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-10, 18:17:03](https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion) - [Load shedding: how we protect ingestion from one customer](https://www.honeybadger.io/blog/load-shedding/)
 * [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
