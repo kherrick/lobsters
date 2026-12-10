@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-10, 16:48:06",
+      "https://lobste.rs/s/tcqbhl/post_quantum_mls"
+    ],
+    [
+      "Post-quantum MLS",
+      "https://blog.phoenixrd.com/post-quantum-mls/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 16:16:55",
       "https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly"
     ],
@@ -27,16 +37,6 @@
     [
       "What's the rush? Postgres 19.0 at PlanetScale",
       "https://planetscale.com/blog/whats-the-rush-postgres-19-0-at-planetscale"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 15:22:32",
-      "https://lobste.rs/s/cuvqr5/cross_tenant_escape_neoclouds_from_one"
-    ],
-    [
-      "Cross-Tenant Escape in Neoclouds: From One GPU to 164 TB of Data in Runpod",
-      "https://lava.security/blog/runpod-security-vulnerability"
     ]
   ],
   [
