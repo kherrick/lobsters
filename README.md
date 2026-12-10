@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 21:14:46](https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm) - [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date)
 * [2026-12-10, 19:51:39](https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global) - [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
 * [2026-12-10, 19:08:39](https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about) - [Rust Tokio Mutex vs Std Mutex: It's not about performance](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-10, 18:17:03](https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion) - [Load shedding: how we protect ingestion from one customer](https://www.honeybadger.io/blog/load-shedding/)
@@ -21,7 +22,6 @@
 * [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
 * [2026-12-09, 22:17:42](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets) - [Why UUIDs won't protect your secrets](https://alexsci.com/blog/uuids-and-idor/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
-* [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
