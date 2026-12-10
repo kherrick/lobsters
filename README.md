@@ -20,10 +20,10 @@
 * [2026-12-09, 18:17:21](https://lobste.rs/s/qg0sap/quantum_attacks_on_elliptic_curve) - [Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies](https://arxiv.org/abs/2612.13694)
 * [2026-12-09, 17:19:05](https://lobste.rs/s/qvrmpd/solving_k8s_1m_problem) - [Solving the k8s-1m Problem](https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/)
 * [2026-12-09, 16:40:28](https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops) - [Managing Ubuntu desktops](https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html)
+* [2026-12-09, 15:39:34](https://lobste.rs/s/undly4/deriving_transducers) - [Deriving Transducers](https://jnkr.tech/blog/deriving-transducers)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
 * [2026-12-09, 11:44:20](https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680) - [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/)
 * [2026-12-09, 10:38:00](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - [What is your personal infosec setup?](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup)
-* [2026-12-09, 08:15:30](https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis) - [NemesIIS: The Path to RCE in Microsoft IIS](https://www.slcyber.io/research/nemesiis-writeup)
 * [2026-12-08, 23:03:28](https://lobste.rs/s/xtgdzi/making_rustc_faster_with_tpde) - [Making rustc faster with TPDE](https://technop.org/blog/tpde/)
 
 ## [Archives](archives/index.md)
