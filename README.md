@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
 * [2026-12-09, 22:17:42](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets) - [Why UUIDs won't protect your secrets](https://alexsci.com/blog/uuids-and-idor/)
 * [2026-12-09, 22:11:29](https://lobste.rs/s/qvajns/what_type_uuid_should_i_use_2025) - [What type of UUID should I use? (2025)](https://owl.billpg.com/what-type-of-uuid-should-i-use/)
-* [2026-12-09, 21:15:59](https://lobste.rs/s/dles2i/dynamicland_at_eyeo_2018) - [Dynamicland at Eyeo (2018)](https://dynamicland.org/2018/Dynamicland_at_Eyeo/)
 * [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
 * [2026-12-09, 20:51:04](https://lobste.rs/s/jp9nh6/building_home_wifi_router) - [Building a home wifi router](https://www.youtube.com/watch?v=XJ351LOvpf0)
 * [2026-12-09, 20:45:37](https://lobste.rs/s/uq89wc/et_tu_net) - [Et tu .NET?](https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html)
