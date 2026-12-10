@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-10](index.md)
 
+* [2026-12-10, 21:43:13](https://lobste.rs/s/loe1wi/vague_desktop_project) - [VAGUE Desktop Project](https://vague-desktop.org/)
 * [2026-12-10, 21:14:46](https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm) - [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date)
 * [2026-12-10, 21:06:57](https://lobste.rs/s/6iac9q/more_dependencies_better) - [The More Dependencies, the Better](https://home.expurple.me/posts/the-more-dependencies-the-better/)
 * [2026-12-10, 19:51:39](https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global) - [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
