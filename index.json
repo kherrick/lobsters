@@ -201,6 +201,16 @@
   ],
   [
     [
+      "2026-12-09, 15:39:34",
+      "https://lobste.rs/s/undly4/deriving_transducers"
+    ],
+    [
+      "Deriving Transducers",
+      "https://jnkr.tech/blog/deriving-transducers"
+    ]
+  ],
+  [
+    [
       "2026-12-09, 14:33:41",
       "https://lobste.rs/s/rdrc21/proofs_for_free"
     ],
@@ -227,16 +237,6 @@
     [
       "What is your personal infosec setup?",
       "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 08:15:30",
-      "https://lobste.rs/s/dqqbh4/nemesiis_path_rce_microsoft_iis"
-    ],
-    [
-      "NemesIIS: The Path to RCE in Microsoft IIS",
-      "https://www.slcyber.io/research/nemesiis-writeup"
     ]
   ],
   [
