@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-10, 15:22:32",
+      "https://lobste.rs/s/cuvqr5/cross_tenant_escape_neoclouds_from_one"
+    ],
+    [
+      "Cross-Tenant Escape in Neoclouds: From One GPU to 164 TB of Data in Runpod",
+      "https://lava.security/blog/runpod-security-vulnerability"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 15:16:49",
+      "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"
+    ],
+    [
+      "Unpatched critical vulnerabilities in orjson",
+      "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+    ]
+  ],
+  [
+    [
       "2026-12-10, 15:06:24",
       "https://lobste.rs/s/mqurj7/pure_css_windows_solitaire_no_javascript"
     ],
@@ -141,16 +161,6 @@
   ],
   [
     [
-      "2026-12-09, 20:44:26",
-      "https://lobste.rs/s/t6xnxf/welcome_all_new_bluefin"
-    ],
-    [
-      "Welcome to the all new Bluefin",
-      "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/"
-    ]
-  ],
-  [
-    [
       "2026-12-09, 20:03:53",
       "https://lobste.rs/s/fsmvdh/systems_specs"
     ],
@@ -197,16 +207,6 @@
     [
       "Managing Ubuntu desktops",
       "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 15:39:34",
-      "https://lobste.rs/s/undly4/deriving_transducers"
-    ],
-    [
-      "Deriving Transducers",
-      "https://jnkr.tech/blog/deriving-transducers"
     ]
   ],
   [
