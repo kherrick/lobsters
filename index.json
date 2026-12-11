@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-11, 11:08:12",
-      "https://lobste.rs/s/bqwdoq/major_ai_lab_announces_cancellation"
-    ],
-    [
-      "Major AI lab announces cancellation of Christmas",
-      "https://artificialworlds.net/blog/2026/12/11/major-ai-lab-announces-cancellation-of-christmas/"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 09:42:29",
       "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend"
     ],
@@ -67,6 +57,16 @@
     [
       "GitLab Pushes a Prompt Injection to Every Instance",
       "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 02:13:12",
+      "https://lobste.rs/s/dc06vm/wasm_font_shaper_performance"
+    ],
+    [
+      "WASM Font Shaper Performance",
+      "https://simoncozens.github.io/wasm-performance/"
     ]
   ],
   [
