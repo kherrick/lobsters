@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 11:08:12](https://lobste.rs/s/bqwdoq/major_ai_lab_announces_cancellation) - [Major AI lab announces cancellation of Christmas](https://artificialworlds.net/blog/2026/12/11/major-ai-lab-announces-cancellation-of-christmas/)
 * [2026-12-11, 09:42:29](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend)
 * [2026-12-11, 08:36:33](https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains) - [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html)
 * [2026-12-11, 08:28:11](https://lobste.rs/s/myzano/update_on_may_2026_github_security) - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)

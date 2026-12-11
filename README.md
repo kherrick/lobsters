@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-11, 11:08:12](https://lobste.rs/s/bqwdoq/major_ai_lab_announces_cancellation) - [Major AI lab announces cancellation of Christmas](https://artificialworlds.net/blog/2026/12/11/major-ai-lab-announces-cancellation-of-christmas/)
 * [2026-12-11, 09:42:29](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend)
 * [2026-12-11, 08:36:33](https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains) - [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html)
 * [2026-12-11, 08:28:11](https://lobste.rs/s/myzano/update_on_may_2026_github_security) - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
@@ -22,7 +23,6 @@
 * [2026-12-10, 13:34:29](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from) - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 * [2026-12-10, 12:14:16](https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set) - [Formal verification of Elixir's set-theoretic types](https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types)
 * [2026-12-10, 11:42:37](https://lobste.rs/s/d11dew/rebuild_what_exactly) - [Rebuild What, Exactly?](https://samhenri.gold/blog/20261209-rebuild-what-exactly/)
-* [2026-12-10, 09:30:05](https://lobste.rs/s/qk4vuv/gpui_has_its_own_repository) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 * [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 
