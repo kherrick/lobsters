@@ -1,6 +1,5 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-11, 14:58:39](https://lobste.rs/s/d2cea3/loading_dice_sqlite) - [Loading the dice in SQLite](https://philipotoole.com/loading-the-dice-in-sqlite/)
 * [2026-12-11, 14:35:35](https://lobste.rs/s/b6ajw0/inko_0_22_0_released) - [Inko 0.22.0 released](https://inko-lang.org/news/inko-0-22-0-released/)
 * [2026-12-11, 13:42:37](https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2) - [Simple Self-Sovereign OpenBadges (V2)](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/)
 * [2026-12-11, 13:37:38](https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with) - [Keeping Flag Usage Synchronized with Package Comments](https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html)
@@ -12,6 +11,7 @@
 * [2026-12-11, 07:02:27](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup) - [Austin, TX Lobsters meetup?](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup)
 * [2026-12-11, 06:28:21](https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware) - [Breaking HDCP 2.x - Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-11, 04:04:41](https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
+* [2026-12-11, 02:13:12](https://lobste.rs/s/dc06vm/wasm_font_shaper_performance) - [WASM Font Shaper Performance](https://simoncozens.github.io/wasm-performance/)
 * [2026-12-11, 01:32:30](https://lobste.rs/s/dzwut4/formal_methods_theater) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 * [2026-12-10, 21:43:13](https://lobste.rs/s/loe1wi/vague_desktop_project) - [VAGUE Desktop Project](https://vague-desktop.org/)
 * [2026-12-10, 21:14:46](https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm) - [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date)
