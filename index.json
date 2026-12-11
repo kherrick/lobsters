@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-11, 08:28:11",
+      "https://lobste.rs/s/myzano/update_on_may_2026_github_security"
+    ],
+    [
+      "Update on the May 2026 GitHub security incident",
+      "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 07:02:27",
       "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup"
     ],
@@ -37,16 +47,6 @@
     [
       "GitLab Pushes a Prompt Injection to Every Instance",
       "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 02:13:12",
-      "https://lobste.rs/s/dc06vm/wasm_font_shaper_performance"
-    ],
-    [
-      "WASM Font Shaper Performance",
-      "https://simoncozens.github.io/wasm-performance/"
     ]
   ],
   [
