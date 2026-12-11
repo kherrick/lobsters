@@ -41,6 +41,16 @@
   ],
   [
     [
+      "2026-12-11, 13:42:37",
+      "https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2"
+    ],
+    [
+      "Simple Self-Sovereign OpenBadges (V2)",
+      "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 13:37:38",
       "https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with"
     ],
@@ -177,16 +187,6 @@
     [
       "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
       "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 19:08:39",
-      "https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about"
-    ],
-    [
-      "Rust Tokio Mutex vs Std Mutex: It's not about performance",
-      "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
     ]
   ],
   [
