@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-11, 08:28:11](https://lobste.rs/s/myzano/update_on_may_2026_github_security) - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
 * [2026-12-11, 07:02:27](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup) - [Austin, TX Lobsters meetup?](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup)
 * [2026-12-11, 06:28:21](https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware) - [Breaking HDCP 2.x - Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-11, 04:04:41](https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
@@ -14,7 +15,6 @@
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 16:48:06](https://lobste.rs/s/tcqbhl/post_quantum_mls) - [Post-quantum MLS](https://blog.phoenixrd.com/post-quantum-mls/)
 * [2026-12-10, 16:16:55](https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly) - [CertCheck: Firefox extension to quickly identify websites using ECC P-256](https://addons.mozilla.org/en-US/firefox/addon/certchecker/)
-* [2026-12-10, 15:52:39](https://lobste.rs/s/v4zlpd/better_description_lsm_trees) - [A better description of lsm trees](https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/)
 * [2026-12-10, 15:16:49](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities) - [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
 * [2026-12-10, 15:06:24](https://lobste.rs/s/mqurj7/pure_css_windows_solitaire_no_javascript) - [Pure CSS Windows Solitaire (no JavaScript)](https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa)
 * [2026-12-10, 13:45:45](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team) - [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
