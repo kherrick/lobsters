@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-11, 17:02:29",
-      "https://lobste.rs/s/q7hyfq/100_rust_statistics_for_2027_adoption"
-    ],
-    [
-      "100+ Rust Statistics for 2027: Adoption, Jobs, and Trends",
-      "https://serokell.io/blog/100-rust-statistics-for-2027-adoption-jobs-and-trends"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 16:46:39",
       "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor"
     ],
@@ -187,6 +177,16 @@
     [
       "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
       "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 19:08:39",
+      "https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about"
+    ],
+    [
+      "Rust Tokio Mutex vs Std Mutex: It's not about performance",
+      "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
     ]
   ],
   [
