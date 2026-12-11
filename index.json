@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-11, 08:28:11",
+      "https://lobste.rs/s/myzano/update_on_may_2026_github_security"
+    ],
+    [
+      "Update on the May 2026 GitHub security incident",
+      "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 07:02:27",
       "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup"
     ],
@@ -137,16 +147,6 @@
     [
       "CertCheck: Firefox extension to quickly identify websites using ECC P-256",
       "https://addons.mozilla.org/en-US/firefox/addon/certchecker/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 15:52:39",
-      "https://lobste.rs/s/v4zlpd/better_description_lsm_trees"
-    ],
-    [
-      "A better description of lsm trees",
-      "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/"
     ]
   ],
   [
