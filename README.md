@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-11, 08:28:11](https://lobste.rs/s/myzano/update_on_may_2026_github_security) - [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
+* [2026-12-11, 08:36:33](https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains) - [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html)
 * [2026-12-11, 07:02:27](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup) - [Austin, TX Lobsters meetup?](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup)
 * [2026-12-11, 06:28:21](https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware) - [Breaking HDCP 2.x - Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-11, 04:04:41](https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
