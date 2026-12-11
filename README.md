@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-11, 16:26:58](https://lobste.rs/s/rl3x84/freebsd_15_2_features_matter) - [FreeBSD 15.2: The Features That Matter](https://klarasystems.com/articles/freebsd-15-2-the-features-that-matter/)
 * [2026-12-11, 14:35:35](https://lobste.rs/s/b6ajw0/inko_0_22_0_released) - [Inko 0.22.0 released](https://inko-lang.org/news/inko-0-22-0-released/)
 * [2026-12-11, 13:42:37](https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2) - [Simple Self-Sovereign OpenBadges (V2)](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/)
 * [2026-12-11, 13:37:38](https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with) - [Keeping Flag Usage Synchronized with Package Comments](https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html)
@@ -20,7 +21,6 @@
 * [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 15:16:49](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities) - [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
-* [2026-12-10, 15:06:24](https://lobste.rs/s/mqurj7/pure_css_windows_solitaire_no_javascript) - [Pure CSS Windows Solitaire (no JavaScript)](https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa)
 * [2026-12-10, 13:45:45](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team) - [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
 * [2026-12-10, 13:34:29](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from) - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 * [2026-12-10, 12:14:16](https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set) - [Formal verification of Elixir's set-theoretic types](https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types)
