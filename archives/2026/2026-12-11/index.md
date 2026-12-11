@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 17:05:35](https://lobste.rs/s/qtl2h5/statement_from_cryptography) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/)
+* [2026-12-11, 17:02:29](https://lobste.rs/s/q7hyfq/100_rust_statistics_for_2027_adoption) - [100+ Rust Statistics for 2027: Adoption, Jobs, and Trends](https://serokell.io/blog/100-rust-statistics-for-2027-adoption-jobs-and-trends)
 * [2026-12-11, 16:46:39](https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor) - [Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html)
 * [2026-12-11, 16:26:58](https://lobste.rs/s/rl3x84/freebsd_15_2_features_matter) - [FreeBSD 15.2: The Features That Matter](https://klarasystems.com/articles/freebsd-15-2-the-features-that-matter/)
 * [2026-12-11, 14:58:39](https://lobste.rs/s/d2cea3/loading_dice_sqlite) - [Loading the dice in SQLite](https://philipotoole.com/loading-the-dice-in-sqlite/)
