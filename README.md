@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-11, 23:37:49](https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly) - [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data)
 * [2026-12-11, 23:03:38](https://lobste.rs/s/tps4dd/formally_verifying_authorization) - [Formally Verifying Authorization Decisions with Verus](https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus)
 * [2026-12-11, 21:33:11](https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative) - [Portable Markdown – a PDF alternative](https://portablemarkdown.com)
 * [2026-12-11, 19:32:09](https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
@@ -7,7 +8,6 @@
 * [2026-12-11, 17:05:35](https://lobste.rs/s/qtl2h5/statement_from_cryptography) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/)
 * [2026-12-11, 16:46:39](https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor) - [Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html)
 * [2026-12-11, 14:35:35](https://lobste.rs/s/b6ajw0/inko_0_22_0_released) - [Inko 0.22.0 released](https://inko-lang.org/news/inko-0-22-0-released/)
-* [2026-12-11, 13:42:37](https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2) - [Simple Self-Sovereign OpenBadges (V2)](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/)
 * [2026-12-11, 13:12:56](https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts) - [Why write engineering blog posts?](https://writethatblog.substack.com/p/why-write-engineering-blog-posts)
 * [2026-12-11, 11:58:35](https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo) - [Servo 0.9.0 (or November in Servo)](https://servo.org/blog/2026/12/11/servo-0.9.0-release/)
 * [2026-12-11, 09:42:29](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend)
