@@ -1,6 +1,5 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-11, 14:14:19](https://lobste.rs/s/xcy3lq/verona_declaration_on_use_generative_ai) - [Verona Declaration on the Use of Generative AI in Computing Research — Version 1.0](https://veronadeclaration.org)
 * [2026-12-11, 13:42:37](https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2) - [Simple Self-Sovereign OpenBadges (V2)](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/)
 * [2026-12-11, 13:37:38](https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with) - [Keeping Flag Usage Synchronized with Package Comments](https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html)
 * [2026-12-11, 13:12:56](https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts) - [Why write engineering blog posts?](https://writethatblog.substack.com/p/why-write-engineering-blog-posts)
@@ -20,6 +19,7 @@
 * [2026-12-10, 19:08:39](https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about) - [Rust Tokio Mutex vs Std Mutex: It's not about performance](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
 * [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
+* [2026-12-10, 16:48:06](https://lobste.rs/s/tcqbhl/post_quantum_mls) - [Post-quantum MLS](https://blog.phoenixrd.com/post-quantum-mls/)
 * [2026-12-10, 15:16:49](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities) - [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
 * [2026-12-10, 13:45:45](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team) - [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
 * [2026-12-10, 13:34:29](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from) - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
