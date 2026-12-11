@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-11, 14:58:39",
-      "https://lobste.rs/s/d2cea3/loading_dice_sqlite"
-    ],
-    [
-      "Loading the dice in SQLite",
-      "https://philipotoole.com/loading-the-dice-in-sqlite/"
-    ]
-  ],
-  [
-    [
       "2026-12-11, 14:35:35",
       "https://lobste.rs/s/b6ajw0/inko_0_22_0_released"
     ],
@@ -117,6 +107,16 @@
     [
       "GitLab Pushes a Prompt Injection to Every Instance",
       "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    ]
+  ],
+  [
+    [
+      "2026-12-11, 02:13:12",
+      "https://lobste.rs/s/dc06vm/wasm_font_shaper_performance"
+    ],
+    [
+      "WASM Font Shaper Performance",
+      "https://simoncozens.github.io/wasm-performance/"
     ]
   ],
   [
