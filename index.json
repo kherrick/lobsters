@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-11, 09:42:29",
+      "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend"
+    ],
+    [
+      "What are you doing this weekend?",
+      "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 08:36:33",
       "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains"
     ],
@@ -237,16 +247,6 @@
     [
       "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
       "https://neovim.io/news/release-0.13/"
-    ]
-  ],
-  [
-    [
-      "2026-12-09, 14:33:41",
-      "https://lobste.rs/s/rdrc21/proofs_for_free"
-    ],
-    [
-      "Proofs for free",
-      "https://elm-lang.org/news/proofs-for-free"
     ]
   ]
 ]
