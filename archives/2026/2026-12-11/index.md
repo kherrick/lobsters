@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 06:28:21](https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware) - [Breaking HDCP 2.x - Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-11, 04:04:41](https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-11, 02:13:12](https://lobste.rs/s/dc06vm/wasm_font_shaper_performance) - [WASM Font Shaper Performance](https://simoncozens.github.io/wasm-performance/)
 * [2026-12-11, 01:32:30](https://lobste.rs/s/dzwut4/formal_methods_theater) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)

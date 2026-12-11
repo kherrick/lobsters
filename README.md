@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-11, 06:28:21](https://lobste.rs/s/tzufw2/breaking_hdcp_2_x_keys_firmware) - [Breaking HDCP 2.x - Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html)
 * [2026-12-11, 04:04:41](https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-11, 02:13:12](https://lobste.rs/s/dc06vm/wasm_font_shaper_performance) - [WASM Font Shaper Performance](https://simoncozens.github.io/wasm-performance/)
 * [2026-12-11, 01:32:30](https://lobste.rs/s/dzwut4/formal_methods_theater) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
@@ -21,7 +22,6 @@
 * [2026-12-10, 11:42:37](https://lobste.rs/s/d11dew/rebuild_what_exactly) - [Rebuild What, Exactly?](https://samhenri.gold/blog/20261209-rebuild-what-exactly/)
 * [2026-12-10, 09:30:05](https://lobste.rs/s/qk4vuv/gpui_has_its_own_repository) - [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository)
 * [2026-12-10, 08:14:55](https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction) - [PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly](https://notatallshaw.dev/specifiers/)
-* [2026-12-10, 06:22:26](https://lobste.rs/s/e3739j/why_nobody_made_c_memory_safe_until_now) - [Why Nobody Made C Memory Safe, Until Now](https://www.youtube.com/watch?v=_SGloEchcog)
 * [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
