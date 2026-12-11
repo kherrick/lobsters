@@ -7,7 +7,6 @@
 * [2026-12-10, 21:06:57](https://lobste.rs/s/6iac9q/more_dependencies_better) - [The More Dependencies, the Better](https://home.expurple.me/posts/the-more-dependencies-the-better/)
 * [2026-12-10, 19:51:39](https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global) - [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
 * [2026-12-10, 19:08:39](https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about) - [Rust Tokio Mutex vs Std Mutex: It's not about performance](https://pdiffley.dev/blog/rust_tokio_vs_std_mutex)
-* [2026-12-10, 18:17:03](https://lobste.rs/s/nd3xs1/load_shedding_how_we_protect_ingestion) - [Load shedding: how we protect ingestion from one customer](https://www.honeybadger.io/blog/load-shedding/)
 * [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
 * [2026-12-10, 17:21:09](https://lobste.rs/s/lcytmk/nix_quiz) - [nix quiz](https://figsoda.github.io/nix-quiz/)
 * [2026-12-10, 16:48:06](https://lobste.rs/s/tcqbhl/post_quantum_mls) - [Post-quantum MLS](https://blog.phoenixrd.com/post-quantum-mls/)
@@ -23,6 +22,7 @@
 * [2026-12-10, 08:14:55](https://lobste.rs/s/i2wu0b/pep_440_specifiers_messy_abstraction) - [PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly](https://notatallshaw.dev/specifiers/)
 * [2026-12-10, 06:22:26](https://lobste.rs/s/e3739j/why_nobody_made_c_memory_safe_until_now) - [Why Nobody Made C Memory Safe, Until Now](https://www.youtube.com/watch?v=_SGloEchcog)
 * [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
+* [2026-12-09, 22:17:42](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets) - [Why UUIDs won't protect your secrets](https://alexsci.com/blog/uuids-and-idor/)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
 
