@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-11, 01:32:30](https://lobste.rs/s/dzwut4/formal_methods_theater) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 * [2026-12-10, 21:43:13](https://lobste.rs/s/loe1wi/vague_desktop_project) - [VAGUE Desktop Project](https://vague-desktop.org/)
 * [2026-12-10, 21:14:46](https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm) - [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date)
 * [2026-12-10, 21:06:57](https://lobste.rs/s/6iac9q/more_dependencies_better) - [The More Dependencies, the Better](https://home.expurple.me/posts/the-more-dependencies-the-better/)
@@ -22,7 +23,6 @@
 * [2026-12-10, 06:22:26](https://lobste.rs/s/e3739j/why_nobody_made_c_memory_safe_until_now) - [Why Nobody Made C Memory Safe, Until Now](https://www.youtube.com/watch?v=_SGloEchcog)
 * [2026-12-10, 04:19:40](https://lobste.rs/s/ojdbod/this_month_redox_november_2026) - [This Month in Redox - November 2026](https://www.redox-os.org/news/this-month-261130/)
 * [2026-12-09, 22:17:42](https://lobste.rs/s/ficuzz/why_uuids_won_t_protect_your_secrets) - [Why UUIDs won't protect your secrets](https://alexsci.com/blog/uuids-and-idor/)
-* [2026-12-09, 20:59:55](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) - [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december)
 * [2026-12-09, 18:36:16](https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim) - [Neovim 0.13: Multicursor, Remote-SSH, vim.async](https://neovim.io/news/release-0.13/)
 * [2026-12-09, 14:33:41](https://lobste.rs/s/rdrc21/proofs_for_free) - [Proofs for free](https://elm-lang.org/news/proofs-for-free)
 
