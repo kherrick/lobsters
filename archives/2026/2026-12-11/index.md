@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 21:33:11](https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative) - [Portable Markdown – a PDF alternative](https://portablemarkdown.com)
 * [2026-12-11, 19:32:09](https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 * [2026-12-11, 18:09:58](https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative) - [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 17:05:35](https://lobste.rs/s/qtl2h5/statement_from_cryptography) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/)

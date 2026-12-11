@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-11, 21:33:11](https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative) - [Portable Markdown – a PDF alternative](https://portablemarkdown.com)
 * [2026-12-11, 19:32:09](https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 * [2026-12-11, 18:09:58](https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative) - [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 17:05:35](https://lobste.rs/s/qtl2h5/statement_from_cryptography) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/)
@@ -24,7 +25,6 @@
 * [2026-12-10, 15:16:49](https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities) - [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/)
 * [2026-12-10, 13:45:45](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team) - [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
 * [2026-12-10, 13:34:29](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from) - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
-* [2026-12-10, 11:42:37](https://lobste.rs/s/d11dew/rebuild_what_exactly) - [Rebuild What, Exactly?](https://samhenri.gold/blog/20261209-rebuild-what-exactly/)
 
 ## [Archives](archives/index.md)
 
