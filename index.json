@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-11, 16:46:39",
+      "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor"
+    ],
+    [
+      "Sony's Camera BootROM Backdoor",
+      "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 16:26:58",
       "https://lobste.rs/s/rl3x84/freebsd_15_2_features_matter"
     ],
@@ -227,16 +237,6 @@
     [
       "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
       "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 12:14:16",
-      "https://lobste.rs/s/inzmh7/formal_verification_elixir_s_set"
-    ],
-    [
-      "Formal verification of Elixir's set-theoretic types",
-      "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"
     ]
   ],
   [
