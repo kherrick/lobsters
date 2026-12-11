@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 11:58:35](https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo) - [Servo 0.9.0 (or November in Servo)](https://servo.org/blog/2026/12/11/servo-0.9.0-release/)
 * [2026-12-11, 11:08:12](https://lobste.rs/s/bqwdoq/major_ai_lab_announces_cancellation) - [Major AI lab announces cancellation of Christmas](https://artificialworlds.net/blog/2026/12/11/major-ai-lab-announces-cancellation-of-christmas/)
 * [2026-12-11, 09:42:29](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend)
 * [2026-12-11, 08:36:33](https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains) - [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html)
