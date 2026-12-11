@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-11, 18:09:58",
+      "https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative"
+    ],
+    [
+      "jank is being renamed to ClojureNative",
+      "https://jank-lang.org/blog/2026-12-11-clojurenative/"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 17:05:35",
       "https://lobste.rs/s/qtl2h5/statement_from_cryptography"
     ],
@@ -177,16 +187,6 @@
     [
       "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
       "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 19:08:39",
-      "https://lobste.rs/s/fkkro7/rust_tokio_mutex_vs_std_mutex_it_s_not_about"
-    ],
-    [
-      "Rust Tokio Mutex vs Std Mutex: It's not about performance",
-      "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex"
     ]
   ],
   [
