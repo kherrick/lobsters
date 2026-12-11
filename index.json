@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-11, 13:37:38",
+      "https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with"
+    ],
+    [
+      "Keeping Flag Usage Synchronized with Package Comments",
+      "https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 13:12:56",
       "https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts"
     ],
@@ -177,16 +187,6 @@
     [
       "Post-quantum MLS",
       "https://blog.phoenixrd.com/post-quantum-mls/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 16:16:55",
-      "https://lobste.rs/s/eed84d/certcheck_firefox_extension_quickly"
-    ],
-    [
-      "CertCheck: Firefox extension to quickly identify websites using ECC P-256",
-      "https://addons.mozilla.org/en-US/firefox/addon/certchecker/"
     ]
   ],
   [
