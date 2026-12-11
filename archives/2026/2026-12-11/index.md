@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-11](index.md)
 
+* [2026-12-11, 14:14:19](https://lobste.rs/s/xcy3lq/verona_declaration_on_use_generative_ai) - [Verona Declaration on the Use of Generative AI in Computing Research — Version 1.0](https://veronadeclaration.org)
 * [2026-12-11, 13:42:37](https://lobste.rs/s/tedgs8/simple_self_sovereign_openbadges_v2) - [Simple Self-Sovereign OpenBadges (V2)](https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges/)
 * [2026-12-11, 13:37:38](https://lobste.rs/s/yfxq71/keeping_flag_usage_synchronized_with) - [Keeping Flag Usage Synchronized with Package Comments](https://matttproud.com/blog/posts/go-flag-usage-and-package-comment.html)
 * [2026-12-11, 13:12:56](https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts) - [Why write engineering blog posts?](https://writethatblog.substack.com/p/why-write-engineering-blog-posts)
