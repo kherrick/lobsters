@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-12, 14:54:26](https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check) - [Software archaeology: a hard-coded check for Hyperterminal in WinExec](http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/)
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
 * [2026-12-12, 12:15:52](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm) - [Reminder: London meetup tomorrow at 1pm](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm)
-* [2026-12-12, 11:35:03](https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding) - [WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?](https://joshua.hu/chatgpt-fail-loading-firefox)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
 * [2026-12-12, 06:14:37](https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access) - [From MLIR Primitives to LLVM Commit Access](https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
