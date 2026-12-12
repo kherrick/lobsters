@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-12, 09:02:44",
+      "https://lobste.rs/s/a209xq/virtual_memory_practice"
+    ],
+    [
+      "Virtual Memory in Practice",
+      "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 06:14:37",
       "https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access"
     ],
@@ -237,16 +247,6 @@
     [
       "The x86-64 levels do not match the hardware",
       "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 13:34:29",
-      "https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from"
-    ],
-    [
-      "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-      "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
     ]
   ]
 ]
