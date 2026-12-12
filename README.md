@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-12, 00:40:38](https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine) - [Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning](https://arxiv.org/abs/2509.24372)
+* [2026-12-12, 00:27:10](https://lobste.rs/s/oqhqk9/finding_bugs_duckdb_with_property_based) - [Finding bugs in DuckDB with property-based testing | Waqas Younas' blog](https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/)
+* [2026-12-12, 00:24:54](https://lobste.rs/s/yatl0h/subexponential_time_algorithm_for) - [A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm](https://eprint.iacr.org/2026/3187)
 * [2026-12-11, 23:37:49](https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly) - [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data)
-* [2026-12-11, 23:03:38](https://lobste.rs/s/tps4dd/formally_verifying_authorization) - [Formally Verifying Authorization Decisions with Verus](https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus)
 * [2026-12-11, 21:33:11](https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative) - [Portable Markdown – a PDF alternative](https://portablemarkdown.com)
 * [2026-12-11, 19:32:09](https://lobste.rs/s/vsqorr/risc_v_isa_manuals_ratified_as_iso_iec) - [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
 * [2026-12-11, 18:09:58](https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative) - [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
