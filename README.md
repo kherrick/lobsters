@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-12, 00:53:08](https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining) - [Why Agentic Coding Feels More Draining Than Manual Coding](https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/)
+* [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
 * [2026-12-12, 00:40:38](https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine) - [Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning](https://arxiv.org/abs/2509.24372)
 * [2026-12-12, 00:09:42](https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next) - [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/)
 * [2026-12-11, 23:37:49](https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly) - [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data)
