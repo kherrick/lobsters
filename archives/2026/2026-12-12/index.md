@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 15:14:42](https://lobste.rs/s/x0gqih/optimi_judge_model_for_search_relevance) - [Optimi: A Judge Model for Search Relevance](https://bonsai.io/blog/optimi-search-relevance-judge/)
 * [2026-12-12, 14:54:26](https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check) - [Software archaeology: a hard-coded check for Hyperterminal in WinExec](http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/)
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
 * [2026-12-12, 13:00:24](https://lobste.rs/s/hu8zgc/apple_store_employees_sign_customers_up) - [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
