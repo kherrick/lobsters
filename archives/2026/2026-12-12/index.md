@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 16:51:42](https://lobste.rs/s/l7ycs4/how_bluesky_at_protocol_actually_work) - [How Bluesky and the AT Protocol actually work | Rezha Julio](https://rezhajul.io/posts/how-bluesky-and-atproto-work/)
 * [2026-12-12, 15:14:42](https://lobste.rs/s/x0gqih/optimi_judge_model_for_search_relevance) - [Optimi: A Judge Model for Search Relevance](https://bonsai.io/blog/optimi-search-relevance-judge/)
 * [2026-12-12, 14:54:26](https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check) - [Software archaeology: a hard-coded check for Hyperterminal in WinExec](http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/)
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
