@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 21:14:36](https://lobste.rs/s/azkje1/qemu_is_wasting_your_time) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
+* [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 * [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-12, 19:18:59](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc) - [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/)
 * [2026-12-12, 18:42:51](https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for) - [How I compute: an opinionated nerd post for computer nerds](https://carette.xyz/posts/how_do_i_compute/)
