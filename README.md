@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-12, 12:03:28](https://lobste.rs/s/bkuopy/vibecoding_vs_autonomy_does_agentic) - [Vibecoding vs Autonomy: Does agentic programming help knowledge work?](https://isomorphism.xyz/blog/2026/vibecoding-vs-autonomy/)
 * [2026-12-12, 11:35:03](https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding) - [WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?](https://joshua.hu/chatgpt-fail-loading-firefox)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
 * [2026-12-12, 09:02:44](https://lobste.rs/s/a209xq/virtual_memory_practice) - [Virtual Memory in Practice](https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/)
@@ -24,7 +25,6 @@
 * [2026-12-11, 04:04:41](https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-11, 01:32:30](https://lobste.rs/s/dzwut4/formal_methods_theater) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 * [2026-12-10, 21:14:46](https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm) - [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date)
-* [2026-12-10, 19:51:39](https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global) - [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
 
 ## [Archives](archives/index.md)
 
