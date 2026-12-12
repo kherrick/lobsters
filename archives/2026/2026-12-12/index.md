@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 09:02:44](https://lobste.rs/s/a209xq/virtual_memory_practice) - [Virtual Memory in Practice](https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/)
 * [2026-12-12, 06:14:37](https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access) - [From MLIR Primitives to LLVM Commit Access](https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
 * [2026-12-12, 02:02:12](https://lobste.rs/s/nfy9ny/l4_small_pieces) - [L4 In Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
