@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-12, 00:40:38",
+      "https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine"
+    ],
+    [
+      "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "https://arxiv.org/abs/2509.24372"
+    ]
+  ],
+  [
+    [
       "2026-12-11, 23:37:49",
       "https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly"
     ],
@@ -117,16 +127,6 @@
     [
       "1.111B Class .xyz domains",
       "https://gowtham.dev/blog/1-111-class.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 08:28:11",
-      "https://lobste.rs/s/myzano/update_on_may_2026_github_security"
-    ],
-    [
-      "Update on the May 2026 GitHub security incident",
-      "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"
     ]
   ],
   [
