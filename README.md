@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
 * [2026-12-12, 13:00:24](https://lobste.rs/s/hu8zgc/apple_store_employees_sign_customers_up) - [Apple Store Employees Sign Customers Up for Auto-Renewing Subscription Trials Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
 * [2026-12-12, 12:15:52](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm) - [Reminder: London meetup tomorrow at 1pm](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm)
 * [2026-12-12, 11:35:03](https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding) - [WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?](https://joshua.hu/chatgpt-fail-loading-firefox)
@@ -21,7 +22,6 @@
 * [2026-12-11, 11:58:35](https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo) - [Servo 0.9.0 (or November in Servo)](https://servo.org/blog/2026/12/11/servo-0.9.0-release/)
 * [2026-12-11, 09:42:29](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend)
 * [2026-12-11, 08:36:33](https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains) - [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html)
-* [2026-12-11, 07:02:27](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup) - [Austin, TX Lobsters meetup?](https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup)
 * [2026-12-11, 04:04:41](https://lobste.rs/s/ujrfur/gitlab_pushes_prompt_injection_every) - [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)
 * [2026-12-11, 01:32:30](https://lobste.rs/s/dzwut4/formal_methods_theater) - [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 * [2026-12-10, 21:14:46](https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm) - [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date)
