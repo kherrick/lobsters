@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 18:36:46](https://lobste.rs/s/lzmmd7/there_are_two_kinds_theorems) - [There are two kinds of theorems](https://blog.plover.com/math/two-kinds-of-theorems.html)
+* [2026-12-12, 18:35:58](https://lobste.rs/s/ocmtxq/emacsconf_2026) - [EmacsConf 2026](https://www.emacsconf.org/2026/)
 * [2026-12-12, 17:39:19](https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data) - [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
 * [2026-12-12, 17:16:35](https://lobste.rs/s/ya5mq2/miser_economical_common_lisp) - [Miser: an economical Common Lisp](https://www.stylewarning.com/posts/miser/)
 * [2026-12-12, 16:51:42](https://lobste.rs/s/l7ycs4/how_bluesky_at_protocol_actually_work) - [How Bluesky and the AT Protocol actually work | Rezha Julio](https://rezhajul.io/posts/how-bluesky-and-atproto-work/)
