@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-12, 06:14:37](https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access) - [From MLIR Primitives to LLVM Commit Access](https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
 * [2026-12-12, 00:40:38](https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine) - [Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning](https://arxiv.org/abs/2509.24372)
 * [2026-12-12, 00:27:10](https://lobste.rs/s/oqhqk9/finding_bugs_duckdb_with_property_based) - [Finding bugs in DuckDB with property-based testing](https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/)
@@ -23,7 +24,6 @@
 * [2026-12-10, 21:14:46](https://lobste.rs/s/kv2avv/10x_faster_hebrew_date_algorithm) - [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date)
 * [2026-12-10, 19:51:39](https://lobste.rs/s/bxl8wi/god_mode_at_border_compromising_global) - [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/)
 * [2026-12-10, 17:56:27](https://lobste.rs/s/bgxpyc/x86_64_levels_do_not_match_hardware) - [The x86-64 levels do not match the hardware](https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/)
-* [2026-12-10, 13:45:45](https://lobste.rs/s/dybvkn/libexpat_sorona_xyz_are_not_on_same_team) - [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/)
 * [2026-12-10, 13:34:29](https://lobste.rs/s/ezlwzo/cloudflare_s_forced_withdrawal_1_1_1_1_from) - [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
 
 ## [Archives](archives/index.md)
