@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-12, 18:42:51](https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for) - [How I compute: an opinionated nerd post for computer nerds](https://carette.xyz/posts/how_do_i_compute/)
 * [2026-12-12, 18:36:46](https://lobste.rs/s/lzmmd7/there_are_two_kinds_theorems) - [There are two kinds of theorems](https://blog.plover.com/math/two-kinds-of-theorems.html)
 * [2026-12-12, 18:35:58](https://lobste.rs/s/ocmtxq/emacsconf_2026) - [EmacsConf 2026](https://www.emacsconf.org/2026/)
 * [2026-12-12, 17:39:19](https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data) - [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
@@ -8,7 +9,6 @@
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
 * [2026-12-12, 12:15:52](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm) - [Reminder: London meetup tomorrow at 1pm](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
-* [2026-12-12, 09:02:44](https://lobste.rs/s/a209xq/virtual_memory_practice) - [Virtual Memory in Practice](https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
 * [2026-12-12, 02:02:12](https://lobste.rs/s/nfy9ny/l4_small_pieces) - [L4 In Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
 * [2026-12-12, 00:27:10](https://lobste.rs/s/oqhqk9/finding_bugs_duckdb_with_property_based) - [Finding bugs in DuckDB with property-based testing](https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/)
