@@ -21,6 +21,16 @@
   ],
   [
     [
+      "2026-12-12, 00:27:10",
+      "https://lobste.rs/s/oqhqk9/finding_bugs_duckdb_with_property_based"
+    ],
+    [
+      "Finding bugs in DuckDB with property-based testing",
+      "https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 00:09:42",
       "https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next"
     ],
@@ -217,16 +227,6 @@
     [
       "The x86-64 levels do not match the hardware",
       "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"
-    ]
-  ],
-  [
-    [
-      "2026-12-10, 15:16:49",
-      "https://lobste.rs/s/ovxbaa/unpatched_critical_vulnerabilities"
-    ],
-    [
-      "Unpatched critical vulnerabilities in orjson",
-      "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
     ]
   ],
   [
