@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-12, 23:11:01](https://lobste.rs/s/qaesxs/proof_annotation_language_for_c) - [A Proof Annotation Language for C#](https://risemsr.github.io/blog/2026-12-12-palcs/)
 * [2026-12-12, 21:53:13](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for) - [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 * [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
@@ -22,7 +23,6 @@
 * [2026-12-11, 18:09:58](https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative) - [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 * [2026-12-11, 17:05:35](https://lobste.rs/s/qtl2h5/statement_from_cryptography) - [A Statement from Cryptography Researchers](https://cryptography-letter.ai/)
 * [2026-12-11, 16:46:39](https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor) - [Sony's Camera BootROM Backdoor](https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html)
-* [2026-12-11, 13:12:56](https://lobste.rs/s/pcvlmi/why_write_engineering_blog_posts) - [Why write engineering blog posts?](https://writethatblog.substack.com/p/why-write-engineering-blog-posts)
 * [2026-12-11, 11:58:35](https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo) - [Servo 0.9.0 (or November in Servo)](https://servo.org/blog/2026/12/11/servo-0.9.0-release/)
 * [2026-12-11, 08:36:33](https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains) - [1.111B Class .xyz domains](https://gowtham.dev/blog/1-111-class.html)
 
