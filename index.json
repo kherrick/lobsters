@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-12, 15:14:42",
+      "https://lobste.rs/s/x0gqih/optimi_judge_model_for_search_relevance"
+    ],
+    [
+      "Optimi: A Judge Model for Search Relevance",
+      "https://bonsai.io/blog/optimi-search-relevance-judge/"
+    ]
+  ],
+  [
+    [
       "2026-12-12, 14:54:26",
       "https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check"
     ],
@@ -37,16 +47,6 @@
     [
       "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
       "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 06:14:37",
-      "https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access"
-    ],
-    [
-      "From MLIR Primitives to LLVM Commit Access",
-      "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/"
     ]
   ],
   [
