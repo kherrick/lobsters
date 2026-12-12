@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 21:53:13](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for) - [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/)
 * [2026-12-12, 21:14:36](https://lobste.rs/s/azkje1/qemu_is_wasting_your_time) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 * [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
