@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-12, 00:53:08",
-      "https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining"
-    ],
-    [
-      "Why Agentic Coding Feels More Draining Than Manual Coding",
-      "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/"
-    ]
-  ],
-  [
-    [
       "2026-12-12, 00:40:38",
       "https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine"
     ],
@@ -217,6 +207,16 @@
     [
       "The x86-64 levels do not match the hardware",
       "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"
+    ]
+  ],
+  [
+    [
+      "2026-12-10, 17:21:09",
+      "https://lobste.rs/s/lcytmk/nix_quiz"
+    ],
+    [
+      "nix quiz",
+      "https://figsoda.github.io/nix-quiz/"
     ]
   ],
   [
