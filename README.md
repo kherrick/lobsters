@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-12, 13:00:24](https://lobste.rs/s/hu8zgc/apple_store_employees_sign_customers_up) - [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
+* [2026-12-12, 13:00:24](https://lobste.rs/s/hu8zgc/apple_store_employees_sign_customers_up) - [Apple Store Employees Sign Customers Up for Auto-Renewing Subscription Trials Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
 * [2026-12-12, 12:15:52](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm) - [Reminder: London meetup tomorrow at 1pm](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm)
 * [2026-12-12, 11:35:03](https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding) - [WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?](https://joshua.hu/chatgpt-fail-loading-firefox)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
