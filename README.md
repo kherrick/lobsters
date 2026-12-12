@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-12, 23:11:01](https://lobste.rs/s/qaesxs/proof_annotation_language_for_c) - [A Proof Annotation Language for C#](https://risemsr.github.io/blog/2026-12-12-palcs/)
+* [2026-12-12, 23:29:40](https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on) - [SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers](https://subjective.work/blog/saenguine/en.html)
 * [2026-12-12, 21:53:13](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for) - [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 * [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-12](index.md)
 
+* [2026-12-12, 23:29:40](https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on) - [SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers](https://subjective.work/blog/saenguine/en.html)
 * [2026-12-12, 23:11:01](https://lobste.rs/s/qaesxs/proof_annotation_language_for_c) - [A Proof Annotation Language for C#](https://risemsr.github.io/blog/2026-12-12-palcs/)
 * [2026-12-12, 21:53:13](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for) - [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/)
 * [2026-12-12, 21:14:36](https://lobste.rs/s/azkje1/qemu_is_wasting_your_time) - [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
