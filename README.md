@@ -2,7 +2,7 @@
 
 * [2026-12-12, 06:14:37](https://lobste.rs/s/n3tafo/from_mlir_primitives_llvm_commit_access) - [From MLIR Primitives to LLVM Commit Access](https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
-* [2026-12-12, 00:40:38](https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine) - [Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning](https://arxiv.org/abs/2509.24372)
+* [2026-12-12, 02:02:12](https://lobste.rs/s/nfy9ny/l4_small_pieces) - [L4 In Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
 * [2026-12-12, 00:27:10](https://lobste.rs/s/oqhqk9/finding_bugs_duckdb_with_property_based) - [Finding bugs in DuckDB with property-based testing](https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/)
 * [2026-12-12, 00:24:54](https://lobste.rs/s/yatl0h/subexponential_time_algorithm_for) - [A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm](https://eprint.iacr.org/2026/3187)
 * [2026-12-12, 00:09:42](https://lobste.rs/s/xhcahz/agreement_with_andre_what_s_next) - [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/)
