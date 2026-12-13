@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 08:37:00",
+      "https://lobste.rs/s/fo3c2p/now_we_are_rust"
+    ],
+    [
+      "And now we are Rust",
+      "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 07:51:39",
       "https://lobste.rs/s/jcu79h/oss_security_mediatek_mt_wifi_ap_driver"
     ],
@@ -227,16 +237,6 @@
     [
       "Sony's Camera BootROM Backdoor",
       "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 11:58:35",
-      "https://lobste.rs/s/9jz5ix/servo_0_9_0_november_servo"
-    ],
-    [
-      "Servo 0.9.0 (or November in Servo)",
-      "https://servo.org/blog/2026/12/11/servo-0.9.0-release/"
     ]
   ],
   [
