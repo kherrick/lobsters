@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-13, 20:19:31](https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync) - [Is xsync.Map Still Worth It After Go's sync.Map Rewrite?](https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite)
 * [2026-12-13, 18:41:15](https://lobste.rs/s/y0zb5t/rust_needs_decentralize) - [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 16:16:35](https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox) - [Setting the DHCP DNS server on a Funbox (SoftAtHome) router](https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router)
 * [2026-12-13, 13:51:44](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
@@ -9,7 +10,6 @@
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-12, 23:29:40](https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on) - [SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers](https://subjective.work/blog/saenguine/en.html)
 * [2026-12-12, 23:11:01](https://lobste.rs/s/qaesxs/proof_annotation_language_for_c) - [A Proof Annotation Language for C#](https://risemsr.github.io/blog/2026-12-12-palcs/)
-* [2026-12-12, 21:53:13](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for) - [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 * [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-12, 19:18:59](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc) - [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/)

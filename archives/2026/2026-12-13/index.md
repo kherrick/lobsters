@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 20:19:31](https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync) - [Is xsync.Map Still Worth It After Go's sync.Map Rewrite?](https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite)
 * [2026-12-13, 18:41:15](https://lobste.rs/s/y0zb5t/rust_needs_decentralize) - [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 16:48:00](https://lobste.rs/s/tgevxq/revenge_slow_pace_layers_ai_progress) - [The Revenge of the Slow: Pace Layers & AI Progress](https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html)
 * [2026-12-13, 16:16:35](https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox) - [Setting the DHCP DNS server on a Funbox (SoftAtHome) router](https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router)
