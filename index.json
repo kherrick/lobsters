@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 23:25:25",
+      "https://lobste.rs/s/33opn4/starting_wireguard_interfaces"
+    ],
+    [
+      "Starting WireGuard Interfaces Automatically with Launchd on macOS",
+      "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 20:19:31",
       "https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync"
     ],
@@ -87,16 +97,6 @@
     [
       "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
       "https://subjective.work/blog/saenguine/en.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 23:11:01",
-      "https://lobste.rs/s/qaesxs/proof_annotation_language_for_c"
-    ],
-    [
-      "A Proof Annotation Language for C#",
-      "https://risemsr.github.io/blog/2026-12-12-palcs/"
     ]
   ],
   [
