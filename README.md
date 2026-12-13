@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-12, 23:29:40](https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on) - [SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers](https://subjective.work/blog/saenguine/en.html)
 * [2026-12-12, 23:11:01](https://lobste.rs/s/qaesxs/proof_annotation_language_for_c) - [A Proof Annotation Language for C#](https://risemsr.github.io/blog/2026-12-12-palcs/)
 * [2026-12-12, 21:53:13](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for) - [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/)
@@ -14,7 +15,6 @@
 * [2026-12-12, 14:54:26](https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check) - [Software archaeology: a hard-coded check for Hyperterminal in WinExec](http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/)
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
 * [2026-12-12, 12:15:52](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm) - [Reminder: London meetup tomorrow at 1pm](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm)
-* [2026-12-12, 11:35:03](https://lobste.rs/s/cbgc4k/wtf_is_ns_error_invalid_content_encoding) - [WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?](https://joshua.hu/chatgpt-fail-loading-firefox)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
 * [2026-12-12, 02:02:12](https://lobste.rs/s/nfy9ny/l4_small_pieces) - [L4 In Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
