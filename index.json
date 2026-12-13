@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 16:16:35",
+      "https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox"
+    ],
+    [
+      "Setting the DHCP DNS server on a Funbox (SoftAtHome) router",
+      "https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 13:51:44",
       "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing"
     ],
@@ -237,16 +247,6 @@
     [
       "jank is being renamed to ClojureNative",
       "https://jank-lang.org/blog/2026-12-11-clojurenative/"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 16:46:39",
-      "https://lobste.rs/s/ziszxd/sony_s_camera_bootrom_backdoor"
-    ],
-    [
-      "Sony's Camera BootROM Backdoor",
-      "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
     ]
   ]
 ]
