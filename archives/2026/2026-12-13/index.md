@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 16:16:35](https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox) - [Setting the DHCP DNS server on a Funbox (SoftAtHome) router](https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router)
 * [2026-12-13, 13:51:44](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-13, 13:46:15](https://lobste.rs/s/cl4baz/painterengine) - [PainterEngine](https://www.painterengine.com/)
 * [2026-12-13, 08:37:00](https://lobste.rs/s/fo3c2p/now_we_are_rust) - [And now we are Rust](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
