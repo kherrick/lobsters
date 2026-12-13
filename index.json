@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 13:51:44",
+      "https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing"
+    ],
+    [
+      "Multiple Return Values, Without Boxing",
+      "https://jnkr.tech/blog/unboxed-multiple-returns"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 13:46:15",
       "https://lobste.rs/s/cl4baz/painterengine"
     ],
@@ -237,16 +247,6 @@
     [
       "Sony's Camera BootROM Backdoor",
       "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-11, 08:36:33",
-      "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains"
-    ],
-    [
-      "1.111B Class .xyz domains",
-      "https://gowtham.dev/blog/1-111-class.html"
     ]
   ]
 ]
