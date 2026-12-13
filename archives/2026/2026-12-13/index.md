@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-13](index.md)
 
+* [2026-12-13, 23:25:25](https://lobste.rs/s/33opn4/starting_wireguard_interfaces) - [Starting WireGuard Interfaces Automatically with Launchd on macOS](https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/)
 * [2026-12-13, 20:19:31](https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync) - [Is xsync.Map Still Worth It After Go's sync.Map Rewrite?](https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite)
 * [2026-12-13, 18:41:15](https://lobste.rs/s/y0zb5t/rust_needs_decentralize) - [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 16:48:00](https://lobste.rs/s/tgevxq/revenge_slow_pace_layers_ai_progress) - [The Revenge of the Slow: Pace Layers & AI Progress](https://www.dbreunig.com/2026/12/10/the-revenge-of-the-slow-pace-layers-ai-progress.html)
