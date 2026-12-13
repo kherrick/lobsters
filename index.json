@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-13, 20:19:31",
+      "https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync"
+    ],
+    [
+      "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?",
+      "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite"
+    ]
+  ],
+  [
+    [
       "2026-12-13, 18:41:15",
       "https://lobste.rs/s/y0zb5t/rust_needs_decentralize"
     ],
@@ -87,16 +97,6 @@
     [
       "A Proof Annotation Language for C#",
       "https://risemsr.github.io/blog/2026-12-12-palcs/"
-    ]
-  ],
-  [
-    [
-      "2026-12-12, 21:53:13",
-      "https://lobste.rs/s/kyod9r/microecta_lightweight_library_for"
-    ],
-    [
-      "microecta: A lightweight library for enumerative program synthesis",
-      "https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/"
     ]
   ],
   [
