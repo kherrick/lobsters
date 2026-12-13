@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-13, 18:41:15](https://lobste.rs/s/y0zb5t/rust_needs_decentralize) - [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 16:16:35](https://lobste.rs/s/igdxqf/setting_dhcp_dns_server_on_funbox) - [Setting the DHCP DNS server on a Funbox (SoftAtHome) router](https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router)
 * [2026-12-13, 13:51:44](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-13, 13:46:15](https://lobste.rs/s/cl4baz/painterengine) - [PainterEngine](https://www.painterengine.com/)
@@ -22,7 +23,6 @@
 * [2026-12-12, 12:15:52](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm) - [Reminder: London meetup tomorrow at 1pm](https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
-* [2026-12-12, 02:02:12](https://lobste.rs/s/nfy9ny/l4_small_pieces) - [L4 In Small Pieces](https://tk.inc/blog/l4-in-small-pieces/)
 * [2026-12-11, 23:37:49](https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly) - [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data)
 * [2026-12-11, 18:09:58](https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative) - [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 
