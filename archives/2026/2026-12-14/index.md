@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 18:37:49](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust) - [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
 * [2026-12-14, 18:00:50](https://lobste.rs/s/qnpm6s/podcast_recommendations) - [Podcast Recommendations?](https://lobste.rs/s/qnpm6s/podcast_recommendations)
 * [2026-12-14, 17:00:21](https://lobste.rs/s/1jlbg2/post_quantum_cryptography_what_s_all_fuss) - [Post Quantum Cryptography - What's all the fuss about? - Runtime Arguments](https://www.buzzsprout.com/2469780/episodes/20257565)
 * [2026-12-14, 16:12:57](https://lobste.rs/s/ur8sep/cube_root_attacks) - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html)
