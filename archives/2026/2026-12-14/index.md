@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 22:52:24](https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-14, 21:25:37](https://lobste.rs/s/bun6yh/deepseek_releases_v4_1_flash_1214) - [DeepSeek releases V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/)
 * [2026-12-14, 20:18:12](https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide) - [RFD 801 Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 20:10:54](https://lobste.rs/s/4kdor2/year_i_stopped_writing_code) - [The year I stopped writing code](https://zayenz.se/blog/post/the-year-i-stopped-writing-code/)
