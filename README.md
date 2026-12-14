@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-14, 06:23:34](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming) - [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html)
+* [2026-12-14, 06:21:04](https://lobste.rs/s/byrvks/language_for_nobody) - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
 * [2026-12-13, 23:25:25](https://lobste.rs/s/33opn4/starting_wireguard_interfaces) - [Starting WireGuard Interfaces Automatically with Launchd on macOS](https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/)
 * [2026-12-13, 20:19:31](https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync) - [Is xsync.Map Still Worth It After Go's sync.Map Rewrite?](https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite)
 * [2026-12-13, 18:41:15](https://lobste.rs/s/y0zb5t/rust_needs_decentralize) - [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
@@ -10,7 +12,6 @@
 * [2026-12-13, 07:51:39](https://lobste.rs/s/jcu79h/mediatek_mt_wifi_ap_driver_wpa2_wpa3) - [MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-12, 23:29:40](https://lobste.rs/s/enevyf/saenguine_wifi_auth_bypass_more_on) - [SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers](https://subjective.work/blog/saenguine/en.html)
-* [2026-12-12, 21:53:13](https://lobste.rs/s/kyod9r/microecta_lightweight_library_for) - [microecta: A lightweight library for enumerative program synthesis](https://www.linkedin.com/posts/tritlo_haskell-programsynthesis-functionalprogramming-share-7470176258899841025-FBz1/)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 * [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-12, 19:18:59](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc) - [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/)
@@ -19,7 +20,6 @@
 * [2026-12-12, 18:35:58](https://lobste.rs/s/ocmtxq/emacsconf_2026) - [EmacsConf 2026](https://www.emacsconf.org/2026/)
 * [2026-12-12, 17:39:19](https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data) - [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
 * [2026-12-12, 17:16:35](https://lobste.rs/s/ya5mq2/miser_economical_common_lisp) - [Miser: an economical Common Lisp](https://www.stylewarning.com/posts/miser/)
-* [2026-12-12, 14:54:26](https://lobste.rs/s/afw8j0/software_archaeology_hard_coded_check) - [Software archaeology: a hard-coded check for Hyperterminal in WinExec](http://joxeankoret.com/posts/the-winexec-hyperterminal-mystery/)
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
 * [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
