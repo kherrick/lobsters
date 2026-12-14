@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 17:00:21](https://lobste.rs/s/1jlbg2/post_quantum_cryptography_what_s_all_fuss) - [Post Quantum Cryptography - What's all the fuss about? - Runtime Arguments](https://www.buzzsprout.com/2469780/episodes/20257565)
 * [2026-12-14, 16:12:57](https://lobste.rs/s/ur8sep/cube_root_attacks) - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html)
 * [2026-12-14, 15:53:06](https://lobste.rs/s/mksrel/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/mksrel/what_are_you_doing_this_week)
 * [2026-12-14, 14:44:51](https://lobste.rs/s/4vfj8w/case_linear_key_allkeysgenerator) - [The case of the linear key: allkeysgenerator](https://dram.page/p/allkeysgenerator-weak/)
