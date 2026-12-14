@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-14, 14:22:16](https://lobste.rs/s/vecape/most_enlightening_words_you_ll_never_read) - [The Most Enlightening Words You'll Never Read](https://www.gurwinder.blog/p/the-most-enlightening-words-youll)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
 * [2026-12-14, 12:57:52](https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache) - [Optimizing Top-K Per Group Queries in Apache DataFusion](https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/)
@@ -18,7 +19,6 @@
 * [2026-12-13, 07:51:39](https://lobste.rs/s/jcu79h/mediatek_mt_wifi_ap_driver_wpa2_wpa3) - [MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
-* [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-12, 19:18:59](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc) - [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/)
 * [2026-12-12, 18:35:58](https://lobste.rs/s/ocmtxq/emacsconf_2026) - [EmacsConf 2026](https://www.emacsconf.org/2026/)
 * [2026-12-12, 17:39:19](https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data) - [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
