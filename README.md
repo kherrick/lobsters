@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-14, 16:12:57](https://lobste.rs/s/ur8sep/cube_root_attacks) - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html)
 * [2026-12-14, 15:53:06](https://lobste.rs/s/mksrel/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/mksrel/what_are_you_doing_this_week)
 * [2026-12-14, 14:44:51](https://lobste.rs/s/4vfj8w/case_linear_key_allkeysgenerator) - [The case of the linear key: allkeysgenerator](https://dram.page/p/allkeysgenerator-weak/)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
@@ -24,7 +25,6 @@
 * [2026-12-12, 18:35:58](https://lobste.rs/s/ocmtxq/emacsconf_2026) - [EmacsConf 2026](https://www.emacsconf.org/2026/)
 * [2026-12-12, 17:16:35](https://lobste.rs/s/ya5mq2/miser_economical_common_lisp) - [Miser: an economical Common Lisp](https://www.stylewarning.com/posts/miser/)
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
-* [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
 
 ## [Archives](archives/index.md)
 
