@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-14, 23:01:42](https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash) - [RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key](https://rustsec.org/advisories/RUSTSEC-2026-0675.html)
 * [2026-12-14, 22:52:24](https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-14, 20:18:12](https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide) - [RFD 801 Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:51:49](https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs) - [Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)](https://emacsconf.org/2026/talks/canvas/)
@@ -20,7 +21,6 @@
 * [2026-12-13, 20:19:31](https://lobste.rs/s/cqd9nn/is_xsync_map_still_worth_it_after_go_s_sync) - [Is xsync.Map Still Worth It After Go's sync.Map Rewrite?](https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite)
 * [2026-12-13, 18:41:15](https://lobste.rs/s/y0zb5t/rust_needs_decentralize) - [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 13:51:44](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
-* [2026-12-13, 13:46:15](https://lobste.rs/s/cl4baz/painterengine) - [PainterEngine](https://www.painterengine.com/)
 * [2026-12-13, 08:37:00](https://lobste.rs/s/fo3c2p/now_we_are_rust) - [And now we are Rust](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
