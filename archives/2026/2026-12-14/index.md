@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
+* [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
 * [2026-12-14, 12:57:52](https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache) - [Optimizing Top-K Per Group Queries in Apache DataFusion](https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/)
 * [2026-12-14, 09:48:46](https://lobste.rs/s/bbxemn/horb_mivvel) - [horb of the mivvel](https://dn42.burble.com/additional/horb/)
 * [2026-12-14, 08:23:27](https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11) - [Analyzing the Buildkite incident on Nov 11, 2026](https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/)
