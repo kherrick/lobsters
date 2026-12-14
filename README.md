@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-14, 20:10:54](https://lobste.rs/s/4kdor2/year_i_stopped_writing_code) - [The year I stopped writing code](https://zayenz.se/blog/post/the-year-i-stopped-writing-code/)
 * [2026-12-14, 19:51:49](https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs) - [Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)](https://emacsconf.org/2026/talks/canvas/)
 * [2026-12-14, 18:37:49](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust) - [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
 * [2026-12-14, 18:00:50](https://lobste.rs/s/qnpm6s/podcast_recommendations) - [Podcast Recommendations?](https://lobste.rs/s/qnpm6s/podcast_recommendations)
@@ -24,7 +25,6 @@
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 * [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 * [2026-12-12, 19:18:59](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc) - [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/)
-* [2026-12-12, 18:35:58](https://lobste.rs/s/ocmtxq/emacsconf_2026) - [EmacsConf 2026](https://www.emacsconf.org/2026/)
 
 ## [Archives](archives/index.md)
 
