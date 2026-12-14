@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-14, 08:23:27](https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11) - [Analyzing the Buildkite incident on Nov 11, 2026](https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/)
 * [2026-12-14, 07:37:04](https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations) - [Poor man’s dynamic derivations](https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations)
 * [2026-12-14, 06:23:34](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming) - [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html)
 * [2026-12-14, 06:21:04](https://lobste.rs/s/byrvks/language_for_nobody) - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
@@ -22,7 +23,6 @@
 * [2026-12-12, 17:16:35](https://lobste.rs/s/ya5mq2/miser_economical_common_lisp) - [Miser: an economical Common Lisp](https://www.stylewarning.com/posts/miser/)
 * [2026-12-12, 13:26:46](https://lobste.rs/s/3pawso/common_lisp_data_structures) - [Common Lisp data structures](https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/)
 * [2026-12-12, 09:20:25](https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this) - [Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond](https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/)
-* [2026-12-12, 02:55:44](https://lobste.rs/s/bmza6p/zellij_our_position_on_rex_superlogical) - [Zellij: Our position on Rex and Superlogical](https://zellij.dev/news/rex-closed-source)
 * [2026-12-11, 23:37:49](https://lobste.rs/s/jcvm3y/hundreds_papers_report_randomly) - [Hundreds of papers report randomly generated numbers as data](https://blacklight.science/posts/papers-report-rng-data)
 * [2026-12-11, 18:09:58](https://lobste.rs/s/dghvwf/jank_is_being_renamed_clojurenative) - [jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
 
