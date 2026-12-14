@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 14:44:51](https://lobste.rs/s/4vfj8w/case_linear_key_allkeysgenerator) - [The case of the linear key: allkeysgenerator](https://dram.page/p/allkeysgenerator-weak/)
 * [2026-12-14, 14:22:16](https://lobste.rs/s/vecape/most_enlightening_words_you_ll_never_read) - [The Most Enlightening Words You'll Never Read](https://www.gurwinder.blog/p/the-most-enlightening-words-youll)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
