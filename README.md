@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-14, 09:48:46](https://lobste.rs/s/bbxemn/horb_mivvel) - [horb of the mivvel](https://dn42.burble.com/additional/horb/)
 * [2026-12-14, 08:23:27](https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11) - [Analyzing the Buildkite incident on Nov 11, 2026](https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/)
 * [2026-12-14, 07:37:04](https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations) - [Poor man’s dynamic derivations](https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations)
 * [2026-12-14, 06:23:34](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming) - [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html)
@@ -17,7 +18,6 @@
 * [2026-12-12, 19:49:52](https://lobste.rs/s/rqretg/advent_nt_4) - [Advent of NT 4](https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html)
 * [2026-12-12, 19:18:59](https://lobste.rs/s/6cvngk/we_can_do_better_than_realloc) - [We can do better than realloc](https://belkadan.com/blog/2026/12/realloc/)
 * [2026-12-12, 18:42:51](https://lobste.rs/s/gfldx6/how_i_compute_opinionated_nerd_post_for) - [How I compute: an opinionated nerd post for computer nerds](https://carette.xyz/posts/how_do_i_compute/)
-* [2026-12-12, 18:36:46](https://lobste.rs/s/lzmmd7/there_are_two_kinds_theorems) - [There are two kinds of theorems](https://blog.plover.com/math/two-kinds-of-theorems.html)
 * [2026-12-12, 18:35:58](https://lobste.rs/s/ocmtxq/emacsconf_2026) - [EmacsConf 2026](https://www.emacsconf.org/2026/)
 * [2026-12-12, 17:39:19](https://lobste.rs/s/3uabp6/offline_computer_fed_through_webcam_data) - [An offline computer fed through a webcam data diode](https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html)
 * [2026-12-12, 17:16:35](https://lobste.rs/s/ya5mq2/miser_economical_common_lisp) - [Miser: an economical Common Lisp](https://www.stylewarning.com/posts/miser/)
