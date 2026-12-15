@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 18:09:15](https://lobste.rs/s/dm2el7/t_973_by_p01) - [T+973 by p01](http://www.p01.org/T%2B973/)
 * [2026-12-15, 17:59:09](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) - [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/)
 * [2026-12-15, 17:05:19](https://lobste.rs/s/yoxodf/building_query_system) - [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/)
 * [2026-12-15, 15:10:21](https://lobste.rs/s/ngnp18/big_dumb_networks) - [Big Dumb Networks](https://ispcol.potaroo.net/2026-12/bdn.html)
@@ -16,7 +17,6 @@
 * [2026-12-15, 02:49:59](https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter) - [apfmt: A Pretty Expressive Rust formatter](https://spirali.github.io/blog/apfmt/)
 * [2026-12-15, 02:29:31](https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini) - [I Spent the Weekend Cloning IRC to the Gemini Protocol](https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol)
 * [2026-12-14, 23:59:53](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) - [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
-* [2026-12-14, 23:01:42](https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash) - [RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key](https://rustsec.org/advisories/RUSTSEC-2026-0675.html)
 * [2026-12-14, 20:18:12](https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide) - [RFD 801 Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:51:49](https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs) - [Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)](https://emacsconf.org/2026/talks/canvas/)
 * [2026-12-14, 18:37:49](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust) - [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
