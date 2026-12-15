@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 12:55:22](https://lobste.rs/s/1yoq7g/organizers_shouldn_t_necessarily_quit) - [Organizers Shouldn’t Necessarily Quit the Big Platforms but Add One They Can’t Switch Off](https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html)
 * [2026-12-15, 09:34:54](https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised) - [Has TV firmware been optimised to illegitimately pass reviewer tests?](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-15, 09:23:00](https://lobste.rs/s/ag8brs/i_already_had_openssh) - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
 * [2026-12-15, 05:47:22](https://lobste.rs/s/6iodxx/open_call_10_60_million_programme_for) - [Open call: €10-€60 million programme for entrepreneurial tech and science leaders](https://nadi.nl/open-call)
@@ -20,7 +21,6 @@
 * [2026-12-14, 14:44:51](https://lobste.rs/s/4vfj8w/case_linear_key_allkeysgenerator) - [The case of the linear key: allkeysgenerator](https://dram.page/p/allkeysgenerator-weak/)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
-* [2026-12-14, 12:57:52](https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache) - [Optimizing Top-K Per Group Queries in Apache DataFusion](https://datafusion.apache.org/blog/2026/12/11/topk-per-partition/)
 * [2026-12-14, 09:48:46](https://lobste.rs/s/bbxemn/horb_mivvel) - [horb of the mivvel](https://dn42.burble.com/additional/horb/)
 * [2026-12-14, 08:23:27](https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11) - [Analyzing the Buildkite incident on Nov 11, 2026](https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/)
 * [2026-12-14, 06:23:34](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming) - [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html)
