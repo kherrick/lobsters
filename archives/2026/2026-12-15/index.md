@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 17:59:09](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) - [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/)
 * [2026-12-15, 17:05:19](https://lobste.rs/s/yoxodf/building_query_system) - [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/)
 * [2026-12-15, 15:10:21](https://lobste.rs/s/ngnp18/big_dumb_networks) - [Big Dumb Networks](https://ispcol.potaroo.net/2026-12/bdn.html)
 * [2026-12-15, 14:53:50](https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
