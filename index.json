@@ -161,12 +161,12 @@
   ],
   [
     [
-      "2026-12-14, 22:52:24",
-      "https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge"
+      "2026-12-14, 23:01:42",
+      "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash"
     ],
     [
-      "Kill Your Darlings: Your Network Edge Needs to Go",
-      "https://taggart-tech.com/edge/"
+      "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
+      "https://rustsec.org/advisories/RUSTSEC-2026-0675.html"
     ]
   ],
   [
