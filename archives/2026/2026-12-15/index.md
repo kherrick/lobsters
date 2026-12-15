@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 15:10:21](https://lobste.rs/s/ngnp18/big_dumb_networks) - [Big Dumb Networks](https://ispcol.potaroo.net/2026-12/bdn.html)
 * [2026-12-15, 14:53:50](https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
 * [2026-12-15, 14:28:57](https://lobste.rs/s/0cbxbg/better_software_conference_2026) - [Better Software Conference 2026](https://bettersoftwareconference.com)
 * [2026-12-15, 13:58:30](https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format) - [PSA: Upcoming changes to default text format in Qt](https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt)
