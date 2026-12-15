@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 17:05:19](https://lobste.rs/s/yoxodf/building_query_system) - [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/)
+* [2026-12-15, 15:10:21](https://lobste.rs/s/ngnp18/big_dumb_networks) - [Big Dumb Networks](https://ispcol.potaroo.net/2026-12/bdn.html)
 * [2026-12-15, 14:53:50](https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
 * [2026-12-15, 14:28:57](https://lobste.rs/s/0cbxbg/better_software_conference_2026) - [Better Software Conference 2026](https://bettersoftwareconference.com)
 * [2026-12-15, 13:58:30](https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format) - [PSA: Upcoming changes to default text format in Qt](https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt)
@@ -9,7 +11,6 @@
 * [2026-12-15, 09:23:00](https://lobste.rs/s/ag8brs/i_already_had_openssh) - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
 * [2026-12-15, 05:47:22](https://lobste.rs/s/6iodxx/open_call_10_60_million_programme_for) - [Open call: €10-€60 million programme for entrepreneurial tech and science leaders](https://nadi.nl/open-call)
 * [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
-* [2026-12-15, 04:00:32](https://lobste.rs/s/sqcdg0/website_written_both_server_side_client) - [Website written in both server-side and client-side TorqueScript](https://serifs.website/posts/making_of.cs)
 * [2026-12-15, 02:56:49](https://lobste.rs/s/3dxee8/go_contributions_llm_era) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 02:49:59](https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter) - [apfmt: A Pretty Expressive Rust formatter](https://spirali.github.io/blog/apfmt/)
 * [2026-12-15, 02:29:31](https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini) - [I Spent the Weekend Cloning IRC to the Gemini Protocol](https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol)
@@ -20,7 +21,6 @@
 * [2026-12-14, 19:51:49](https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs) - [Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)](https://emacsconf.org/2026/talks/canvas/)
 * [2026-12-14, 18:37:49](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust) - [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
 * [2026-12-14, 16:12:57](https://lobste.rs/s/ur8sep/cube_root_attacks) - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html)
-* [2026-12-14, 15:53:06](https://lobste.rs/s/mksrel/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/mksrel/what_are_you_doing_this_week)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
 * [2026-12-14, 09:48:46](https://lobste.rs/s/bbxemn/horb_mivvel) - [horb of the mivvel](https://dn42.burble.com/additional/horb/)
