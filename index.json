@@ -21,6 +21,16 @@
   ],
   [
     [
+      "2026-12-15, 17:07:17",
+      "https://lobste.rs/s/y7jbj2/building_query_system_large_projects"
+    ],
+    [
+      "building a query system: large projects",
+      "https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 17:05:19",
       "https://lobste.rs/s/yoxodf/building_query_system"
     ],
@@ -171,6 +181,16 @@
   ],
   [
     [
+      "2026-12-14, 23:01:42",
+      "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash"
+    ],
+    [
+      "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
+      "https://rustsec.org/advisories/RUSTSEC-2026-0675.html"
+    ]
+  ],
+  [
+    [
       "2026-12-14, 20:18:12",
       "https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide"
     ],
@@ -187,16 +207,6 @@
     [
       "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
       "https://emacsconf.org/2026/talks/canvas/"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 18:37:49",
-      "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust"
-    ],
-    [
-      "UTF-8 vs. ASCII validation in Rust",
-      "https://gendx.dev/blog/2026/12/14/ascii-validation.html"
     ]
   ],
   [
@@ -227,16 +237,6 @@
     [
       "Let's Code Like It's 1995",
       "https://www.htmhell.dev/adventcalendar/2026/11/"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 09:48:46",
-      "https://lobste.rs/s/bbxemn/horb_mivvel"
-    ],
-    [
-      "horb of the mivvel",
-      "https://dn42.burble.com/additional/horb/"
     ]
   ],
   [
