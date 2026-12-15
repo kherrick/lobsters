@@ -21,10 +21,10 @@
 * [2026-12-14, 23:59:53](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) - [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
 * [2026-12-14, 20:18:12](https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide) - [RFD 801 Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:51:49](https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs) - [Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)](https://emacsconf.org/2026/talks/canvas/)
+* [2026-12-14, 18:37:49](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust) - [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
 * [2026-12-14, 16:12:57](https://lobste.rs/s/ur8sep/cube_root_attacks) - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
-* [2026-12-14, 06:21:04](https://lobste.rs/s/byrvks/language_for_nobody) - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
 
 ## [Archives](archives/index.md)
 
