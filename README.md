@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 13:41:36](https://lobste.rs/s/1djqez/freebsd_15_2) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-15, 13:21:48](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) - [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 * [2026-12-15, 09:34:54](https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised) - [Has TV firmware been optimised to illegitimately pass reviewer tests?](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-15, 09:23:00](https://lobste.rs/s/ag8brs/i_already_had_openssh) - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
@@ -22,7 +23,6 @@
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
 * [2026-12-14, 09:48:46](https://lobste.rs/s/bbxemn/horb_mivvel) - [horb of the mivvel](https://dn42.burble.com/additional/horb/)
-* [2026-12-14, 08:23:27](https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11) - [Analyzing the Buildkite incident on Nov 11, 2026](https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/)
 * [2026-12-14, 06:23:34](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming) - [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html)
 * [2026-12-14, 06:21:04](https://lobste.rs/s/byrvks/language_for_nobody) - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
 

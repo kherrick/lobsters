@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 13:41:36](https://lobste.rs/s/1djqez/freebsd_15_2) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-15, 13:21:48](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) - [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 * [2026-12-15, 13:12:03](https://lobste.rs/s/jugpn8/code_proof_for_everybody_meta) - [Code Proof for Everybody (Meta)](https://research.meta.ai/blog/code-proof-for-everybody)
 * [2026-12-15, 12:55:22](https://lobste.rs/s/1yoq7g/organizers_shouldn_t_necessarily_quit) - [Organizers Shouldn’t Necessarily Quit the Big Platforms but Add One They Can’t Switch Off](https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html)
