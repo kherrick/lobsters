@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 02:29:31](https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini) - [I Spent the Weekend Cloning IRC to the Gemini Protocol](https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol)
 * [2026-12-14, 23:59:53](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) - [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
 * [2026-12-14, 23:01:42](https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash) - [RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key](https://rustsec.org/advisories/RUSTSEC-2026-0675.html)
 * [2026-12-14, 22:52:24](https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
@@ -24,7 +25,6 @@
 * [2026-12-13, 13:51:44](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-13, 08:37:00](https://lobste.rs/s/fo3c2p/now_we_are_rust) - [And now we are Rust](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
-* [2026-12-12, 21:08:58](https://lobste.rs/s/sc7ltz/jxl_art_gallery_jpeg_xl) - [JXL Art Gallery – JPEG XL](https://jpegxl.info/art/)
 
 ## [Archives](archives/index.md)
 
