@@ -1,8 +1,9 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-15, 13:58:30](https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format) - [PSA: Upcoming changes to default text format in Qt](https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt)
+* [2026-12-15, 14:28:57](https://lobste.rs/s/0cbxbg/better_software_conference_2026) - [Better Software Conference 2026](https://bettersoftwareconference.com)
 * [2026-12-15, 13:41:36](https://lobste.rs/s/1djqez/freebsd_15_2) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-15, 13:21:48](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) - [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
+* [2026-12-15, 12:55:22](https://lobste.rs/s/1yoq7g/organizers_shouldn_t_necessarily_quit) - [Organizers Shouldn’t Necessarily Quit the Big Platforms but Add One They Can’t Switch Off](https://www.timothychambers.net/2026/12/14/for-organizers-shouldnt-necessarily-quit.html)
 * [2026-12-15, 09:34:54](https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised) - [Has TV firmware been optimised to illegitimately pass reviewer tests?](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-15, 09:23:00](https://lobste.rs/s/ag8brs/i_already_had_openssh) - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
 * [2026-12-15, 05:47:22](https://lobste.rs/s/6iodxx/open_call_10_60_million_programme_for) - [Open call: €10-€60 million programme for entrepreneurial tech and science leaders](https://nadi.nl/open-call)
@@ -17,7 +18,6 @@
 * [2026-12-14, 20:18:12](https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide) - [RFD 801 Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:51:49](https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs) - [Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)](https://emacsconf.org/2026/talks/canvas/)
 * [2026-12-14, 18:37:49](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust) - [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
-* [2026-12-14, 18:00:50](https://lobste.rs/s/qnpm6s/podcast_recommendations) - [Podcast Recommendations?](https://lobste.rs/s/qnpm6s/podcast_recommendations)
 * [2026-12-14, 16:12:57](https://lobste.rs/s/ur8sep/cube_root_attacks) - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html)
 * [2026-12-14, 15:53:06](https://lobste.rs/s/mksrel/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/mksrel/what_are_you_doing_this_week)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
