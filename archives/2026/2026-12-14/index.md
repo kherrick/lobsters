@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-14](index.md)
 
+* [2026-12-14, 23:59:53](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) - [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
 * [2026-12-14, 23:01:42](https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash) - [RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key](https://rustsec.org/advisories/RUSTSEC-2026-0675.html)
 * [2026-12-14, 22:52:24](https://lobste.rs/s/6rpqex/kill_your_darlings_your_network_edge) - [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
 * [2026-12-14, 21:25:37](https://lobste.rs/s/bun6yh/deepseek_releases_v4_1_flash_1214) - [DeepSeek releases V4.1-Flash-1214](https://api-docs.deepseek.com/news/news261214/)
