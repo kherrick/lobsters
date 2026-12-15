@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 21:25:31](https://lobste.rs/s/l8tuyr/open_source_inc_world_s_largest_company) - [Open Source, Inc: The World's Largest Company Doesn't Even Exist](https://maevyn.codes/open-source-inc)
 * [2026-12-15, 18:09:15](https://lobste.rs/s/dm2el7/t_973_by_p01) - [T+973 by p01](http://www.p01.org/T%2B973/)
 * [2026-12-15, 17:59:09](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) - [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/)
 * [2026-12-15, 17:07:17](https://lobste.rs/s/y7jbj2/building_query_system_large_projects) - [building a query system: large projects](https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects/)
@@ -20,7 +21,6 @@
 * [2026-12-14, 23:59:53](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) - [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
 * [2026-12-14, 20:18:12](https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide) - [RFD 801 Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 * [2026-12-14, 19:51:49](https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs) - [Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)](https://emacsconf.org/2026/talks/canvas/)
-* [2026-12-14, 18:37:49](https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust) - [UTF-8 vs. ASCII validation in Rust](https://gendx.dev/blog/2026/12/14/ascii-validation.html)
 * [2026-12-14, 16:12:57](https://lobste.rs/s/ur8sep/cube_root_attacks) - [Cube-root attacks](https://projectbullrun.org/statements/20261214-cuberoot.html)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 * [2026-12-14, 13:15:01](https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995) - [Let's Code Like It's 1995](https://www.htmhell.dev/adventcalendar/2026/11/)
