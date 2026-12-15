@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-15, 17:59:09",
+      "https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos"
+    ],
+    [
+      "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+      "https://luke8086.dev/neonterm/"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 17:05:19",
       "https://lobste.rs/s/yoxodf/building_query_system"
     ],
@@ -147,16 +157,6 @@
     [
       "Haiku Activity & Contract Report, November 2026",
       "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 23:01:42",
-      "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash"
-    ],
-    [
-      "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
-      "https://rustsec.org/advisories/RUSTSEC-2026-0675.html"
     ]
   ],
   [
