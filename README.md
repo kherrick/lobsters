@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 05:47:22](https://lobste.rs/s/6iodxx/open_call_10_60_million_programme_for) - [Open call: €10-€60 million programme for entrepreneurial tech and science leaders](https://nadi.nl/open-call)
 * [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
 * [2026-12-15, 04:00:32](https://lobste.rs/s/sqcdg0/website_written_both_server_side_client) - [Website written in both server-side and client-side TorqueScript](https://serifs.website/posts/making_of.cs)
 * [2026-12-15, 02:56:49](https://lobste.rs/s/3dxee8/go_contributions_llm_era) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
@@ -22,7 +23,6 @@
 * [2026-12-14, 08:23:27](https://lobste.rs/s/b8yhoi/analyzing_buildkite_incident_on_nov_11) - [Analyzing the Buildkite incident on Nov 11, 2026](https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/)
 * [2026-12-14, 06:23:34](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming) - [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html)
 * [2026-12-14, 06:21:04](https://lobste.rs/s/byrvks/language_for_nobody) - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
-* [2026-12-13, 13:51:44](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-13, 08:37:00](https://lobste.rs/s/fo3c2p/now_we_are_rust) - [And now we are Rust](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)
 
