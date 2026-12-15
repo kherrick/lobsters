@@ -1,7 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
+* [2026-12-15, 04:00:32](https://lobste.rs/s/sqcdg0/website_written_both_server_side_client) - [Website written in both server-side and client-side TorqueScript](https://serifs.website/posts/making_of.cs)
 * [2026-12-15, 02:56:49](https://lobste.rs/s/3dxee8/go_contributions_llm_era) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
-* [2026-12-15, 02:49:59](https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter) - [apfmt: A Pretty Expressive Rust formatter](https://spirali.github.io/blog/apfmt/)
 * [2026-12-15, 02:29:31](https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini) - [I Spent the Weekend Cloning IRC to the Gemini Protocol](https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol)
 * [2026-12-14, 23:59:53](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) - [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
 * [2026-12-14, 23:01:42](https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash) - [RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key](https://rustsec.org/advisories/RUSTSEC-2026-0675.html)
@@ -21,7 +22,6 @@
 * [2026-12-14, 07:37:04](https://lobste.rs/s/6enx6f/poor_man_s_dynamic_derivations) - [Poor man’s dynamic derivations](https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations)
 * [2026-12-14, 06:23:34](https://lobste.rs/s/ylj6dt/goboscript_is_text_based_programming) - [goboscript is a text-based programming language that compiles to Scratch](https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html)
 * [2026-12-14, 06:21:04](https://lobste.rs/s/byrvks/language_for_nobody) - [A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
-* [2026-12-13, 18:41:15](https://lobste.rs/s/y0zb5t/rust_needs_decentralize) - [Rust needs to decentralize](https://jyn.dev/rust-needs-to-decentralize/)
 * [2026-12-13, 13:51:44](https://lobste.rs/s/gt11rp/multiple_return_values_without_boxing) - [Multiple Return Values, Without Boxing](https://jnkr.tech/blog/unboxed-multiple-returns)
 * [2026-12-13, 08:37:00](https://lobste.rs/s/fo3c2p/now_we_are_rust) - [And now we are Rust](https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089)
 * [2026-12-13, 05:20:19](https://lobste.rs/s/uw6jqr/stop_stop_csam_act) - [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/)

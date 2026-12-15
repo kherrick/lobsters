@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
+* [2026-12-15, 04:00:32](https://lobste.rs/s/sqcdg0/website_written_both_server_side_client) - [Website written in both server-side and client-side TorqueScript](https://serifs.website/posts/making_of.cs)
 * [2026-12-15, 02:56:49](https://lobste.rs/s/3dxee8/go_contributions_llm_era) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 02:49:59](https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter) - [apfmt: A Pretty Expressive Rust formatter](https://spirali.github.io/blog/apfmt/)
 * [2026-12-15, 02:29:31](https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini) - [I Spent the Weekend Cloning IRC to the Gemini Protocol](https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol)
