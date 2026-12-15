@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-15](index.md)
 
+* [2026-12-15, 09:34:54](https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised) - [Has TV firmware been optimised to illegitimately pass reviewer tests?](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-15, 09:23:00](https://lobste.rs/s/ag8brs/i_already_had_openssh) - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
 * [2026-12-15, 05:47:22](https://lobste.rs/s/6iodxx/open_call_10_60_million_programme_for) - [Open call: €10-€60 million programme for entrepreneurial tech and science leaders](https://nadi.nl/open-call)
 * [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
