@@ -181,16 +181,6 @@
   ],
   [
     [
-      "2026-12-14, 23:01:42",
-      "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash"
-    ],
-    [
-      "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
-      "https://rustsec.org/advisories/RUSTSEC-2026-0675.html"
-    ]
-  ],
-  [
-    [
       "2026-12-14, 20:18:12",
       "https://lobste.rs/s/eyhqyo/rfd_801_technical_review_at_oxide"
     ],
@@ -207,6 +197,16 @@
     [
       "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
       "https://emacsconf.org/2026/talks/canvas/"
+    ]
+  ],
+  [
+    [
+      "2026-12-14, 18:37:49",
+      "https://lobste.rs/s/bbdwwj/utf_8_vs_ascii_validation_rust"
+    ],
+    [
+      "UTF-8 vs. ASCII validation in Rust",
+      "https://gendx.dev/blog/2026/12/14/ascii-validation.html"
     ]
   ],
   [
