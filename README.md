@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 18:58:22](https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration) - [A native API for Linux configuration: varlink + systemd](https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:54:06](https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers) - [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/)
@@ -16,7 +17,6 @@
 * [2026-12-15, 18:09:15](https://lobste.rs/s/dm2el7/t_973_by_p01) - [T+973 by p01](http://www.p01.org/T%2B973/)
 * [2026-12-15, 17:59:09](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) - [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/)
 * [2026-12-15, 17:05:19](https://lobste.rs/s/yoxodf/building_query_system) - [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/)
-* [2026-12-15, 14:53:50](https://lobste.rs/s/byaiiw/fast_software_rendered_3d_graphics) - [Fast Software Rendered 3D Graphics in an Interpreted Language](https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/)
 * [2026-12-15, 14:28:57](https://lobste.rs/s/0cbxbg/better_software_conference_2026) - [Better Software Conference 2026](https://bettersoftwareconference.com)
 * [2026-12-15, 13:58:30](https://lobste.rs/s/esouei/psa_upcoming_changes_default_text_format) - [PSA: Upcoming changes to default text format in Qt](https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt)
 * [2026-12-15, 13:41:36](https://lobste.rs/s/1djqez/freebsd_15_2) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
