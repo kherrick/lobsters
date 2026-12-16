@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 12:11:31](https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic) - [Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms](https://hexagonmath.org/pdf/2612.02490v1)
 * [2026-12-16, 11:27:40](https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another) - [When OCaml can be \"faster\" than C in another virtual memory space](https://blog.robur.coop/articles/2026-12-14-mnet-offload.html)
 * [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
 * [2026-12-16, 09:18:41](https://lobste.rs/s/melnl4/new_york_city_ban_surveillance_pricing) - [New York City Ban Surveillance Pricing](https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-celebrates-landmark-law-banning-surveillance-prici)
