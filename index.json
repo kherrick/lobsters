@@ -41,6 +41,16 @@
   ],
   [
     [
+      "2026-12-16, 11:11:30",
+      "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand"
+    ],
+    [
+      "Rewriting Paperback in Rust, mostly by hand",
+      "https://quin.fyi/posts/paperback-rust.html"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 09:04:45",
       "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"
     ],
@@ -57,16 +67,6 @@
     [
       "I built an alternative DB ranking",
       "https://brandur.org/fragments/db-rankings"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 01:24:12",
-      "https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"
-    ],
-    [
-      "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
-      "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html"
     ]
   ],
   [
