@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 19:45:28](https://lobste.rs/s/kcftxg/heimdallos_why_we_forked_talos_linux) - [HeimdallOS: why we forked Talos Linux](https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e)
 * [2026-12-16, 19:28:01](https://lobste.rs/s/gqhtr1/maths_behind_face_morphing_1991) - [The Maths Behind Face Morphing in 1991](https://youtu.be/xAFb4Mo5ElQ)
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 18:58:22](https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration) - [A native API for Linux configuration: varlink + systemd](https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/)
