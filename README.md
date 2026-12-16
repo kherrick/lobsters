@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-16, 12:30:42](https://lobste.rs/s/22yhtj/how_13_byte_addition_our_logs_increased) - [How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%](https://octri.dev/blog/how-13-bytes-increased-our-gzipped-logs-by-85-percent)
 * [2026-12-16, 12:11:31](https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic) - [Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms](https://hexagonmath.org/pdf/2612.02490v1)
 * [2026-12-16, 11:27:40](https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another) - [When OCaml can be \"faster\" than C in another virtual memory space](https://blog.robur.coop/articles/2026-12-14-mnet-offload.html)
 * [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
@@ -22,7 +23,6 @@
 * [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
 * [2026-12-15, 02:56:49](https://lobste.rs/s/3dxee8/go_contributions_llm_era) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
 * [2026-12-15, 02:49:59](https://lobste.rs/s/cj2gt3/apfmt_pretty_expressive_rust_formatter) - [apfmt: A Pretty Expressive Rust formatter](https://spirali.github.io/blog/apfmt/)
-* [2026-12-15, 02:29:31](https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini) - [I Spent the Weekend Cloning IRC to the Gemini Protocol](https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol)
 * [2026-12-14, 23:59:53](https://lobste.rs/s/5ma13f/haiku_activity_contract_report_november) - [Haiku Activity & Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/)
 * [2026-12-14, 13:24:54](https://lobste.rs/s/ov9kqg/no_home) - [No home](https://ethanmarcotte.com/wrote/no-home/)
 
