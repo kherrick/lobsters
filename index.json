@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-16, 12:30:42",
-      "https://lobste.rs/s/22yhtj/how_13_byte_addition_our_logs_increased"
-    ],
-    [
-      "How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%",
-      "https://octri.dev/blog/how-13-bytes-increased-our-gzipped-logs-by-85-percent"
-    ]
-  ],
-  [
-    [
       "2026-12-16, 12:11:31",
       "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic"
     ],
@@ -227,6 +217,16 @@
     [
       "apfmt: A Pretty Expressive Rust formatter",
       "https://spirali.github.io/blog/apfmt/"
+    ]
+  ],
+  [
+    [
+      "2026-12-15, 02:29:31",
+      "https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini"
+    ],
+    [
+      "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+      "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol"
     ]
   ],
   [
