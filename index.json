@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-16, 01:24:12",
+      "https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"
+    ],
+    [
+      "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
+      "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html"
+    ]
+  ],
+  [
+    [
       "2026-12-15, 23:36:43",
       "https://lobste.rs/s/cahfpp/computing_inverse_modulo_power_two"
     ],
@@ -217,16 +227,6 @@
     [
       "RFD 801 Technical Review at Oxide",
       "https://rfd.shared.oxide.computer/rfd/0801"
-    ]
-  ],
-  [
-    [
-      "2026-12-14, 16:12:57",
-      "https://lobste.rs/s/ur8sep/cube_root_attacks"
-    ],
-    [
-      "Cube-root attacks",
-      "https://projectbullrun.org/statements/20261214-cuberoot.html"
     ]
   ],
   [
