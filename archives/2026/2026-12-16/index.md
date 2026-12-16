@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 09:18:41](https://lobste.rs/s/melnl4/new_york_city_ban_surveillance_pricing) - [New York City Ban Surveillance Pricing](https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-celebrates-landmark-law-banning-surveillance-prici)
 * [2026-12-16, 09:04:45](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) - [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
 * [2026-12-16, 04:57:49](https://lobste.rs/s/bpw5sy/juggling_with_combinators) - [Juggling with combinators](https://www.researchgate.net/publication/254855179_Juggling_with_combinators)
 * [2026-12-16, 01:51:07](https://lobste.rs/s/8g76cz/i_built_alternative_db_ranking) - [I built an alternative DB ranking](https://brandur.org/fragments/db-rankings)
