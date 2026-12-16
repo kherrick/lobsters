@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 15:15:11](https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make) - [Fund for Project Maintainers to Make Security Patches](https://www.herodevs.com/sustainability-fund)
+* [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
 * [2026-12-16, 13:05:39](https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some) - [Nftables, named sets, and counting things (some notes)](https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters)
 * [2026-12-16, 12:55:53](https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle) - [Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai](https://sigma-star.at/blog/2026/12/xenomai-intro/)
 * [2026-12-16, 12:30:42](https://lobste.rs/s/22yhtj/how_13_byte_addition_our_logs_increased) - [How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%](https://octri.dev/blog/how-13-bytes-increased-our-gzipped-logs-by-85-percent)
