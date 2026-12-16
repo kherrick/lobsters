@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-16, 18:58:22](https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration) - [A native API for Linux configuration: varlink + systemd](https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:54:06](https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers) - [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/)
-* [2026-12-16, 15:15:11](https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make) - [Fund for Project Maintainers to Make Security Patches](https://www.herodevs.com/sustainability-fund)
 * [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
 * [2026-12-16, 13:05:39](https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some) - [Nftables, named sets, and counting things (some notes)](https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters)
 * [2026-12-16, 12:55:53](https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle) - [Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai](https://sigma-star.at/blog/2026/12/xenomai-intro/)
