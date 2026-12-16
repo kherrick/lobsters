@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-16, 21:17:52](https://lobste.rs/s/csoobw/faster_program_loading_on_linux) - [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814)
 * [2026-12-16, 21:10:20](https://lobste.rs/s/0tev1o/feed_readers_have_design_issues) - [Feed readers have design issues](https://dynomight.net/feed-readers/)
 * [2026-12-16, 20:35:15](https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal) - [Termina: a lightweight Warp-style terminal](https://lyra-website.avrame.workers.dev/blog/termina/)
 * [2026-12-16, 19:57:12](https://lobste.rs/s/zxir67/internet_friends) - [Internet Friends](https://xkcd.com/3338/)
@@ -21,7 +22,6 @@
 * [2026-12-15, 17:05:19](https://lobste.rs/s/yoxodf/building_query_system) - [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/)
 * [2026-12-15, 13:41:36](https://lobste.rs/s/1djqez/freebsd_15_2) - [FreeBSD 15.2](https://www.freebsd.org/releases/15.2R/relnotes/)
 * [2026-12-15, 13:21:48](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) - [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
-* [2026-12-15, 09:34:54](https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised) - [Has TV firmware been optimised to illegitimately pass reviewer tests?](https://www.youtube.com/watch?v=1Lka-hNXP74)
 * [2026-12-15, 09:23:00](https://lobste.rs/s/ag8brs/i_already_had_openssh) - [I Already Had OpenSSH](https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/)
 * [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
 * [2026-12-15, 02:56:49](https://lobste.rs/s/3dxee8/go_contributions_llm_era) - [Go Contributions in the LLM Era](https://go.dev/blog/llm-era)
