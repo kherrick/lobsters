@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 13:05:39](https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some) - [Nftables, named sets, and counting things (some notes)](https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters)
 * [2026-12-16, 12:55:53](https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle) - [Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai](https://sigma-star.at/blog/2026/12/xenomai-intro/)
 * [2026-12-16, 12:30:42](https://lobste.rs/s/22yhtj/how_13_byte_addition_our_logs_increased) - [How a 13-byte addition to our logs increased the size of our gzipped log archive by 85%](https://octri.dev/blog/how-13-bytes-increased-our-gzipped-logs-by-85-percent)
 * [2026-12-16, 12:11:31](https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic) - [Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms](https://hexagonmath.org/pdf/2612.02490v1)
