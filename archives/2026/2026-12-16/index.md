@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-16](index.md)
 
+* [2026-12-16, 20:35:15](https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal) - [Termina: a lightweight Warp-style terminal](https://lyra-website.avrame.workers.dev/blog/termina/)
 * [2026-12-16, 19:57:12](https://lobste.rs/s/zxir67/internet_friends) - [Internet Friends](https://xkcd.com/3338/)
 * [2026-12-16, 19:45:28](https://lobste.rs/s/kcftxg/heimdallos_why_we_forked_talos_linux) - [HeimdallOS: why we forked Talos Linux](https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e)
 * [2026-12-16, 19:28:01](https://lobste.rs/s/gqhtr1/maths_behind_face_morphing_1991) - [The Maths Behind Face Morphing in 1991](https://youtu.be/xAFb4Mo5ElQ)
