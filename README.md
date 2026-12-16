@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:54:06](https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers) - [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/)
 * [2026-12-16, 15:15:11](https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make) - [Fund for Project Maintainers to Make Security Patches](https://www.herodevs.com/sustainability-fund)
 * [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
@@ -10,7 +11,6 @@
 * [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
 * [2026-12-16, 09:04:45](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) - [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
 * [2026-12-16, 01:51:07](https://lobste.rs/s/8g76cz/i_built_alternative_db_ranking) - [I built an alternative DB ranking](https://brandur.org/fragments/db-rankings)
-* [2026-12-15, 23:36:43](https://lobste.rs/s/cahfpp/computing_inverse_modulo_power_two) - [Computing an inverse modulo a power of two](https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/)
 * [2026-12-15, 23:31:22](https://lobste.rs/s/yqtvak/one_ring) - [The one ring](https://joeyh.name/blog/entry/the_one_ring/)
 * [2026-12-15, 21:25:31](https://lobste.rs/s/l8tuyr/open_source_inc_world_s_largest_company) - [Open Source, Inc: The World's Largest Company Doesn't Even Exist](https://maevyn.codes/open-source-inc)
 * [2026-12-15, 18:09:15](https://lobste.rs/s/dm2el7/t_973_by_p01) - [T+973 by p01](http://www.p01.org/T%2B973/)
