@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-16, 19:28:01](https://lobste.rs/s/gqhtr1/maths_behind_face_morphing_1991) - [The Maths Behind Face Morphing in 1991](https://youtu.be/xAFb4Mo5ElQ)
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 18:58:22](https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration) - [A native API for Linux configuration: varlink + systemd](https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
@@ -14,7 +15,6 @@
 * [2026-12-16, 01:51:07](https://lobste.rs/s/8g76cz/i_built_alternative_db_ranking) - [I built an alternative DB ranking](https://brandur.org/fragments/db-rankings)
 * [2026-12-15, 23:31:22](https://lobste.rs/s/yqtvak/one_ring) - [The one ring](https://joeyh.name/blog/entry/the_one_ring/)
 * [2026-12-15, 21:25:31](https://lobste.rs/s/l8tuyr/open_source_inc_world_s_largest_company) - [Open Source, Inc: The World's Largest Company Doesn't Even Exist](https://maevyn.codes/open-source-inc)
-* [2026-12-15, 18:09:15](https://lobste.rs/s/dm2el7/t_973_by_p01) - [T+973 by p01](http://www.p01.org/T%2B973/)
 * [2026-12-15, 17:59:09](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) - [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/)
 * [2026-12-15, 17:05:19](https://lobste.rs/s/yoxodf/building_query_system) - [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/)
 * [2026-12-15, 14:28:57](https://lobste.rs/s/0cbxbg/better_software_conference_2026) - [Better Software Conference 2026](https://bettersoftwareconference.com)
