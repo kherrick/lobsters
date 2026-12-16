@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-16, 13:05:39",
+      "https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some"
+    ],
+    [
+      "Nftables, named sets, and counting things (some notes)",
+      "https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 12:55:53",
       "https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle"
     ],
@@ -57,16 +67,6 @@
     [
       "I built an alternative DB ranking",
       "https://brandur.org/fragments/db-rankings"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 01:24:12",
-      "https://lobste.rs/s/imjpeu/tunnelvx_vm_based_backdoor_streams"
-    ],
-    [
-      "TunnelVX - A VM-Based Backdoor That Streams Bytecode From The C2 In Realtime",
-      "https://malwaretech.com/2026/12/tunnelvx-when-malware-brings-its-own-programming-language.html"
     ]
   ],
   [
