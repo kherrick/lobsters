@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-16, 12:55:53",
+      "https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle"
+    ],
+    [
+      "Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai",
+      "https://sigma-star.at/blog/2026/12/xenomai-intro/"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 12:11:31",
       "https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic"
     ],
@@ -217,16 +227,6 @@
     [
       "apfmt: A Pretty Expressive Rust formatter",
       "https://spirali.github.io/blog/apfmt/"
-    ]
-  ],
-  [
-    [
-      "2026-12-15, 02:29:31",
-      "https://lobste.rs/s/o0mw1w/i_spent_weekend_cloning_irc_gemini"
-    ],
-    [
-      "I Spent the Weekend Cloning IRC to the Gemini Protocol",
-      "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol"
     ]
   ],
   [
