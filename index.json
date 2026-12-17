@@ -31,6 +31,16 @@
   ],
   [
     [
+      "2026-12-17, 22:02:08",
+      "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain"
+    ],
+    [
+      "macOS securityd hands the System keychain master key to any process",
+      "https://seriot.ch/security/macos_securityd_system.html"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 21:36:31",
       "https://lobste.rs/s/exmgsj/advent_kludge"
     ],
@@ -237,16 +247,6 @@
     [
       "Some final thoughts for the students in my grad PL class",
       "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 09:04:45",
-      "https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming"
-    ],
-    [
-      "Even old CPUs are fast. Stop assuming cryptography is expensive",
-      "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/"
     ]
   ]
 ]
