@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-16, 23:22:38",
+      "https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce"
+    ],
+    [
+      "MariaDB Post-Auth RCE",
+      "https://brosu.dev/posts/mariadb-postauth-rce/"
+    ]
+  ],
+  [
+    [
       "2026-12-16, 22:54:22",
       "https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux"
     ],
@@ -127,16 +137,6 @@
     [
       "Decoupling the Unix Dynamic Linker from the C Library",
       "https://arxiv.org/abs/2612.23815"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 13:05:39",
-      "https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some"
-    ],
-    [
-      "Nftables, named sets, and counting things (some notes)",
-      "https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters"
     ]
   ],
   [
