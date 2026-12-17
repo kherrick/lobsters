@@ -16,6 +16,7 @@
 * [2026-12-16, 19:28:01](https://lobste.rs/s/gqhtr1/maths_behind_face_morphing_1991) - [The Maths Behind Face Morphing in 1991](https://youtu.be/xAFb4Mo5ElQ)
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 18:58:22](https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration) - [A native API for Linux configuration: varlink + systemd](https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/)
+* [2026-12-16, 17:44:30](https://lobste.rs/s/mlz7yc/execution_kingdom_agents_bryan_cantrill) - [Execution in the Kingdom of Agents - Bryan Cantrill](https://www.youtube.com/watch?v=rsmju4w0nPw)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:54:06](https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers) - [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/)
 * [2026-12-16, 15:15:11](https://lobste.rs/s/9pq9yh/fund_for_project_maintainers_make) - [Fund for Project Maintainers to Make Security Patches](https://www.herodevs.com/sustainability-fund)
