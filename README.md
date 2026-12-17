@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
 * [2026-12-17, 06:57:16](https://lobste.rs/s/u5yevo/detailed_view_ios_storage_including) - [Detailed View of iOS Storage, including System Data](https://sebastian.io/blog/tracking-ios-storage-system-data)
+* [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
 * [2026-12-17, 05:25:04](https://lobste.rs/s/z7biov/exploring_cpu_caches) - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
 * [2026-12-17, 02:37:41](https://lobste.rs/s/mpr6jg/end_anna_s_archive) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 23:51:47](https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php#2026-12-16-1)
@@ -17,7 +18,6 @@
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:54:06](https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers) - [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/)
 * [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
-* [2026-12-16, 12:55:53](https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle) - [Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai](https://sigma-star.at/blog/2026/12/xenomai-intro/)
 * [2026-12-16, 12:11:31](https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic) - [Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms](https://hexagonmath.org/pdf/2612.02490v1)
 * [2026-12-16, 11:27:40](https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another) - [When OCaml can be \"faster\" than C in another virtual memory space](https://blog.robur.coop/articles/2026-12-14-mnet-offload.html)
 * [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
