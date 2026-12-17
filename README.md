@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-16, 23:51:47](https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php#2026-12-16-1)
+* [2026-12-17, 01:22:23](https://lobste.rs/s/uouzyx/mirotalk_lk_self_hosted_video_meetings_on) - [MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step](https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1)
+* [2026-12-16, 23:22:38](https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce) - [MariaDB Post-Auth RCE](https://brosu.dev/posts/mariadb-postauth-rce/)
 * [2026-12-16, 22:54:22](https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux) - [CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6](https://seclists.org/oss-sec/2026/q4/1214)
 * [2026-12-16, 21:47:54](https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five) - [X.Org Server 26.1 Released (First Major In Five Years)](https://www.phoronix.com/news/X.Org-Server-26.1)
 * [2026-12-16, 21:17:52](https://lobste.rs/s/csoobw/faster_program_loading_on_linux) - [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814)
@@ -20,7 +21,6 @@
 * [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
 * [2026-12-16, 09:04:45](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) - [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
 * [2026-12-15, 23:31:22](https://lobste.rs/s/yqtvak/one_ring) - [The one ring](https://joeyh.name/blog/entry/the_one_ring/)
-* [2026-12-15, 21:25:31](https://lobste.rs/s/l8tuyr/open_source_inc_world_s_largest_company) - [Open Source, Inc: The World's Largest Company Doesn't Even Exist](https://maevyn.codes/open-source-inc)
 * [2026-12-15, 17:59:09](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) - [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/)
 * [2026-12-15, 13:21:48](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) - [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 * [2026-12-15, 04:13:52](https://lobste.rs/s/wmzyo6/apparent_end_road_for_oracle_virtualbox) - [The Apparent End Of The Road For Oracle VirtualBox](https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End)
