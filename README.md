@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 19:00:41](https://lobste.rs/s/kzymf0/mojo_v1_3_0) - [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
 * [2026-12-17, 17:29:52](https://lobste.rs/s/ww4um6/technical_analysis_november_2026) - [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
 * [2026-12-17, 17:13:59](https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds) - [Stable ABI for Free-Threaded Builds](https://blog.python.org/2026/12/abi3t/)
@@ -23,7 +24,6 @@
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
-* [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
 * [2026-12-16, 09:04:45](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) - [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
 
 ## [Archives](archives/index.md)
