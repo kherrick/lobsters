@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 17:13:59",
+      "https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds"
+    ],
+    [
+      "Stable ABI for Free-Threaded Builds",
+      "https://blog.python.org/2026/12/abi3t/"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 16:52:53",
       "https://lobste.rs/s/fvgs0q/universal_pairing_machines"
     ],
@@ -217,16 +227,6 @@
     [
       "Decoupling the Unix Dynamic Linker from the C Library",
       "https://arxiv.org/abs/2612.23815"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 11:27:40",
-      "https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another"
-    ],
-    [
-      "When OCaml can be \"faster\" than C in another virtual memory space",
-      "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html"
     ]
   ],
   [
