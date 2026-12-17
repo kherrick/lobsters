@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 16:52:53](https://lobste.rs/s/fvgs0q/universal_pairing_machines) - [Universal Pairing of Machines](https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/)
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 14:55:05](https://lobste.rs/s/f6wpaa/simple_sudoku_solver_z3) - [Simple Sudoku Solver in z3](https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIV%3A_z3.html)
 * [2026-12-17, 14:30:04](https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong) - [Correct Software II: What Went Wrong](https://brooker.co.za/blog/2026/12/08/incorrectness.html)
@@ -18,7 +19,6 @@
 * [2026-12-16, 20:35:15](https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal) - [Termina: a lightweight Warp-style terminal](https://lyra-website.avrame.workers.dev/blog/termina/)
 * [2026-12-16, 19:57:12](https://lobste.rs/s/zxir67/internet_friends) - [Internet Friends](https://xkcd.com/3338/)
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
-* [2026-12-16, 18:58:22](https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration) - [A native API for Linux configuration: varlink + systemd](https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:54:06](https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers) - [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/)
 * [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
