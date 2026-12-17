@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 13:53:33](https://lobste.rs/s/aqplag/deep_dive_into_rex) - [A deep dive into Rex](https://flaviocopes.com/rex/)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
 * [2026-12-17, 12:12:57](https://lobste.rs/s/too2sp/writing_debugger_for_arkscript) - [Writing a debugger for ArkScript](https://lexp.lt/posts/writing_a_debugger_for_arkscript/)
 * [2026-12-17, 11:17:37](https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor) - [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor)
