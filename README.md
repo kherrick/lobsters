@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 22:54:07](https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th) - [Renovate celebrates its 10th anniversary](https://www.mend.io/blog/mend-renovate-10th-anniversary/)
 * [2026-12-17, 22:07:05](https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing) - [5 years and 100Gb of offline web browsing](https://ploum.net/2026-12-17-5years-offpunk.html)
 * [2026-12-17, 21:36:31](https://lobste.rs/s/exmgsj/advent_kludge) - [Advent of Kludge](https://aoeu.us/advent-of-kludge/)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
@@ -12,7 +13,6 @@
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 14:30:04](https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong) - [Correct Software II: What Went Wrong](https://brooker.co.za/blog/2026/12/08/incorrectness.html)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
-* [2026-12-17, 11:17:37](https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor) - [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor)
 * [2026-12-17, 10:05:45](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro) - [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
 * [2026-12-17, 02:37:41](https://lobste.rs/s/mpr6jg/end_anna_s_archive) - [The end of Anna's Archive](https://annas-archive.gl/)
