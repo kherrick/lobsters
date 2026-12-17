@@ -1,6 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 19:00:41](https://lobste.rs/s/kzymf0/mojo_v1_3_0) - [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
+* [2026-12-17, 18:17:16](https://lobste.rs/s/sswibx/patching_linux_kernel_for_99_faster_build) - [Patching the Linux kernel for 99% faster build cache initialization](https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization)
 * [2026-12-17, 17:29:52](https://lobste.rs/s/ww4um6/technical_analysis_november_2026) - [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
 * [2026-12-17, 17:13:59](https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds) - [Stable ABI for Free-Threaded Builds](https://blog.python.org/2026/12/abi3t/)
@@ -12,7 +14,6 @@
 * [2026-12-17, 10:05:45](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro) - [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html)
 * [2026-12-17, 06:57:16](https://lobste.rs/s/u5yevo/detailed_view_ios_storage_including) - [Detailed View of iOS Storage, including System Data](https://sebastian.io/blog/tracking-ios-storage-system-data)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
-* [2026-12-17, 05:25:04](https://lobste.rs/s/z7biov/exploring_cpu_caches) - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
 * [2026-12-17, 02:37:41](https://lobste.rs/s/mpr6jg/end_anna_s_archive) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 23:51:47](https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php#2026-12-16-1)
 * [2026-12-16, 22:54:22](https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux) - [CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6](https://seclists.org/oss-sec/2026/q4/1214)
@@ -23,7 +24,6 @@
 * [2026-12-16, 19:57:12](https://lobste.rs/s/zxir67/internet_friends) - [Internet Friends](https://xkcd.com/3338/)
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
-* [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
 * [2026-12-16, 09:04:45](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) - [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
 
 ## [Archives](archives/index.md)
