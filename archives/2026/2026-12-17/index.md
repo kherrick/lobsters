@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 14:30:04](https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong) - [Correct Software II: What Went Wrong](https://brooker.co.za/blog/2026/12/08/incorrectness.html)
 * [2026-12-17, 13:53:33](https://lobste.rs/s/aqplag/deep_dive_into_rex) - [A deep dive into Rex](https://flaviocopes.com/rex/)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
 * [2026-12-17, 12:12:57](https://lobste.rs/s/too2sp/writing_debugger_for_arkscript) - [Writing a debugger for ArkScript](https://lexp.lt/posts/writing_a_debugger_for_arkscript/)
