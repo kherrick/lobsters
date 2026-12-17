@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 13:53:33",
+      "https://lobste.rs/s/aqplag/deep_dive_into_rex"
+    ],
+    [
+      "A deep dive into Rex",
+      "https://flaviocopes.com/rex/"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 12:36:56",
       "https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker"
     ],
@@ -67,16 +77,6 @@
     [
       "Upcoming Critical PHP Security Release",
       "https://www.php.net/archive/2026.php#2026-12-16-1"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 23:22:38",
-      "https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce"
-    ],
-    [
-      "MariaDB Post-Auth RCE",
-      "https://brosu.dev/posts/mariadb-postauth-rce/"
     ]
   ],
   [
