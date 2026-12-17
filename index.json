@@ -11,6 +11,16 @@
   ],
   [
     [
+      "2026-12-17, 22:39:30",
+      "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography"
+    ],
+    [
+      "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "https://go.dev/blog/go-256ecc-pqc"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 22:07:05",
       "https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing"
     ],
@@ -131,12 +141,12 @@
   ],
   [
     [
-      "2026-12-17, 10:05:45",
-      "https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro"
+      "2026-12-17, 11:17:37",
+      "https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor"
     ],
     [
-      "How and when to guix pull like a pro",
-      "https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html"
+      "LSX - the first UNIX on a Microprocessor",
+      "https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor"
     ]
   ],
   [
@@ -197,16 +207,6 @@
     [
       "Feed readers have design issues",
       "https://dynomight.net/feed-readers/"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 20:35:15",
-      "https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal"
-    ],
-    [
-      "Termina: a lightweight Warp-style terminal",
-      "https://lyra-website.avrame.workers.dev/blog/termina/"
     ]
   ],
   [
