@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 14:55:05](https://lobste.rs/s/f6wpaa/simple_sudoku_solver_z3) - [Simple Sudoku Solver in z3](https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIV%3A_z3.html)
 * [2026-12-17, 14:30:04](https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong) - [Correct Software II: What Went Wrong](https://brooker.co.za/blog/2026/12/08/incorrectness.html)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
@@ -24,7 +25,6 @@
 * [2026-12-16, 11:27:40](https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another) - [When OCaml can be \"faster\" than C in another virtual memory space](https://blog.robur.coop/articles/2026-12-14-mnet-offload.html)
 * [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
 * [2026-12-16, 09:04:45](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) - [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
-* [2026-12-15, 13:21:48](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) - [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 
 ## [Archives](archives/index.md)
 
