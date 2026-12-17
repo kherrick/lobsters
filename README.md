@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 22:07:05](https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing) - [5 years and 100Gb of offline web browsing](https://ploum.net/2026-12-17-5years-offpunk.html)
 * [2026-12-17, 21:36:31](https://lobste.rs/s/exmgsj/advent_kludge) - [Advent of Kludge](https://aoeu.us/advent-of-kludge/)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 20:06:27](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line) - [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
@@ -15,7 +16,6 @@
 * [2026-12-17, 10:05:45](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro) - [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
 * [2026-12-17, 02:37:41](https://lobste.rs/s/mpr6jg/end_anna_s_archive) - [The end of Anna's Archive](https://annas-archive.gl/)
-* [2026-12-16, 23:51:47](https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php#2026-12-16-1)
 * [2026-12-16, 22:54:22](https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux) - [CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6](https://seclists.org/oss-sec/2026/q4/1214)
 * [2026-12-16, 21:47:54](https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five) - [X.Org Server 26.1 Released (First Major In Five Years)](https://www.phoronix.com/news/X.Org-Server-26.1)
 * [2026-12-16, 21:17:52](https://lobste.rs/s/csoobw/faster_program_loading_on_linux) - [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814)
