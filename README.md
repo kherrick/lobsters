@@ -1,7 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
 * [2026-12-17, 12:12:57](https://lobste.rs/s/too2sp/writing_debugger_for_arkscript) - [Writing a debugger for ArkScript](https://lexp.lt/posts/writing_a_debugger_for_arkscript/)
-* [2026-12-17, 11:17:37](https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor) - [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor)
 * [2026-12-17, 10:05:45](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro) - [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
 * [2026-12-17, 05:25:04](https://lobste.rs/s/z7biov/exploring_cpu_caches) - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
