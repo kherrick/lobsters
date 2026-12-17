@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 19:00:41",
+      "https://lobste.rs/s/kzymf0/mojo_v1_3_0"
+    ],
+    [
+      "Mojo v1.3.0",
+      "https://mojolang.org/releases/v1.3.0/"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 17:29:52",
       "https://lobste.rs/s/ww4um6/technical_analysis_november_2026"
     ],
@@ -227,16 +237,6 @@
     [
       "Decoupling the Unix Dynamic Linker from the C Library",
       "https://arxiv.org/abs/2612.23815"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 11:11:30",
-      "https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand"
-    ],
-    [
-      "Rewriting Paperback in Rust, mostly by hand",
-      "https://quin.fyi/posts/paperback-rust.html"
     ]
   ],
   [
