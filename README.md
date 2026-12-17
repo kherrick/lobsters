@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
 * [2026-12-16, 23:51:47](https://lobste.rs/s/ir1lv5/upcoming_critical_php_security_release) - [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php#2026-12-16-1)
+* [2026-12-16, 23:22:38](https://lobste.rs/s/j1j1k4/mariadb_post_auth_rce) - [MariaDB Post-Auth RCE](https://brosu.dev/posts/mariadb-postauth-rce/)
 * [2026-12-16, 22:54:22](https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux) - [CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6](https://seclists.org/oss-sec/2026/q4/1214)
 * [2026-12-16, 21:47:54](https://lobste.rs/s/magmwz/x_org_server_26_1_released_first_major_five) - [X.Org Server 26.1 Released (First Major In Five Years)](https://www.phoronix.com/news/X.Org-Server-26.1)
 * [2026-12-16, 21:17:52](https://lobste.rs/s/csoobw/faster_program_loading_on_linux) - [Faster Program Loading on Linux](https://arxiv.org/abs/2612.23814)
@@ -13,7 +14,6 @@
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
 * [2026-12-16, 15:54:06](https://lobste.rs/s/wu8xpu/post_quantum_jwt_http_headers) - [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/)
 * [2026-12-16, 15:13:49](https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c) - [Decoupling the Unix Dynamic Linker from the C Library](https://arxiv.org/abs/2612.23815)
-* [2026-12-16, 13:05:39](https://lobste.rs/s/lo7f9k/nftables_named_sets_counting_things_some) - [Nftables, named sets, and counting things (some notes)](https://utcc.utoronto.ca/~cks/space/blog/linux/NftablesNamedSetsAndCounters)
 * [2026-12-16, 12:55:53](https://lobste.rs/s/xajfqh/realtime_linux_beyond_preempt_rt_gentle) - [Realtime Linux Beyond PREEMPT_RT: A Gentle Introduction to Xenomai](https://sigma-star.at/blog/2026/12/xenomai-intro/)
 * [2026-12-16, 12:11:31](https://lobste.rs/s/e4plbx/subexponential_l_1_2_sqrt_12_elliptic) - [Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms](https://hexagonmath.org/pdf/2612.02490v1)
 * [2026-12-16, 11:27:40](https://lobste.rs/s/pm98lt/when_ocaml_can_be_faster_than_c_another) - [When OCaml can be \"faster\" than C in another virtual memory space](https://blog.robur.coop/articles/2026-12-14-mnet-offload.html)
