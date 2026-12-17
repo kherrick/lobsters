@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 12:12:57](https://lobste.rs/s/too2sp/writing_debugger_for_arkscript) - [Writing a debugger for ArkScript](https://lexp.lt/posts/writing_a_debugger_for_arkscript/)
 * [2026-12-17, 11:17:37](https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor) - [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor)
 * [2026-12-17, 10:05:45](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro) - [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
@@ -13,7 +14,6 @@
 * [2026-12-16, 21:10:20](https://lobste.rs/s/0tev1o/feed_readers_have_design_issues) - [Feed readers have design issues](https://dynomight.net/feed-readers/)
 * [2026-12-16, 20:35:15](https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal) - [Termina: a lightweight Warp-style terminal](https://lyra-website.avrame.workers.dev/blog/termina/)
 * [2026-12-16, 19:57:12](https://lobste.rs/s/zxir67/internet_friends) - [Internet Friends](https://xkcd.com/3338/)
-* [2026-12-16, 19:45:28](https://lobste.rs/s/kcftxg/heimdallos_why_we_forked_talos_linux) - [HeimdallOS: why we forked Talos Linux](https://www.linkedin.com/pulse/heimdallos-why-we-forked-talos-linux-whats-new-release-timur-tukaev-jzz7e)
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
 * [2026-12-16, 18:58:22](https://lobste.rs/s/h3xgpc/native_api_for_linux_configuration) - [A native API for Linux configuration: varlink + systemd](https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/)
 * [2026-12-16, 16:05:15](https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad) - [Some final thoughts for the students in my grad PL class](https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/)
