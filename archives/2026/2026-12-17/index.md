@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-17](index.md)
 
+* [2026-12-17, 10:21:53](https://lobste.rs/s/fqsjuw/oracle24shell) - [Oracle24Shell](https://oracle24shell.com/)
 * [2026-12-17, 10:05:45](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro) - [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html)
 * [2026-12-17, 06:57:16](https://lobste.rs/s/u5yevo/detailed_view_ios_storage_including) - [Detailed View of iOS Storage, including System Data](https://sebastian.io/blog/tracking-ios-storage-system-data)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
