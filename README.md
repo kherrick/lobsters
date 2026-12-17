@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 11:17:37](https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor) - [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor)
 * [2026-12-17, 10:05:45](https://lobste.rs/s/e3jb0f/how_when_guix_pull_like_pro) - [How and when to guix pull like a pro](https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
 * [2026-12-17, 05:25:04](https://lobste.rs/s/z7biov/exploring_cpu_caches) - [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
@@ -23,7 +24,6 @@
 * [2026-12-16, 11:11:30](https://lobste.rs/s/vctghw/rewriting_paperback_rust_mostly_by_hand) - [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html)
 * [2026-12-16, 09:04:45](https://lobste.rs/s/bxzaiy/even_old_cpus_are_fast_stop_assuming) - [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/)
 * [2026-12-15, 23:31:22](https://lobste.rs/s/yqtvak/one_ring) - [The one ring](https://joeyh.name/blog/entry/the_one_ring/)
-* [2026-12-15, 17:59:09](https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos) - [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/)
 * [2026-12-15, 13:21:48](https://lobste.rs/s/jtfdpl/mnt_research_ai_policy) - [MNT Research: AI Policy](https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html)
 
 ## [Archives](archives/index.md)
