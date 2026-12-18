@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-18, 04:34:22",
+      "https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som"
+    ],
+    [
+      "Making a tiny FPGA + MCU SoM",
+      "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 23:59:52",
       "https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message"
     ],
@@ -127,16 +137,6 @@
     [
       "Stable ABI for Free-Threaded Builds",
       "https://blog.python.org/2026/12/abi3t/"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 16:52:53",
-      "https://lobste.rs/s/fvgs0q/universal_pairing_machines"
-    ],
-    [
-      "Universal Pairing of Machines",
-      "https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/"
     ]
   ],
   [
