@@ -31,16 +31,6 @@
   ],
   [
     [
-      "2026-12-18, 20:39:40",
-      "https://lobste.rs/s/ooq2m6/yugo_programming_language"
-    ],
-    [
-      "The Yugo Programming Language",
-      "https://serjective.org/yugo/"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 17:15:24",
       "https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release"
     ],
@@ -167,6 +157,16 @@
     [
       "Renovate celebrates its 10th anniversary",
       "https://www.mend.io/blog/mend-renovate-10th-anniversary/"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 22:39:30",
+      "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography"
+    ],
+    [
+      "Go, 256-bit ECC, and Post-Quantum Cryptography",
+      "https://go.dev/blog/go-256ecc-pqc"
     ]
   ],
   [
