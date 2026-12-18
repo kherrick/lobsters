@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-17, 23:59:52",
+      "https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message"
+    ],
+    [
+      "Enforcing causally-ordered message delivery on the sender’s side",
+      "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/"
+    ]
+  ],
+  [
+    [
       "2026-12-17, 22:54:07",
       "https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th"
     ],
@@ -147,16 +157,6 @@
     [
       "Introducing HTC, The Haskell Typechecker",
       "https://artingh.com/posts/introducing-htc/index.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 11:17:37",
-      "https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor"
-    ],
-    [
-      "LSX - the first UNIX on a Microprocessor",
-      "https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor"
     ]
   ],
   [
