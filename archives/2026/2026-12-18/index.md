@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 23:03:05](https://lobste.rs/s/fqvidf/precision_clock_xl) - [Precision Clock XL](https://mitxela.com/projects/precision_clock_xl)
 * [2026-12-18, 22:11:08](https://lobste.rs/s/0xbxai/ultra_portable_data_center_part_three) - [Ultra-Portable Data Center: Part Three](https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/)
 * [2026-12-18, 21:46:58](https://lobste.rs/s/efikb7/path_from_code_assistive_technology) - [The path from code to assistive technology](https://lastcallmedia.com/blog/path-code-assistive-technology)
 * [2026-12-18, 21:14:25](https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
