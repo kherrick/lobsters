@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 16:04:30](https://lobste.rs/s/zhkjkk/enki_forge_self_hosted_git_forge_oci) - [Enki Forge: self-hosted Git forge, OCI registry, and MicroVM CI in Erlang/OTP](https://forge.enki-bridge.eu/enki-bridge/enki-forge)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 * [2026-12-18, 13:25:10](https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure) - [Advancing CATALINK: A verifiable, secure crisis communications system](https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/)
 * [2026-12-18, 13:14:33](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend)
