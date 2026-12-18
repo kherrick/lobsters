@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-18, 13:14:33](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend)
 * [2026-12-18, 13:07:48](https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic) - [Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong](https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong)
 * [2026-12-18, 11:40:34](https://lobste.rs/s/2epvs0/adhd_simulator) - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 * [2026-12-18, 10:58:13](https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
@@ -21,7 +22,6 @@
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
 * [2026-12-17, 02:37:41](https://lobste.rs/s/mpr6jg/end_anna_s_archive) - [The end of Anna's Archive](https://annas-archive.gl/)
-* [2026-12-16, 22:54:22](https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux) - [CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6](https://seclists.org/oss-sec/2026/q4/1214)
 * [2026-12-16, 21:10:20](https://lobste.rs/s/0tev1o/feed_readers_have_design_issues) - [Feed readers have design issues](https://dynomight.net/feed-readers/)
 * [2026-12-16, 19:57:12](https://lobste.rs/s/zxir67/internet_friends) - [Internet Friends](https://xkcd.com/3338/)
 * [2026-12-16, 19:08:26](https://lobste.rs/s/m1joiz/own_your_phone_initiative) - [Own Your Phone initiative](https://www.ownyourphone.org/)
