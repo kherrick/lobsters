@@ -1,6 +1,5 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-18, 20:39:40](https://lobste.rs/s/ooq2m6/yugo_programming_language) - [The Yugo Programming Language](https://serjective.org/yugo/)
 * [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 * [2026-12-18, 13:25:10](https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure) - [Advancing CATALINK: A verifiable, secure crisis communications system](https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/)
@@ -18,6 +17,7 @@
 * [2026-12-17, 22:39:30](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography) - [Go, 256-bit ECC, and Post-Quantum Cryptography](https://go.dev/blog/go-256ecc-pqc)
 * [2026-12-17, 22:07:05](https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing) - [5 years and 100Gb of offline web browsing](https://ploum.net/2026-12-17-5years-offpunk.html)
 * [2026-12-17, 22:02:08](https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain) - [macOS securityd hands the System keychain master key to any process](https://seriot.ch/security/macos_securityd_system.html)
+* [2026-12-17, 21:36:31](https://lobste.rs/s/exmgsj/advent_kludge) - [Advent of Kludge](https://aoeu.us/advent-of-kludge/)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 20:06:27](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line) - [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
