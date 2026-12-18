@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-17, 23:59:52](https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message) - [Enforcing causally-ordered message delivery on the sender’s side](https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/)
 * [2026-12-17, 22:54:07](https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th) - [Renovate celebrates its 10th anniversary](https://www.mend.io/blog/mend-renovate-10th-anniversary/)
 * [2026-12-17, 22:39:30](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography) - [Go, 256-bit ECC, and Post-Quantum Cryptography](https://go.dev/blog/go-256ecc-pqc)
 * [2026-12-17, 22:07:05](https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing) - [5 years and 100Gb of offline web browsing](https://ploum.net/2026-12-17-5years-offpunk.html)
@@ -15,7 +16,6 @@
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 14:30:04](https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong) - [Correct Software II: What Went Wrong](https://brooker.co.za/blog/2026/12/08/incorrectness.html)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
-* [2026-12-17, 11:17:37](https://lobste.rs/s/gbk6vu/lsx_first_unix_on_microprocessor) - [LSX - the first UNIX on a Microprocessor](https://nemanjatrifunovic.substack.com/p/lsx-the-first-unix-on-a-microprocessor)
 * [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
 * [2026-12-17, 02:37:41](https://lobste.rs/s/mpr6jg/end_anna_s_archive) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 22:54:22](https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux) - [CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6](https://seclists.org/oss-sec/2026/q4/1214)
