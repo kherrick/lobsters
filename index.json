@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-18, 23:15:58",
+      "https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind"
+    ],
+    [
+      "What code looks like when you're blind",
+      "https://quin.fyi/posts/what-code-looks-like.html"
+    ]
+  ],
+  [
+    [
       "2026-12-18, 23:03:05",
       "https://lobste.rs/s/fqvidf/precision_clock_xl"
     ],
@@ -157,16 +167,6 @@
     [
       "Renovate celebrates its 10th anniversary",
       "https://www.mend.io/blog/mend-renovate-10th-anniversary/"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 22:39:30",
-      "https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography"
-    ],
-    [
-      "Go, 256-bit ECC, and Post-Quantum Cryptography",
-      "https://go.dev/blog/go-256ecc-pqc"
     ]
   ],
   [
