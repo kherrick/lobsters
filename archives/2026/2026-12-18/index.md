@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 10:45:21](https://lobste.rs/s/09vro8/resurrection_stalin) - [The resurrection of StaLIN](http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt)
 * [2026-12-18, 10:19:46](https://lobste.rs/s/rpzl1n/virtualization_research_on) - [Virtualization Research on Microkernels](https://pooladkhay.com/posts/virtualization-research-on-microkernels/)
 * [2026-12-18, 09:03:12](https://lobste.rs/s/rhejhq/8_years_with_gleam) - [8 years with Gleam](https://crowdhailer.me/2026-12-17/8-years-with-gleam/)
 * [2026-12-18, 08:12:37](https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level) - [With Zen 6, AMD remains the memory-level parallelism champion](https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/)
