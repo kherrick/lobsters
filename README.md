@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-18, 10:58:13](https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
 * [2026-12-18, 10:45:21](https://lobste.rs/s/09vro8/resurrection_stalin) - [The resurrection of StaLIN](http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt)
 * [2026-12-18, 10:19:46](https://lobste.rs/s/rpzl1n/virtualization_research_on) - [Virtualization Research on Microkernels](https://pooladkhay.com/posts/virtualization-research-on-microkernels/)
 * [2026-12-18, 09:03:12](https://lobste.rs/s/rhejhq/8_years_with_gleam) - [8 years with Gleam](https://crowdhailer.me/2026-12-17/8-years-with-gleam/)
@@ -19,7 +20,6 @@
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
-* [2026-12-17, 06:02:31](https://lobste.rs/s/ofn27w/rip_kovacs) - [RIP, Kovacs](https://aphyr.com/posts/432-rip-kovacs)
 * [2026-12-17, 02:37:41](https://lobste.rs/s/mpr6jg/end_anna_s_archive) - [The end of Anna's Archive](https://annas-archive.gl/)
 * [2026-12-16, 22:54:22](https://lobste.rs/s/vimp76/cve_2026_145930_dirty_wrap_linux) - [CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6](https://seclists.org/oss-sec/2026/q4/1214)
 * [2026-12-16, 21:10:20](https://lobste.rs/s/0tev1o/feed_readers_have_design_issues) - [Feed readers have design issues](https://dynomight.net/feed-readers/)
