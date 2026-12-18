@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-18, 08:06:49",
+      "https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me"
+    ],
+    [
+      "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+      "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 08:01:08",
+      "https://lobste.rs/s/5sd25a/obfuscache_fast_secure_llc_caches_via"
+    ],
+    [
+      "ObfusCache: Fast and Secure LLC Caches via Spatial Windows",
+      "https://gruss.cc/files/obfuscache.pdf"
+    ]
+  ],
+  [
+    [
       "2026-12-18, 04:34:22",
       "https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som"
     ],
@@ -101,16 +121,6 @@
   ],
   [
     [
-      "2026-12-17, 18:25:58",
-      "https://lobste.rs/s/6hs1qz/rendering_mermaid_diagrams_with_lustre"
-    ],
-    [
-      "Rendering mermaid diagrams with Lustre",
-      "https://blog.kacaii.dev/3n46vsd6u3k2t"
-    ]
-  ],
-  [
-    [
       "2026-12-17, 17:29:52",
       "https://lobste.rs/s/ww4um6/technical_analysis_november_2026"
     ],
@@ -127,16 +137,6 @@
     [
       "Former VirtualBox Developers Looking At Creating A Fork",
       "https://www.phoronix.com/news/VirtualBox-Fork-Likely"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 17:13:59",
-      "https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds"
-    ],
-    [
-      "Stable ABI for Free-Threaded Builds",
-      "https://blog.python.org/2026/12/abi3t/"
     ]
   ],
   [
