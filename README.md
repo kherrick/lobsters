@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-18, 08:06:49](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me) - [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
+* [2026-12-18, 08:01:08](https://lobste.rs/s/5sd25a/obfuscache_fast_secure_llc_caches_via) - [ObfusCache: Fast and Secure LLC Caches via Spatial Windows](https://gruss.cc/files/obfuscache.pdf)
 * [2026-12-18, 04:34:22](https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som) - [Making a tiny FPGA + MCU SoM](https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html)
 * [2026-12-17, 23:59:52](https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message) - [Enforcing causally-ordered message delivery on the sender’s side](https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/)
 * [2026-12-17, 22:54:07](https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th) - [Renovate celebrates its 10th anniversary](https://www.mend.io/blog/mend-renovate-10th-anniversary/)
@@ -10,10 +12,8 @@
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 20:06:27](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line) - [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
 * [2026-12-17, 19:00:41](https://lobste.rs/s/kzymf0/mojo_v1_3_0) - [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
-* [2026-12-17, 18:25:58](https://lobste.rs/s/6hs1qz/rendering_mermaid_diagrams_with_lustre) - [Rendering mermaid diagrams with Lustre](https://blog.kacaii.dev/3n46vsd6u3k2t)
 * [2026-12-17, 17:29:52](https://lobste.rs/s/ww4um6/technical_analysis_november_2026) - [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
-* [2026-12-17, 17:13:59](https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds) - [Stable ABI for Free-Threaded Builds](https://blog.python.org/2026/12/abi3t/)
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 14:30:04](https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong) - [Correct Software II: What Went Wrong](https://brooker.co.za/blog/2026/12/08/incorrectness.html)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
