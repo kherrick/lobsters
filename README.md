@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-18, 21:14:25](https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 * [2026-12-18, 20:39:40](https://lobste.rs/s/ooq2m6/yugo_programming_language) - [The Yugo Programming Language](https://serjective.org/yugo/)
 * [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
@@ -23,7 +24,6 @@
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
-* [2026-12-16, 21:10:20](https://lobste.rs/s/0tev1o/feed_readers_have_design_issues) - [Feed readers have design issues](https://dynomight.net/feed-readers/)
 * [2026-12-16, 19:57:12](https://lobste.rs/s/zxir67/internet_friends) - [Internet Friends](https://xkcd.com/3338/)
 
 ## [Archives](archives/index.md)

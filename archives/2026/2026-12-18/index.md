@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 21:14:25](https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 * [2026-12-18, 20:39:40](https://lobste.rs/s/ooq2m6/yugo_programming_language) - [The Yugo Programming Language](https://serjective.org/yugo/)
 * [2026-12-18, 18:24:03](https://lobste.rs/s/p6og8c/hello_world) - [Hello, world](https://denniseum.com/notes/20261218)
 * [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
