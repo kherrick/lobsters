@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-18, 11:40:34](https://lobste.rs/s/2epvs0/adhd_simulator) - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
 * [2026-12-18, 10:58:13](https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at) - [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
 * [2026-12-18, 10:45:21](https://lobste.rs/s/09vro8/resurrection_stalin) - [The resurrection of StaLIN](http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt)
 * [2026-12-18, 10:19:46](https://lobste.rs/s/rpzl1n/virtualization_research_on) - [Virtualization Research on Microkernels](https://pooladkhay.com/posts/virtualization-research-on-microkernels/)
@@ -15,7 +16,6 @@
 * [2026-12-17, 21:36:31](https://lobste.rs/s/exmgsj/advent_kludge) - [Advent of Kludge](https://aoeu.us/advent-of-kludge/)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 20:06:27](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line) - [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
-* [2026-12-17, 19:00:41](https://lobste.rs/s/kzymf0/mojo_v1_3_0) - [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
 * [2026-12-17, 17:29:52](https://lobste.rs/s/ww4um6/technical_analysis_november_2026) - [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
