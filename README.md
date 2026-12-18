@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-18, 04:34:22](https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som) - [Making a tiny FPGA + MCU SoM](https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html)
 * [2026-12-17, 23:59:52](https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message) - [Enforcing causally-ordered message delivery on the sender’s side](https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/)
 * [2026-12-17, 22:54:07](https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th) - [Renovate celebrates its 10th anniversary](https://www.mend.io/blog/mend-renovate-10th-anniversary/)
 * [2026-12-17, 22:39:30](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography) - [Go, 256-bit ECC, and Post-Quantum Cryptography](https://go.dev/blog/go-256ecc-pqc)
@@ -13,7 +14,6 @@
 * [2026-12-17, 17:29:52](https://lobste.rs/s/ww4um6/technical_analysis_november_2026) - [Technical analysis of the November 2026 security incident](https://1password.com/blog/security-incident-technical-analysis-nov-2026)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
 * [2026-12-17, 17:13:59](https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds) - [Stable ABI for Free-Threaded Builds](https://blog.python.org/2026/12/abi3t/)
-* [2026-12-17, 16:52:53](https://lobste.rs/s/fvgs0q/universal_pairing_machines) - [Universal Pairing of Machines](https://blog.cofree.coffee/2026-12-17-universal-pairing-of-machines/)
 * [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 14:30:04](https://lobste.rs/s/7c6klc/correct_software_ii_what_went_wrong) - [Correct Software II: What Went Wrong](https://brooker.co.za/blog/2026/12/08/incorrectness.html)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
