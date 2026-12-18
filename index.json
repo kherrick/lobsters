@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-18, 16:04:30",
-      "https://lobste.rs/s/zhkjkk/enki_forge_self_hosted_git_forge_oci"
-    ],
-    [
-      "Enki Forge: self-hosted Git forge, OCI registry, and MicroVM CI in Erlang/OTP",
-      "https://forge.enki-bridge.eu/enki-bridge/enki-forge"
-    ]
-  ],
-  [
-    [
       "2026-12-18, 13:50:31",
       "https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown"
     ],
@@ -57,6 +47,16 @@
     [
       "The ADHD simulator",
       "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-18, 10:58:13",
+      "https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at"
+    ],
+    [
+      "Formally Verifying Signal's Security at the Machine-Code Level",
+      "https://arxiv.org/abs/2612.26424"
     ]
   ],
   [
