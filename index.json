@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-18, 10:19:46",
+      "https://lobste.rs/s/rpzl1n/virtualization_research_on"
+    ],
+    [
+      "Virtualization Research on Microkernels",
+      "https://pooladkhay.com/posts/virtualization-research-on-microkernels/"
+    ]
+  ],
+  [
+    [
       "2026-12-18, 09:03:12",
       "https://lobste.rs/s/rhejhq/8_years_with_gleam"
     ],
@@ -237,16 +247,6 @@
     [
       "Own Your Phone initiative",
       "https://www.ownyourphone.org/"
-    ]
-  ],
-  [
-    [
-      "2026-12-16, 16:05:15",
-      "https://lobste.rs/s/hsidpk/some_final_thoughts_for_students_my_grad"
-    ],
-    [
-      "Some final thoughts for the students in my grad PL class",
-      "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/"
     ]
   ]
 ]
