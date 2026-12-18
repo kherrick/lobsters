@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
+* [2026-12-18, 13:25:10](https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure) - [Advancing CATALINK: A verifiable, secure crisis communications system](https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/)
 * [2026-12-18, 13:14:33](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend)
 * [2026-12-18, 13:07:48](https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic) - [Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong](https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong)
 * [2026-12-18, 11:40:34](https://lobste.rs/s/2epvs0/adhd_simulator) - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
@@ -11,7 +12,6 @@
 * [2026-12-18, 08:12:37](https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level) - [With Zen 6, AMD remains the memory-level parallelism champion](https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/)
 * [2026-12-18, 08:06:49](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me) - [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
 * [2026-12-18, 04:34:22](https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som) - [Making a tiny FPGA + MCU SoM](https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html)
-* [2026-12-17, 23:59:52](https://lobste.rs/s/kmf9sr/enforcing_causally_ordered_message) - [Enforcing causally-ordered message delivery on the sender’s side](https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/)
 * [2026-12-17, 22:54:07](https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th) - [Renovate celebrates its 10th anniversary](https://www.mend.io/blog/mend-renovate-10th-anniversary/)
 * [2026-12-17, 22:39:30](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography) - [Go, 256-bit ECC, and Post-Quantum Cryptography](https://go.dev/blog/go-256ecc-pqc)
 * [2026-12-17, 22:07:05](https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing) - [5 years and 100Gb of offline web browsing](https://ploum.net/2026-12-17-5years-offpunk.html)
