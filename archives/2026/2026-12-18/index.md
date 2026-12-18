@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 18:24:03](https://lobste.rs/s/p6og8c/hello_world) - [Hello, world](https://denniseum.com/notes/20261218)
 * [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
 * [2026-12-18, 16:04:30](https://lobste.rs/s/zhkjkk/enki_forge_self_hosted_git_forge_oci) - [Enki Forge: self-hosted Git forge, OCI registry, and MicroVM CI in Erlang/OTP](https://forge.enki-bridge.eu/enki-bridge/enki-forge)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
