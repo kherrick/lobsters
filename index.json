@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-17, 23:56:50",
-      "https://lobste.rs/s/vbsxdt/expanding_proc_macros_without_executing"
-    ],
-    [
-      "Expanding proc macros without executing them · Rust Glancer",
-      "https://rust-glancer.github.io/blog/expanding-proc-macros-without-executing-them/"
-    ]
-  ],
-  [
-    [
       "2026-12-17, 22:54:07",
       "https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th"
     ],
@@ -137,6 +127,16 @@
     [
       "Former VirtualBox Developers Looking At Creating A Fork",
       "https://www.phoronix.com/news/VirtualBox-Fork-Likely"
+    ]
+  ],
+  [
+    [
+      "2026-12-17, 17:13:59",
+      "https://lobste.rs/s/x7rr1o/stable_abi_for_free_threaded_builds"
+    ],
+    [
+      "Stable ABI for Free-Threaded Builds",
+      "https://blog.python.org/2026/12/abi3t/"
     ]
   ],
   [
