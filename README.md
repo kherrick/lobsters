@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-18, 23:15:58](https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 * [2026-12-18, 23:03:05](https://lobste.rs/s/fqvidf/precision_clock_xl) - [Precision Clock XL](https://mitxela.com/projects/precision_clock_xl)
 * [2026-12-18, 22:11:08](https://lobste.rs/s/0xbxai/ultra_portable_data_center_part_three) - [Ultra-Portable Data Center: Part Three](https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/)
 * [2026-12-18, 21:14:25](https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
@@ -16,7 +17,6 @@
 * [2026-12-18, 08:06:49](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me) - [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
 * [2026-12-18, 04:34:22](https://lobste.rs/s/dvpzf1/making_tiny_fpga_mcu_som) - [Making a tiny FPGA + MCU SoM](https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html)
 * [2026-12-17, 22:54:07](https://lobste.rs/s/u1kntt/renovate_celebrates_its_10th) - [Renovate celebrates its 10th anniversary](https://www.mend.io/blog/mend-renovate-10th-anniversary/)
-* [2026-12-17, 22:39:30](https://lobste.rs/s/svsxo4/go_256_bit_ecc_post_quantum_cryptography) - [Go, 256-bit ECC, and Post-Quantum Cryptography](https://go.dev/blog/go-256ecc-pqc)
 * [2026-12-17, 22:07:05](https://lobste.rs/s/fwhrhu/5_years_100gb_offline_web_browsing) - [5 years and 100Gb of offline web browsing](https://ploum.net/2026-12-17-5years-offpunk.html)
 * [2026-12-17, 22:02:08](https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain) - [macOS securityd hands the System keychain master key to any process](https://seriot.ch/security/macos_securityd_system.html)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
