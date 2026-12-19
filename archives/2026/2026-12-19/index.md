@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 17:59:56](https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog) - [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
+* [2026-12-19, 17:56:52](https://lobste.rs/s/pxroda/are_we_over_electron_yet) - [Are we over Electron yet?](https://areweoverelectronyet.com)
 * [2026-12-19, 15:55:05](https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead) - [Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
 * [2026-12-19, 15:52:33](https://lobste.rs/s/obcrco/go_vs_rust_what_happens_under_hood) - [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust)
 * [2026-12-19, 14:36:44](https://lobste.rs/s/gigi1h/shigure_connecting_software) - [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](https://arxiv.org/abs/2612.22869)
