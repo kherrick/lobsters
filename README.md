@@ -1,6 +1,5 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-19, 00:44:39](https://lobste.rs/s/hcvp2m/introducing_cinch) - [Introducing Cinch](https://iankduncan.com/engineering/2026-11-24-introducing-cinch)
 * [2026-12-19, 00:18:44](https://lobste.rs/s/vm4z4s/byhand_website) - [byhand.website](https://byhand.website/)
 * [2026-12-18, 23:29:52](https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems) - [A Cascaded Approach to Duplex Problems](https://avartha.ai/blog/cascaded-approach-to-duplex/)
 * [2026-12-18, 23:19:45](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
@@ -24,6 +23,7 @@
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 20:06:27](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line) - [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
+* [2026-12-17, 16:31:14](https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev) - [Devine Lu Linvega - Computers in Amber | Øredev 2026](https://www.youtube.com/watch?v=LctBimd4ewk)
 * [2026-12-17, 12:36:56](https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker) - [Introducing HTC, The Haskell Typechecker](https://artingh.com/posts/introducing-htc/index.html)
 
 ## [Archives](archives/index.md)
