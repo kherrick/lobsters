@@ -1,12 +1,22 @@
 [
   [
     [
-      "2026-12-19, 00:18:44",
-      "https://lobste.rs/s/vm4z4s/byhand_website"
+      "2026-12-19, 02:07:26",
+      "https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research"
     ],
     [
-      "byhand.website",
-      "https://byhand.website/"
+      "Expanding our safeguards on AI research",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    ]
+  ],
+  [
+    [
+      "2026-12-19, 02:05:49",
+      "https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy"
+    ],
+    [
+      "OpenWrt: Changes to the Security Support Policy",
+      "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452"
     ]
   ],
   [
@@ -237,16 +247,6 @@
     [
       "Former VirtualBox Developers Looking At Creating A Fork",
       "https://www.phoronix.com/news/VirtualBox-Fork-Likely"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 12:36:56",
-      "https://lobste.rs/s/epyska/introducing_htc_haskell_typechecker"
-    ],
-    [
-      "Introducing HTC, The Haskell Typechecker",
-      "https://artingh.com/posts/introducing-htc/index.html"
     ]
   ]
 ]
