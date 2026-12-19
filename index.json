@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 15:55:05",
+      "https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead"
+    ],
+    [
+      "Semantic Versioning is Dead",
+      "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 15:52:33",
       "https://lobste.rs/s/obcrco/go_vs_rust_what_happens_under_hood"
     ],
@@ -187,16 +197,6 @@
     [
       "What are you doing this weekend?",
       "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 13:07:48",
-      "https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic"
-    ],
-    [
-      "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
-      "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong"
     ]
   ],
   [
