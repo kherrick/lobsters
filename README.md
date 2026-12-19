@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-19, 02:15:37](https://lobste.rs/s/rwmfbm/what_was_alphafold) - [What Was AlphaFold?](https://blog.cappnc.org/blog/alphafold-part-two/)
 * [2026-12-19, 02:07:26](https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 * [2026-12-19, 02:05:49](https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy) - [OpenWrt: Changes to the Security Support Policy](https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452)
 * [2026-12-18, 23:51:53](https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet) - [I think City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
@@ -8,7 +9,6 @@
 * [2026-12-18, 23:15:58](https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 * [2026-12-18, 22:11:08](https://lobste.rs/s/0xbxai/ultra_portable_data_center_part_three) - [Ultra-Portable Data Center: Part Three](https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/)
 * [2026-12-18, 21:14:25](https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
-* [2026-12-18, 20:39:40](https://lobste.rs/s/ooq2m6/yugo_programming_language) - [The Yugo Programming Language](https://serjective.org/yugo/)
 * [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 * [2026-12-18, 13:25:10](https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure) - [Advancing CATALINK: A verifiable, secure crisis communications system](https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/)
