@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 15:55:05](https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead) - [Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
 * [2026-12-19, 15:52:33](https://lobste.rs/s/obcrco/go_vs_rust_what_happens_under_hood) - [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust)
 * [2026-12-19, 14:36:44](https://lobste.rs/s/gigi1h/shigure_connecting_software) - [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](https://arxiv.org/abs/2612.22869)
 * [2026-12-19, 13:32:48](https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0) - [Progress on Fearless SIMD since v1.0](https://linebender.org/blog/progress-since-fearless-simd-1-0/)
