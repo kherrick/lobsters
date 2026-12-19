@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-19, 15:52:33](https://lobste.rs/s/obcrco/go_vs_rust_what_happens_under_hood) - [Go vs Rust: What happens under the hood](https://planetscale.com/blog/go-vs-rust)
 * [2026-12-19, 14:36:44](https://lobste.rs/s/gigi1h/shigure_connecting_software) - [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](https://arxiv.org/abs/2612.22869)
 * [2026-12-19, 13:32:48](https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0) - [Progress on Fearless SIMD since v1.0](https://linebender.org/blog/progress-since-fearless-simd-1-0/)
 * [2026-12-19, 11:16:40](https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal) - [Now you can change GNOME default terminal](https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/)
@@ -24,7 +25,6 @@
 * [2026-12-18, 09:03:12](https://lobste.rs/s/rhejhq/8_years_with_gleam) - [8 years with Gleam](https://crowdhailer.me/2026-12-17/8-years-with-gleam/)
 * [2026-12-18, 08:06:49](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me) - [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
-* [2026-12-17, 20:06:27](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line) - [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
 
 ## [Archives](archives/index.md)
 
