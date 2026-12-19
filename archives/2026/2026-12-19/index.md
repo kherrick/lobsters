@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 10:50:04](https://lobste.rs/s/vvvp9q/xmpp_channel_binding) - [XMPP Channel Binding](https://blog.prosody.im/channel-binding/)
 * [2026-12-19, 07:54:43](https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old) - [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 * [2026-12-19, 07:07:07](https://lobste.rs/s/gv9kwt/practical_pigment_mixing_for_digital) - [Practical Pigment Mixing for Digital Painting](https://www.youtube.com/watch?v=_qa5iWdfNKg)
 * [2026-12-19, 02:15:37](https://lobste.rs/s/rwmfbm/what_was_alphafold) - [What Was AlphaFold?](https://blog.cappnc.org/blog/alphafold-part-two/)
