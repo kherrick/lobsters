@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 15:52:33",
+      "https://lobste.rs/s/obcrco/go_vs_rust_what_happens_under_hood"
+    ],
+    [
+      "Go vs Rust: What happens under the hood",
+      "https://planetscale.com/blog/go-vs-rust"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 14:36:44",
       "https://lobste.rs/s/gigi1h/shigure_connecting_software"
     ],
@@ -237,16 +247,6 @@
     [
       "Magnolia, a free post-quantum CA operated in Europe",
       "https://blog.magnolia-ca.eu/hello/"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 20:06:27",
-      "https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line"
-    ],
-    [
-      "Offpunk, an offline-first command-line browser",
-      "https://offpunk.net/index.html"
     ]
   ]
 ]
