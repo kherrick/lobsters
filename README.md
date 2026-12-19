@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-19, 07:07:07](https://lobste.rs/s/gv9kwt/practical_pigment_mixing_for_digital) - [Practical Pigment Mixing for Digital Painting](https://www.youtube.com/watch?v=_qa5iWdfNKg)
 * [2026-12-19, 02:15:37](https://lobste.rs/s/rwmfbm/what_was_alphafold) - [What Was AlphaFold?](https://blog.cappnc.org/blog/alphafold-part-two/)
 * [2026-12-19, 02:07:26](https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 * [2026-12-19, 02:05:49](https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy) - [OpenWrt: Changes to the Security Support Policy](https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452)
@@ -12,7 +13,6 @@
 * [2026-12-18, 21:14:25](https://lobste.rs/s/dwawx9/it_took_me_13_years_build_successor_excel) - [It took me 13 years to build a successor to Excel VBA](https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor)
 * [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
-* [2026-12-18, 13:25:10](https://lobste.rs/s/tftalh/advancing_catalink_verifiable_secure) - [Advancing CATALINK: A verifiable, secure crisis communications system](https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/)
 * [2026-12-18, 13:14:33](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend)
 * [2026-12-18, 13:07:48](https://lobste.rs/s/fqd4br/shed_load_how_discord_sheds_right_traffic) - [Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong](https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong)
 * [2026-12-18, 11:40:34](https://lobste.rs/s/2epvs0/adhd_simulator) - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)

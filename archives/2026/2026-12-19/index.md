@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 07:07:07](https://lobste.rs/s/gv9kwt/practical_pigment_mixing_for_digital) - [Practical Pigment Mixing for Digital Painting](https://www.youtube.com/watch?v=_qa5iWdfNKg)
 * [2026-12-19, 02:15:37](https://lobste.rs/s/rwmfbm/what_was_alphafold) - [What Was AlphaFold?](https://blog.cappnc.org/blog/alphafold-part-two/)
 * [2026-12-19, 02:07:26](https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 * [2026-12-19, 02:05:49](https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy) - [OpenWrt: Changes to the Security Support Policy](https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452)
