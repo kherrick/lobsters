@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-19](index.md)
 
+* [2026-12-19, 21:14:39](https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified) - [Nitrokey is now  FIDO Level 2 certified](https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20)
 * [2026-12-19, 19:15:33](https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific) - [Deploying a payphone on a tiny Pacific Island for fun and zero profit](https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/)
 * [2026-12-19, 17:59:56](https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog) - [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
 * [2026-12-19, 17:56:52](https://lobste.rs/s/pxroda/are_we_over_electron_yet) - [Are we over Electron yet?](https://areweoverelectronyet.com)

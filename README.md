@@ -1,10 +1,10 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-19, 21:14:39](https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified) - [Nitrokey is now  FIDO Level 2 certified](https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20)
 * [2026-12-19, 19:15:33](https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific) - [Deploying a payphone on a tiny Pacific Island for fun and zero profit](https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/)
 * [2026-12-19, 17:59:56](https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog) - [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
 * [2026-12-19, 17:56:52](https://lobste.rs/s/pxroda/are_we_over_electron_yet) - [Are we over Electron yet?](https://areweoverelectronyet.com)
 * [2026-12-19, 15:55:05](https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead) - [Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
-* [2026-12-19, 14:36:44](https://lobste.rs/s/gigi1h/shigure_connecting_software) - [SHIGURE: Connecting Software Architecture Analysis and Evolution in One Geometry](https://arxiv.org/abs/2612.22869)
 * [2026-12-19, 13:32:48](https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0) - [Progress on Fearless SIMD since v1.0](https://linebender.org/blog/progress-since-fearless-simd-1-0/)
 * [2026-12-19, 11:16:40](https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal) - [Now you can change GNOME default terminal](https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/)
 * [2026-12-19, 11:09:47](https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip) - [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html)
