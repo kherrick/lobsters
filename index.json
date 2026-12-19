@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 11:16:40",
+      "https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal"
+    ],
+    [
+      "Now you can change GNOME default terminal",
+      "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 11:09:47",
       "https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip"
     ],
@@ -197,16 +207,6 @@
     [
       "8 years with Gleam",
       "https://crowdhailer.me/2026-12-17/8-years-with-gleam/"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 08:12:37",
-      "https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level"
-    ],
-    [
-      "With Zen 6, AMD remains the memory-level parallelism champion",
-      "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/"
     ]
   ],
   [
