@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-19, 11:09:47](https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip) - [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html)
 * [2026-12-19, 10:50:04](https://lobste.rs/s/vvvp9q/xmpp_channel_binding) - [XMPP Channel Binding](https://blog.prosody.im/channel-binding/)
 * [2026-12-19, 07:54:43](https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old) - [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 * [2026-12-19, 07:07:07](https://lobste.rs/s/gv9kwt/practical_pigment_mixing_for_digital) - [Practical Pigment Mixing for Digital Painting](https://www.youtube.com/watch?v=_qa5iWdfNKg)
@@ -21,7 +22,6 @@
 * [2026-12-18, 09:03:12](https://lobste.rs/s/rhejhq/8_years_with_gleam) - [8 years with Gleam](https://crowdhailer.me/2026-12-17/8-years-with-gleam/)
 * [2026-12-18, 08:12:37](https://lobste.rs/s/oazf8s/with_zen_6_amd_remains_memory_level) - [With Zen 6, AMD remains the memory-level parallelism champion](https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/)
 * [2026-12-18, 08:06:49](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me) - [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
-* [2026-12-17, 22:02:08](https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain) - [macOS securityd hands the System keychain master key to any process](https://seriot.ch/security/macos_securityd_system.html)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 * [2026-12-17, 20:06:27](https://lobste.rs/s/q7ksw3/offpunk_offline_first_command_line) - [Offpunk, an offline-first command-line browser](https://offpunk.net/index.html)
 * [2026-12-17, 17:19:20](https://lobste.rs/s/356p4z/former_virtualbox_developers_looking_at) - [Former VirtualBox Developers Looking At Creating A Fork](https://www.phoronix.com/news/VirtualBox-Fork-Likely)
