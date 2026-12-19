@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-18](index.md)
 
+* [2026-12-18, 23:51:53](https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet) - [I think City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
 * [2026-12-18, 23:29:52](https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems) - [A Cascaded Approach to Duplex Problems](https://avartha.ai/blog/cascaded-approach-to-duplex/)
 * [2026-12-18, 23:19:45](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 * [2026-12-18, 23:15:58](https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
