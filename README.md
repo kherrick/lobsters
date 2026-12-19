@@ -1,7 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
 * [2026-12-19, 02:15:37](https://lobste.rs/s/rwmfbm/what_was_alphafold) - [What Was AlphaFold?](https://blog.cappnc.org/blog/alphafold-part-two/)
-* [2026-12-19, 02:07:26](https://lobste.rs/s/l5k7yc/expanding_our_safeguards_on_ai_research) - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+* [2026-12-19, 02:05:49](https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy) - [OpenWrt: Changes to the Security Support Policy](https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452)
 * [2026-12-18, 23:51:53](https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet) - [I think City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
 * [2026-12-18, 23:29:52](https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems) - [A Cascaded Approach to Duplex Problems](https://avartha.ai/blog/cascaded-approach-to-duplex/)
 * [2026-12-18, 23:19:45](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
