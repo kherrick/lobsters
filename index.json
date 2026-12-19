@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 11:09:47",
+      "https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip"
+    ],
+    [
+      "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "https://projectzero.google/2026/12/linux-ip-concurrency.html"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 10:50:04",
       "https://lobste.rs/s/vvvp9q/xmpp_channel_binding"
     ],
@@ -207,16 +217,6 @@
     [
       "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
       "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information"
-    ]
-  ],
-  [
-    [
-      "2026-12-17, 22:02:08",
-      "https://lobste.rs/s/qfliod/macos_securityd_hands_system_keychain"
-    ],
-    [
-      "macOS securityd hands the System keychain master key to any process",
-      "https://seriot.ch/security/macos_securityd_system.html"
     ]
   ],
   [
