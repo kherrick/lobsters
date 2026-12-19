@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-19, 13:32:48](https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0) - [Progress on Fearless SIMD since v1.0](https://linebender.org/blog/progress-since-fearless-simd-1-0/)
 * [2026-12-19, 11:16:40](https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal) - [Now you can change GNOME default terminal](https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/)
 * [2026-12-19, 11:09:47](https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip) - [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html)
 * [2026-12-19, 10:50:04](https://lobste.rs/s/vvvp9q/xmpp_channel_binding) - [XMPP Channel Binding](https://blog.prosody.im/channel-binding/)
@@ -10,7 +11,6 @@
 * [2026-12-19, 02:05:49](https://lobste.rs/s/okzh0p/openwrt_changes_security_support_policy) - [OpenWrt: Changes to the Security Support Policy](https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452)
 * [2026-12-19, 00:18:44](https://lobste.rs/s/vm4z4s/byhand_website) - [byhand.website](https://byhand.website/)
 * [2026-12-18, 23:51:53](https://lobste.rs/s/htfge9/i_think_city_wikis_could_make_internet) - [I think City Wikis could make the internet kinda fun again](https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again)
-* [2026-12-18, 23:29:52](https://lobste.rs/s/lyxdyo/cascaded_approach_duplex_problems) - [A Cascaded Approach to Duplex Problems](https://avartha.ai/blog/cascaded-approach-to-duplex/)
 * [2026-12-18, 23:19:45](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 * [2026-12-18, 23:15:58](https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 * [2026-12-18, 22:11:08](https://lobste.rs/s/0xbxai/ultra_portable_data_center_part_three) - [Ultra-Portable Data Center: Part Three](https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/)
