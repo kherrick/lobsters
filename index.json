@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-19, 10:50:04",
+      "https://lobste.rs/s/vvvp9q/xmpp_channel_binding"
+    ],
+    [
+      "XMPP Channel Binding",
+      "https://blog.prosody.im/channel-binding/"
+    ]
+  ],
+  [
+    [
       "2026-12-19, 07:54:43",
       "https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old"
     ],
@@ -167,16 +177,6 @@
     [
       "The resurrection of StaLIN",
       "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 10:19:46",
-      "https://lobste.rs/s/rpzl1n/virtualization_research_on"
-    ],
-    [
-      "Virtualization Research on Microkernels",
-      "https://pooladkhay.com/posts/virtualization-research-on-microkernels/"
     ]
   ],
   [
