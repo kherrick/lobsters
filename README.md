@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-20, 04:13:26](https://lobste.rs/s/r0swnt/adobe_must_die) - [Adobe Must Die](https://www.youtube.com/watch?v=5Xhs11FMI0w)
 * [2026-12-20, 02:30:47](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300) - [Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/)
 * [2026-12-20, 00:07:26](https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving) - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 * [2026-12-19, 21:14:39](https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified) - [Nitrokey is now  FIDO Level 2 certified](https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20)
@@ -22,7 +23,6 @@
 * [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 * [2026-12-18, 11:40:34](https://lobste.rs/s/2epvs0/adhd_simulator) - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
-* [2026-12-18, 09:03:12](https://lobste.rs/s/rhejhq/8_years_with_gleam) - [8 years with Gleam](https://crowdhailer.me/2026-12-17/8-years-with-gleam/)
 * [2026-12-18, 08:06:49](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me) - [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
 
