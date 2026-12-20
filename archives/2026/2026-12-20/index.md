@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 15:41:11](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks) - [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593)
 * [2026-12-20, 14:37:38](https://lobste.rs/s/x1sqit/you_can_tell) - [You can tell](https://asciipr0n.com/bonnie/art.html)
 * [2026-12-20, 14:33:42](https://lobste.rs/s/dqpj18/built_it_own_it) - [Built it, own it](https://carette.xyz/posts/one_project_all_responsible/)
 * [2026-12-20, 14:13:15](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it) - [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
