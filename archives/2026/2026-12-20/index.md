@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 08:49:29](https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
 * [2026-12-20, 06:01:13](https://lobste.rs/s/7worav/tomy_tutor_transfer_bitbanged_serial) - [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html)
 * [2026-12-20, 05:42:33](https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version) - [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 * [2026-12-20, 04:13:26](https://lobste.rs/s/r0swnt/adobe_must_die) - [Adobe Must Die](https://www.youtube.com/watch?v=5Xhs11FMI0w)
