@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-20, 00:07:26](https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving) - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 * [2026-12-19, 21:14:39](https://lobste.rs/s/3miz8j/nitrokey_is_now_fido_level_2_certified) - [Nitrokey is now  FIDO Level 2 certified](https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20)
 * [2026-12-19, 19:15:33](https://lobste.rs/s/0tsgpr/deploying_payphone_on_tiny_pacific) - [Deploying a payphone on a tiny Pacific Island for fun and zero profit](https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/)
 * [2026-12-19, 17:59:56](https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog) - [Linear scan register allocation in Datalog](https://bernsteinbear.com/blog/lsra-datalog/)
@@ -21,7 +22,6 @@
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 * [2026-12-18, 13:14:33](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend)
 * [2026-12-18, 11:40:34](https://lobste.rs/s/2epvs0/adhd_simulator) - [The ADHD simulator](https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html)
-* [2026-12-18, 10:45:21](https://lobste.rs/s/09vro8/resurrection_stalin) - [The resurrection of StaLIN](http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt)
 * [2026-12-18, 09:03:12](https://lobste.rs/s/rhejhq/8_years_with_gleam) - [8 years with Gleam](https://crowdhailer.me/2026-12-17/8-years-with-gleam/)
 * [2026-12-18, 08:06:49](https://lobste.rs/s/xqvw36/using_terminal_built_1983_showed_me) - [Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information](https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information)
 * [2026-12-17, 20:21:14](https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated) - [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
