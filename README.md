@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-20, 14:37:38](https://lobste.rs/s/x1sqit/you_can_tell) - [You can tell](https://asciipr0n.com/bonnie/art.html)
 * [2026-12-20, 14:33:42](https://lobste.rs/s/dqpj18/built_it_own_it) - [Built it, own it](https://carette.xyz/posts/one_project_all_responsible/)
 * [2026-12-20, 14:13:15](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it) - [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 * [2026-12-20, 08:49:29](https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
@@ -15,7 +16,6 @@
 * [2026-12-19, 15:55:05](https://lobste.rs/s/rzpbu5/semantic_versioning_is_dead) - [Semantic Versioning is Dead](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)
 * [2026-12-19, 13:32:48](https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0) - [Progress on Fearless SIMD since v1.0](https://linebender.org/blog/progress-since-fearless-simd-1-0/)
 * [2026-12-19, 11:16:40](https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal) - [Now you can change GNOME default terminal](https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/)
-* [2026-12-19, 11:09:47](https://lobste.rs/s/iz3or3/concurrency_linux_ip_stack_using_rss_ip) - [Concurrency in the Linux IP stack using RSS and IP fragmentation](https://projectzero.google/2026/12/linux-ip-concurrency.html)
 * [2026-12-19, 10:50:04](https://lobste.rs/s/vvvp9q/xmpp_channel_binding) - [XMPP Channel Binding](https://blog.prosody.im/channel-binding/)
 * [2026-12-19, 07:54:43](https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old) - [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 * [2026-12-19, 00:18:44](https://lobste.rs/s/vm4z4s/byhand_website) - [byhand.website](https://byhand.website/)
