@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
 * [2026-12-20, 17:59:44](https://lobste.rs/s/prxzq7/17_year_old_macos_bug) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 17:10:14](https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with) - [Oxygen Labs Project Experimenting With New KDE Styling Concepts](https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling)
 * [2026-12-20, 15:41:11](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks) - [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593)
