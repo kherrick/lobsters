@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-20, 17:10:14](https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with) - [Oxygen Labs Project Experimenting With New KDE Styling Concepts](https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling)
 * [2026-12-20, 15:41:11](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks) - [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593)
 * [2026-12-20, 14:37:38](https://lobste.rs/s/x1sqit/you_can_tell) - [You can tell](https://asciipr0n.com/bonnie/art.html)
 * [2026-12-20, 14:33:42](https://lobste.rs/s/dqpj18/built_it_own_it) - [Built it, own it](https://carette.xyz/posts/one_project_all_responsible/)
@@ -18,7 +19,6 @@
 * [2026-12-19, 13:32:48](https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0) - [Progress on Fearless SIMD since v1.0](https://linebender.org/blog/progress-since-fearless-simd-1-0/)
 * [2026-12-19, 11:16:40](https://lobste.rs/s/ix3r0y/now_you_can_change_gnome_default_terminal) - [Now you can change GNOME default terminal](https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/)
 * [2026-12-19, 10:50:04](https://lobste.rs/s/vvvp9q/xmpp_channel_binding) - [XMPP Channel Binding](https://blog.prosody.im/channel-binding/)
-* [2026-12-19, 07:54:43](https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old) - [The internet didn't get worse, you just got old](https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/)
 * [2026-12-19, 00:18:44](https://lobste.rs/s/vm4z4s/byhand_website) - [byhand.website](https://byhand.website/)
 * [2026-12-18, 23:19:45](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 * [2026-12-18, 23:15:58](https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
