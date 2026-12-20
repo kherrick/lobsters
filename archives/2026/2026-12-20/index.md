@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-20](index.md)
 
+* [2026-12-20, 23:53:22](https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my) - [How I made a custom game engine and released my first indie game](https://www.youtube.com/watch?v=vgLJN18-FWI)
 * [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
 * [2026-12-20, 17:59:44](https://lobste.rs/s/prxzq7/17_year_old_macos_bug) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 17:10:14](https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with) - [Oxygen Labs Project Experimenting With New KDE Styling Concepts](https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling)
