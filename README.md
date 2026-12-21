@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-21, 02:13:03](https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running) - [We're probably looking at the end of running \"stable versions\"](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore)
 * [2026-12-21, 01:56:05](https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh) - [yubikey-agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 * [2026-12-20, 23:53:22](https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my) - [How I made a custom game engine and released my first indie game](https://www.youtube.com/watch?v=vgLJN18-FWI)
 * [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
@@ -23,7 +24,6 @@
 * [2026-12-19, 10:50:04](https://lobste.rs/s/vvvp9q/xmpp_channel_binding) - [XMPP Channel Binding](https://blog.prosody.im/channel-binding/)
 * [2026-12-18, 23:19:45](https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle) - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
 * [2026-12-18, 23:15:58](https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
-* [2026-12-18, 17:15:24](https://lobste.rs/s/irw4qu/git_prepares_for_its_3_0_release) - [Git prepares for its 3.0 release](https://lwn.net/SubscriberLink/1113183/274435b7696666a2/)
 * [2026-12-18, 13:50:31](https://lobste.rs/s/iqgmqg/irony_behind_anna_s_archive_shutdown) - [The irony behind Anna's Archive shutdown](https://carette.xyz/posts/money_vs_justice/)
 
 ## [Archives](archives/index.md)
