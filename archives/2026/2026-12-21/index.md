@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 23:11:01](https://lobste.rs/s/e5wpnr/death_flash) - [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 * [2026-12-21, 22:36:17](https://lobste.rs/s/uxprvx/shallow_dive_into_formal_verification) - [A shallow dive into formal verification](https://vitalik.eth.link/general/2026/05/18/fv.html)
 * [2026-12-21, 21:50:17](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023) - [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 * [2026-12-21, 21:45:49](https://lobste.rs/s/nx4dvw/how_stay_relevant_as_software_engineer) - [How to stay relevant as a software engineer beyond writing code in this AI era](https://geshan.com.np/blog/2026/12/stay-relevant-as-a-software-engineer/)
