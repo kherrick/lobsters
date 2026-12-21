@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-21, 12:20:06",
+      "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal"
+    ],
+    [
+      "Temporal v1.0: temporal_rs is now temporal | Boa JS",
+      "https://boajs.dev/blog/2026/12/21/temporal-release-1-0"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 10:47:39",
       "https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer"
     ],
@@ -227,16 +237,6 @@
     [
       "Are we over Electron yet?",
       "https://areweoverelectronyet.com"
-    ]
-  ],
-  [
-    [
-      "2026-12-18, 23:19:45",
-      "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"
-    ],
-    [
-      "Three bugs in Anthropic's verified Rattle parser",
-      "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
     ]
   ],
   [
