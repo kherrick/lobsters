@@ -1,6 +1,36 @@
 [
   [
     [
+      "2026-12-21, 21:50:17",
+      "https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023"
+    ],
+    [
+      "Lockfree Programming: A Mental Model (2023)",
+      "https://xorvoid.com/lockfree_programming_a_mental_model.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 21:45:49",
+      "https://lobste.rs/s/nx4dvw/how_stay_relevant_as_software_engineer"
+    ],
+    [
+      "How to stay relevant as a software engineer beyond writing code in this AI era",
+      "https://geshan.com.np/blog/2026/12/stay-relevant-as-a-software-engineer/"
+    ]
+  ],
+  [
+    [
+      "2026-12-21, 21:44:53",
+      "https://lobste.rs/s/ywqqj1/highlights_from_git_2_98"
+    ],
+    [
+      "Highlights from Git 2.98",
+      "https://blog.github.com/open-source/git/highlights-from-git-2-98/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 18:36:17",
       "https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release"
     ],
@@ -181,16 +211,6 @@
   ],
   [
     [
-      "2026-12-20, 17:10:14",
-      "https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with"
-    ],
-    [
-      "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-      "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling"
-    ]
-  ],
-  [
-    [
       "2026-12-20, 15:41:11",
       "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks"
     ],
@@ -227,26 +247,6 @@
     [
       "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
       "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"
-    ]
-  ],
-  [
-    [
-      "2026-12-20, 02:30:47",
-      "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300"
-    ],
-    [
-      "Is this a pigeon? (×300)",
-      "https://johnlian.net/posts/wingdex/"
-    ]
-  ],
-  [
-    [
-      "2026-12-19, 17:56:52",
-      "https://lobste.rs/s/pxroda/are_we_over_electron_yet"
-    ],
-    [
-      "Are we over Electron yet?",
-      "https://areweoverelectronyet.com"
     ]
   ]
 ]
