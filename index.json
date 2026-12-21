@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-21, 04:19:21",
+      "https://lobste.rs/s/kwsiyu/invisible_prison"
+    ],
+    [
+      "The Invisible Prison",
+      "https://www.youtube.com/watch?v=8v0lqe8j58Y"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 03:16:20",
       "https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use"
     ],
@@ -197,16 +207,6 @@
     [
       "Semantic Versioning is Dead",
       "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-19, 13:32:48",
-      "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0"
-    ],
-    [
-      "Progress on Fearless SIMD since v1.0",
-      "https://linebender.org/blog/progress-since-fearless-simd-1-0/"
     ]
   ],
   [
