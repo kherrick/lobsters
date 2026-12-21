@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 05:25:36](https://lobste.rs/s/v42p9p/pattern_matching_for_c_29) - [Pattern Matching for C++29](https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/)
 * [2026-12-21, 04:19:21](https://lobste.rs/s/kwsiyu/invisible_prison) - [The Invisible Prison](https://www.youtube.com/watch?v=8v0lqe8j58Y)
 * [2026-12-21, 03:16:20](https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use) - [Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
 * [2026-12-21, 02:13:03](https://lobste.rs/s/y0iwmd/we_re_probably_looking_at_end_running) - [We're probably looking at the end of running \"stable versions\"](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore)
