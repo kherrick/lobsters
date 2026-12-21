@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-21, 14:18:23](https://lobste.rs/s/49gdcl/quack_tiny_lightning_fast_code_editor) - [Quack — A tiny, lightning-fast code editor. Written in Go](https://quackeditor.github.io/Quack/)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
 * [2026-12-21, 12:23:37](https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows) - [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/)
 * [2026-12-21, 12:20:06](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal) - [Temporal v1.0: temporal_rs is now temporal](https://boajs.dev/blog/2026/12/21/temporal-release-1-0)
@@ -22,7 +23,6 @@
 * [2026-12-20, 05:42:33](https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version) - [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 * [2026-12-20, 04:13:26](https://lobste.rs/s/r0swnt/adobe_must_die) - [Adobe Must Die](https://www.youtube.com/watch?v=5Xhs11FMI0w)
 * [2026-12-20, 02:30:47](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300) - [Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/)
-* [2026-12-20, 00:07:26](https://lobste.rs/s/21rcfi/brilliant_computer_chip_dine_weaving) - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html)
 * [2026-12-19, 17:56:52](https://lobste.rs/s/pxroda/are_we_over_electron_yet) - [Are we over Electron yet?](https://areweoverelectronyet.com)
 * [2026-12-18, 23:15:58](https://lobste.rs/s/tqjdmp/what_code_looks_like_when_you_re_blind) - [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html)
 

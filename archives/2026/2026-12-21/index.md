@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 14:18:23](https://lobste.rs/s/49gdcl/quack_tiny_lightning_fast_code_editor) - [Quack — A tiny, lightning-fast code editor. Written in Go](https://quackeditor.github.io/Quack/)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
 * [2026-12-21, 13:07:21](https://lobste.rs/s/wwc6dr/windows_is_dying) - [Windows is dying](https://youtube.com/watch?v=LjceVuYC8Eg)
 * [2026-12-21, 12:23:37](https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows) - [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/)
