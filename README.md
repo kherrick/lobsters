@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-21, 13:07:21](https://lobste.rs/s/wwc6dr/windows_is_dying) - [Windows is dying](https://youtube.com/watch?v=LjceVuYC8Eg)
 * [2026-12-21, 12:23:37](https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows) - [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/)
 * [2026-12-21, 12:20:06](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal) - [Temporal v1.0: temporal_rs is now temporal | Boa JS](https://boajs.dev/blog/2026/12/21/temporal-release-1-0)
 * [2026-12-21, 10:47:39](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer) - [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
@@ -18,7 +19,6 @@
 * [2026-12-20, 15:41:11](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks) - [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593)
 * [2026-12-20, 14:13:15](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it) - [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 * [2026-12-20, 08:49:29](https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
-* [2026-12-20, 06:01:13](https://lobste.rs/s/7worav/tomy_tutor_transfer_bitbanged_serial) - [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html)
 * [2026-12-20, 05:42:33](https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version) - [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 * [2026-12-20, 04:13:26](https://lobste.rs/s/r0swnt/adobe_must_die) - [Adobe Must Die](https://www.youtube.com/watch?v=5Xhs11FMI0w)
 * [2026-12-20, 02:30:47](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300) - [Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/)
