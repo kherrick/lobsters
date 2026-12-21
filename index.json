@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-21, 05:25:36",
+      "https://lobste.rs/s/v42p9p/pattern_matching_for_c_29"
+    ],
+    [
+      "Pattern Matching for C++29",
+      "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/"
+    ]
+  ],
+  [
+    [
       "2026-12-21, 04:19:21",
       "https://lobste.rs/s/kwsiyu/invisible_prison"
     ],
@@ -177,16 +187,6 @@
     [
       "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
       "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/"
-    ]
-  ],
-  [
-    [
-      "2026-12-19, 17:59:56",
-      "https://lobste.rs/s/bc8opq/linear_scan_register_allocation_datalog"
-    ],
-    [
-      "Linear scan register allocation in Datalog",
-      "https://bernsteinbear.com/blog/lsra-datalog/"
     ]
   ],
   [
