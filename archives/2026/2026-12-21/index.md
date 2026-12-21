@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 09:56:42](https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu) - [Migrating from HCP Terraform to OpenTofu: What We Learned](https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/)
 * [2026-12-21, 05:25:36](https://lobste.rs/s/v42p9p/pattern_matching_for_c_29) - [Pattern Matching for C++29](https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/)
 * [2026-12-21, 04:19:21](https://lobste.rs/s/kwsiyu/invisible_prison) - [The Invisible Prison](https://www.youtube.com/watch?v=8v0lqe8j58Y)
 * [2026-12-21, 03:16:20](https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use) - [Unexpected goal drift during use of an internal model outside its approved safety case](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
