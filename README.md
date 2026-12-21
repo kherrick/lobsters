@@ -1,7 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
 * [2026-12-21, 18:36:17](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release) - [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7)
-* [2026-12-21, 16:34:50](https://lobste.rs/s/o6plmd/freedom_association_counts_for_your) - [Freedom of Association counts for your forge](https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge)
 * [2026-12-21, 16:32:04](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs) - [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
 * [2026-12-21, 12:23:37](https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows) - [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/)
@@ -22,6 +21,7 @@
 * [2026-12-20, 15:41:11](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks) - [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593)
 * [2026-12-20, 14:13:15](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it) - [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 * [2026-12-20, 08:49:29](https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
+* [2026-12-20, 06:01:13](https://lobste.rs/s/7worav/tomy_tutor_transfer_bitbanged_serial) - [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly](http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html)
 * [2026-12-20, 05:42:33](https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version) - [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
 * [2026-12-20, 02:30:47](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300) - [Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/)
 * [2026-12-19, 17:56:52](https://lobste.rs/s/pxroda/are_we_over_electron_yet) - [Are we over Electron yet?](https://areweoverelectronyet.com)
