@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 16:32:04](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs) - [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
 * [2026-12-21, 15:42:59](https://lobste.rs/s/2xsamy/it_s_already_too_late) - [It’s already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html)
 * [2026-12-21, 14:18:23](https://lobste.rs/s/49gdcl/quack_tiny_lightning_fast_code_editor) - [Quack — A tiny, lightning-fast code editor. Written in Go](https://quackeditor.github.io/Quack/)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
