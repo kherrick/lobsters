@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 18:36:17](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release) - [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7)
 * [2026-12-21, 16:39:23](https://lobste.rs/s/iddsv6/anti_singularity) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
 * [2026-12-21, 16:34:50](https://lobste.rs/s/o6plmd/freedom_association_counts_for_your) - [Freedom of Association counts for your forge](https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge)
 * [2026-12-21, 16:32:04](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs) - [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
