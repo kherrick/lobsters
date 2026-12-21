@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2026-12-21](index.md)
 
+* [2026-12-21, 21:50:17](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023) - [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
+* [2026-12-21, 21:45:49](https://lobste.rs/s/nx4dvw/how_stay_relevant_as_software_engineer) - [How to stay relevant as a software engineer beyond writing code in this AI era](https://geshan.com.np/blog/2026/12/stay-relevant-as-a-software-engineer/)
+* [2026-12-21, 21:44:53](https://lobste.rs/s/ywqqj1/highlights_from_git_2_98) - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
 * [2026-12-21, 18:36:17](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release) - [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7)
 * [2026-12-21, 16:39:23](https://lobste.rs/s/iddsv6/anti_singularity) - [The Anti-Singularity](https://www.math.columbia.edu/~woit/wordpress/?p=16057)
 * [2026-12-21, 16:34:50](https://lobste.rs/s/o6plmd/freedom_association_counts_for_your) - [Freedom of Association counts for your forge](https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge)

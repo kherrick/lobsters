@@ -1,5 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-21, 21:50:17](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023) - [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
+* [2026-12-21, 21:45:49](https://lobste.rs/s/nx4dvw/how_stay_relevant_as_software_engineer) - [How to stay relevant as a software engineer beyond writing code in this AI era](https://geshan.com.np/blog/2026/12/stay-relevant-as-a-software-engineer/)
+* [2026-12-21, 21:44:53](https://lobste.rs/s/ywqqj1/highlights_from_git_2_98) - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
 * [2026-12-21, 18:36:17](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release) - [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7)
 * [2026-12-21, 16:34:50](https://lobste.rs/s/o6plmd/freedom_association_counts_for_your) - [Freedom of Association counts for your forge](https://dotart.blog/cobbles/freedom-of-association-counts-for-your-forge)
 * [2026-12-21, 16:32:04](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs) - [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
@@ -18,13 +21,10 @@
 * [2026-12-20, 23:53:22](https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my) - [How I made a custom game engine and released my first indie game](https://www.youtube.com/watch?v=vgLJN18-FWI)
 * [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
 * [2026-12-20, 17:59:44](https://lobste.rs/s/prxzq7/17_year_old_macos_bug) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-* [2026-12-20, 17:10:14](https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with) - [Oxygen Labs Project Experimenting With New KDE Styling Concepts](https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling)
 * [2026-12-20, 15:41:11](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks) - [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593)
 * [2026-12-20, 14:13:15](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it) - [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 * [2026-12-20, 08:49:29](https://lobste.rs/s/fxzlvy/pwning_wii_contentbomb) - [Pwning the Wii: Contentbomb](https://layle.me/posts/contentbomb/)
 * [2026-12-20, 05:42:33](https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version) - [Ruby 4.1 Is the Most Memory Efficient Version of Ruby](https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/)
-* [2026-12-20, 02:30:47](https://lobste.rs/s/4ipnyn/is_this_pigeon_x300) - [Is this a pigeon? (×300)](https://johnlian.net/posts/wingdex/)
-* [2026-12-19, 17:56:52](https://lobste.rs/s/pxroda/are_we_over_electron_yet) - [Are we over Electron yet?](https://areweoverelectronyet.com)
 
 ## [Archives](archives/index.md)
 
