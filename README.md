@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
 * [2026-12-22, 17:33:26](https://lobste.rs/s/v16gk7/reconstructing_transducers) - [Reconstructing Transducers](https://jnkr.tech/blog/reconstructing-transducers)
@@ -24,7 +25,6 @@
 * [2026-12-21, 10:47:39](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer) - [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
 * [2026-12-21, 10:44:11](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i) - [I want to write good documentation, how do I become a better technical writer?](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)
 * [2026-12-21, 10:14:58](https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
-* [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
 
 ## [Archives](archives/index.md)
 
