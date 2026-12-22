@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 20:42:13](https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string) - [libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms](https://libcbench.clickhouse.com/)
 * [2026-12-22, 19:48:24](https://lobste.rs/s/jxhvfl/addressing_head_line_blocking_raft) - [Addressing Head-of-Line Blocking in Raft](https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html)
 * [2026-12-22, 19:37:44](https://lobste.rs/s/3ikyro/meteorology_countercyclical_diurnal) - [Meteorology: Countercyclical Diurnal Cycles](https://matttproud.com/blog/posts/meteo-counter-cyclical.html)
 * [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
