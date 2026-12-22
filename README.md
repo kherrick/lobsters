@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-22, 12:45:32](https://lobste.rs/s/uyapb4/literate_programming_large_2013) - [Literate Programming in the Large (2013)](https://youtu.be/Av0PQDVTP4A)
+* [2026-12-22, 14:33:20](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request) - [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 * [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-22, 08:52:51](https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis) - [The Small Website Discoverability Crisis](https://www.marginalia.nu/log/19-website-discoverability-crisis)
