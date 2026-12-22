@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 15:32:50](https://lobste.rs/s/yubnzo/working_seiko_7009_mechanical_watch_elm) - [A working Seiko 7009 mechanical watch in Elm and CAD](https://arkham.github.io/seiko-7009/)
 * [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-22, 14:33:20](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request) - [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
@@ -13,7 +14,6 @@
 * [2026-12-22, 00:26:47](https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid) - [Apple has a private CSS property to add Liquid Glass effects to web content](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
 * [2026-12-21, 23:11:01](https://lobste.rs/s/e5wpnr/death_flash) - [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 * [2026-12-21, 21:50:17](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023) - [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
-* [2026-12-21, 21:44:53](https://lobste.rs/s/ywqqj1/highlights_from_git_2_98) - [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
 * [2026-12-21, 18:36:17](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release) - [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7)
 * [2026-12-21, 16:32:04](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs) - [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
