@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 19:48:24](https://lobste.rs/s/jxhvfl/addressing_head_line_blocking_raft) - [Addressing Head-of-Line Blocking in Raft](https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html)
 * [2026-12-22, 19:37:44](https://lobste.rs/s/3ikyro/meteorology_countercyclical_diurnal) - [Meteorology: Countercyclical Diurnal Cycles](https://matttproud.com/blog/posts/meteo-counter-cyclical.html)
 * [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
 * [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
@@ -14,7 +15,6 @@
 * [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-22, 08:52:51](https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis) - [The Small Website Discoverability Crisis](https://www.marginalia.nu/log/19-website-discoverability-crisis)
 * [2026-12-22, 05:42:17](https://lobste.rs/s/givqzm/joy_missing_out) - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
-* [2026-12-22, 04:54:52](https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp) - [rammux: Why We Wrote Our Own TCP Multiplexer](https://metalbear.com/blog/rammux/)
 * [2026-12-22, 04:35:02](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs) - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
 * [2026-12-22, 02:51:18](https://lobste.rs/s/m8pr2h/c_appreciation_curl) - [C Appreciation: curl](https://aartaka.me/curl.html)
 * [2026-12-22, 02:30:02](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression) - [More Permissive Assignment Expression Grammar](https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21)

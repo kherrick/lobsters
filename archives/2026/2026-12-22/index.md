@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 19:48:24](https://lobste.rs/s/jxhvfl/addressing_head_line_blocking_raft) - [Addressing Head-of-Line Blocking in Raft](https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html)
 * [2026-12-22, 19:37:44](https://lobste.rs/s/3ikyro/meteorology_countercyclical_diurnal) - [Meteorology: Countercyclical Diurnal Cycles](https://matttproud.com/blog/posts/meteo-counter-cyclical.html)
 * [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
 * [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
