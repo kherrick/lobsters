@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 * [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-22, 08:52:51](https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis) - [The Small Website Discoverability Crisis](https://www.marginalia.nu/log/19-website-discoverability-crisis)
 * [2026-12-22, 06:41:05](https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read) - [How to search documents we can’t read](https://confer.to/blog/2026/08/private-ai-document-search/)
@@ -15,7 +16,6 @@
 * [2026-12-21, 18:36:17](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release) - [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7)
 * [2026-12-21, 16:32:04](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs) - [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
-* [2026-12-21, 12:23:37](https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows) - [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/)
 * [2026-12-21, 12:20:06](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal) - [Temporal v1.0: temporal_rs is now temporal](https://boajs.dev/blog/2026/12/21/temporal-release-1-0)
 * [2026-12-21, 10:47:39](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer) - [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
 * [2026-12-21, 10:44:11](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i) - [I want to write good documentation, how do I become a better technical writer?](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)

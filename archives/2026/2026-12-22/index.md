@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 * [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-22, 08:52:51](https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis) - [The Small Website Discoverability Crisis](https://www.marginalia.nu/log/19-website-discoverability-crisis)
 * [2026-12-22, 06:41:05](https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read) - [How to search documents we can’t read](https://confer.to/blog/2026/08/private-ai-document-search/)
