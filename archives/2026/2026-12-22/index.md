@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
 * [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
