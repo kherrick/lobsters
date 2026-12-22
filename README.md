@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 17:33:26](https://lobste.rs/s/v16gk7/reconstructing_transducers) - [Reconstructing Transducers](https://jnkr.tech/blog/reconstructing-transducers)
 * [2026-12-22, 17:10:50](https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with) - [Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 16:44:21](https://lobste.rs/s/7ueqq7/proofs_prompts) - [Proofs and Prompts](https://proofsandprompts.com/)
 * [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
@@ -18,7 +19,6 @@
 * [2026-12-21, 18:36:17](https://lobste.rs/s/pnzhai/openwrt_25_12_7_service_release) - [OpenWrt 25.12.7 - Service Release](https://openwrt.org/releases/25.12/notes-25.12.7)
 * [2026-12-21, 16:32:04](https://lobste.rs/s/lzkvgs/netbsd_underneath_xen_nvmm_zfs) - [The NetBSD Underneath Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
-* [2026-12-21, 12:20:06](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal) - [Temporal v1.0: temporal_rs is now temporal](https://boajs.dev/blog/2026/12/21/temporal-release-1-0)
 * [2026-12-21, 10:47:39](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer) - [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
 * [2026-12-21, 10:44:11](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i) - [I want to write good documentation, how do I become a better technical writer?](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)
 * [2026-12-21, 10:14:58](https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)

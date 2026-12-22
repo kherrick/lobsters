@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 17:33:26](https://lobste.rs/s/v16gk7/reconstructing_transducers) - [Reconstructing Transducers](https://jnkr.tech/blog/reconstructing-transducers)
 * [2026-12-22, 17:10:50](https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with) - [Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 16:44:21](https://lobste.rs/s/7ueqq7/proofs_prompts) - [Proofs and Prompts](https://proofsandprompts.com/)
 * [2026-12-22, 15:32:50](https://lobste.rs/s/yubnzo/working_seiko_7009_mechanical_watch_elm) - [A working Seiko 7009 mechanical watch in Elm and CAD](https://arkham.github.io/seiko-7009/)
