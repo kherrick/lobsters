@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-22, 14:33:20](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request) - [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/)
 * [2026-12-22, 12:45:32](https://lobste.rs/s/uyapb4/literate_programming_large_2013) - [Literate Programming in the Large (2013)](https://youtu.be/Av0PQDVTP4A)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
