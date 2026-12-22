@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-22, 19:48:24",
+      "https://lobste.rs/s/jxhvfl/addressing_head_line_blocking_raft"
+    ],
+    [
+      "Addressing Head-of-Line Blocking in Raft",
+      "https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html"
+    ]
+  ],
+  [
+    [
       "2026-12-22, 19:37:44",
       "https://lobste.rs/s/3ikyro/meteorology_countercyclical_diurnal"
     ],
@@ -137,16 +147,6 @@
     [
       "The Joy of Missing Out",
       "https://luminousmen.com/post/the-joy-of-missing-out/"
-    ]
-  ],
-  [
-    [
-      "2026-12-22, 04:54:52",
-      "https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp"
-    ],
-    [
-      "rammux: Why We Wrote Our Own TCP Multiplexer",
-      "https://metalbear.com/blog/rammux/"
     ]
   ],
   [
