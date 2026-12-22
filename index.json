@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-22, 17:33:26",
+      "https://lobste.rs/s/v16gk7/reconstructing_transducers"
+    ],
+    [
+      "Reconstructing Transducers",
+      "https://jnkr.tech/blog/reconstructing-transducers"
+    ]
+  ],
+  [
+    [
       "2026-12-22, 17:10:50",
       "https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with"
     ],
@@ -177,16 +187,6 @@
     [
       "How well does your favorite database simplify a WHERE filter?",
       "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 12:20:06",
-      "https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal"
-    ],
-    [
-      "Temporal v1.0: temporal_rs is now temporal",
-      "https://boajs.dev/blog/2026/12/21/temporal-release-1-0"
     ]
   ],
   [
