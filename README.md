@@ -3,6 +3,7 @@
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 20:42:13](https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string) - [libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms](https://libcbench.clickhouse.com/)
 * [2026-12-22, 19:37:44](https://lobste.rs/s/3ikyro/meteorology_countercyclical_diurnal) - [Meteorology: Countercyclical Diurnal Cycles](https://matttproud.com/blog/posts/meteo-counter-cyclical.html)
+* [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
 * [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
@@ -22,7 +23,6 @@
 * [2026-12-21, 23:11:01](https://lobste.rs/s/e5wpnr/death_flash) - [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 * [2026-12-21, 21:50:17](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023) - [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 * [2026-12-21, 14:10:09](https://lobste.rs/s/fi3g6k/how_well_does_your_favorite_database) - [How well does your favorite database simplify a WHERE filter?](https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1)
-* [2026-12-21, 10:47:39](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer) - [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
 * [2026-12-21, 10:44:11](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i) - [I want to write good documentation, how do I become a better technical writer?](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)
 * [2026-12-21, 10:14:58](https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 
