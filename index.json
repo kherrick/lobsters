@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-22, 10:59:44",
+      "https://lobste.rs/s/azcrgi/ai_programming_languages_theory"
+    ],
+    [
+      "AI in programming languages theory: a position paper",
+      "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf"
+    ]
+  ],
+  [
+    [
       "2026-12-22, 10:13:44",
       "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives"
     ],
@@ -147,16 +157,6 @@
     [
       "How well does your favorite database simplify a WHERE filter?",
       "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1"
-    ]
-  ],
-  [
-    [
-      "2026-12-21, 12:23:37",
-      "https://lobste.rs/s/ov89nc/github_apps_now_trust_actions_workflows"
-    ],
-    [
-      "GitHub Apps now trust Actions workflows as credentials",
-      "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
     ]
   ],
   [
