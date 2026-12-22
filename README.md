@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 03:54:11](https://lobste.rs/s/6k4pys/piloting_speed_limit_on_ai_self) - [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
 * [2026-12-22, 02:51:18](https://lobste.rs/s/m8pr2h/c_appreciation_curl) - [C Appreciation: curl](https://aartaka.me/curl.html)
 * [2026-12-22, 02:32:20](https://lobste.rs/s/3oijd0/dasher_project_demonstrations) - [Dasher Project: Demonstrations](https://www.inference.org.uk/dasher/Demonstrations.html)
 * [2026-12-22, 02:30:02](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression) - [More Permissive Assignment Expression Grammar](https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21)
@@ -23,7 +24,6 @@
 * [2026-12-20, 23:53:22](https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my) - [How I made a custom game engine and released my first indie game](https://www.youtube.com/watch?v=vgLJN18-FWI)
 * [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
 * [2026-12-20, 17:59:44](https://lobste.rs/s/prxzq7/17_year_old_macos_bug) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-* [2026-12-20, 15:41:11](https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks) - [Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19](https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593)
 * [2026-12-20, 14:13:15](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it) - [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 
 ## [Archives](archives/index.md)

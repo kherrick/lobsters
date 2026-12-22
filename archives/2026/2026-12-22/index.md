@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 03:54:11](https://lobste.rs/s/6k4pys/piloting_speed_limit_on_ai_self) - [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
 * [2026-12-22, 02:51:18](https://lobste.rs/s/m8pr2h/c_appreciation_curl) - [C Appreciation: curl](https://aartaka.me/curl.html)
 * [2026-12-22, 02:32:20](https://lobste.rs/s/3oijd0/dasher_project_demonstrations) - [Dasher Project: Demonstrations](https://www.inference.org.uk/dasher/Demonstrations.html)
 * [2026-12-22, 02:30:02](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression) - [More Permissive Assignment Expression Grammar](https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21)
