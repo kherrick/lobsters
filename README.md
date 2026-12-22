@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 04:35:02](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs) - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
 * [2026-12-22, 03:54:11](https://lobste.rs/s/6k4pys/piloting_speed_limit_on_ai_self) - [Piloting a speed limit on AI self-improvement](https://www.anthropic.com/news/piloting-a-speed-limit)
 * [2026-12-22, 02:51:18](https://lobste.rs/s/m8pr2h/c_appreciation_curl) - [C Appreciation: curl](https://aartaka.me/curl.html)
 * [2026-12-22, 02:32:20](https://lobste.rs/s/3oijd0/dasher_project_demonstrations) - [Dasher Project: Demonstrations](https://www.inference.org.uk/dasher/Demonstrations.html)
@@ -19,7 +20,6 @@
 * [2026-12-21, 10:14:58](https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 09:56:42](https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu) - [Migrating from HCP Terraform to OpenTofu: What We Learned](https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/)
 * [2026-12-21, 05:25:36](https://lobste.rs/s/v42p9p/pattern_matching_for_c_29) - [Pattern Matching for C++29](https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/)
-* [2026-12-21, 04:19:21](https://lobste.rs/s/kwsiyu/invisible_prison) - [The Invisible Prison](https://www.youtube.com/watch?v=8v0lqe8j58Y)
 * [2026-12-21, 01:56:05](https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh) - [yubikey-agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 * [2026-12-20, 23:53:22](https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my) - [How I made a custom game engine and released my first indie game](https://www.youtube.com/watch?v=vgLJN18-FWI)
 * [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
