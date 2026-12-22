@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 06:41:05](https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read) - [How to search documents we can’t read](https://confer.to/blog/2026/08/private-ai-document-search/)
 * [2026-12-22, 05:42:17](https://lobste.rs/s/givqzm/joy_missing_out) - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
 * [2026-12-22, 04:54:52](https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp) - [rammux: Why We Wrote Our Own TCP Multiplexer](https://metalbear.com/blog/rammux/)
 * [2026-12-22, 04:35:02](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs) - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
@@ -23,7 +24,6 @@
 * [2026-12-21, 01:56:05](https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh) - [yubikey-agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
 * [2026-12-20, 23:53:22](https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my) - [How I made a custom game engine and released my first indie game](https://www.youtube.com/watch?v=vgLJN18-FWI)
 * [2026-12-20, 21:15:44](https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home) - [We have protobuf at home](https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/)
-* [2026-12-20, 17:59:44](https://lobste.rs/s/prxzq7/17_year_old_macos_bug) - [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
 * [2026-12-20, 14:13:15](https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it) - [The idea was so cool, I just had to try it](https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/)
 
 ## [Archives](archives/index.md)

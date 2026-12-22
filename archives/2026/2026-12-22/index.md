@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-22](index.md)
 
+* [2026-12-22, 06:41:05](https://lobste.rs/s/qwute8/how_search_documents_we_can_t_read) - [How to search documents we can’t read](https://confer.to/blog/2026/08/private-ai-document-search/)
 * [2026-12-22, 05:42:17](https://lobste.rs/s/givqzm/joy_missing_out) - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
 * [2026-12-22, 04:54:52](https://lobste.rs/s/b5710m/rammux_why_we_wrote_our_own_tcp) - [rammux: Why We Wrote Our Own TCP Multiplexer](https://metalbear.com/blog/rammux/)
 * [2026-12-22, 04:35:02](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs) - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
