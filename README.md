@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-22, 17:10:50](https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with) - [Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 16:44:21](https://lobste.rs/s/7ueqq7/proofs_prompts) - [Proofs and Prompts](https://proofsandprompts.com/)
 * [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-22, 14:33:20](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request) - [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/)
@@ -20,7 +21,6 @@
 * [2026-12-21, 12:20:06](https://lobste.rs/s/cjqfr9/temporal_v1_0_temporal_rs_is_now_temporal) - [Temporal v1.0: temporal_rs is now temporal](https://boajs.dev/blog/2026/12/21/temporal-release-1-0)
 * [2026-12-21, 10:47:39](https://lobste.rs/s/vz2uyr/guix_deployed_on_top_500_supercomputer) - [Guix deployed on Top-500 supercomputer Adastra](https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/)
 * [2026-12-21, 10:44:11](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i) - [I want to write good documentation, how do I become a better technical writer?](https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i)
-* [2026-12-21, 10:33:52](https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week)
 * [2026-12-21, 10:14:58](https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform) - [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
 * [2026-12-21, 09:56:42](https://lobste.rs/s/vcymlg/migrating_from_hcp_terraform_opentofu) - [Migrating from HCP Terraform to OpenTofu: What We Learned](https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/)
 * [2026-12-21, 01:56:05](https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh) - [yubikey-agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
