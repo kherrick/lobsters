@@ -1,6 +1,5 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-23, 16:00:05](https://lobste.rs/s/tgtjzy/wikimile_street_around_you_hides) - [Wikimile: Street around you hides Wikipedia cards](https://wikimile.com)
 * [2026-12-23, 14:38:59](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) - [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)
 * [2026-12-23, 14:20:08](https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
 * [2026-12-23, 12:54:55](https://lobste.rs/s/7ksczq/tree_biasing_fidget_bytecode) - [Tree biasing in the Fidget bytecode interpreter](https://mattkeeter.com/blog/2026-12-22-tree-biasing)
@@ -23,6 +22,7 @@
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 * [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-22, 05:42:17](https://lobste.rs/s/givqzm/joy_missing_out) - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
+* [2026-12-22, 04:35:02](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs) - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
 * [2026-12-22, 00:26:47](https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid) - [Apple has a private CSS property to add Liquid Glass effects to web content](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
 * [2026-12-21, 23:11:01](https://lobste.rs/s/e5wpnr/death_flash) - [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 
