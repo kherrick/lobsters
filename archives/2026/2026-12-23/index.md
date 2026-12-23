@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 12:54:55](https://lobste.rs/s/7ksczq/tree_biasing_fidget_bytecode) - [Tree biasing in the Fidget bytecode interpreter](https://mattkeeter.com/blog/2026-12-22-tree-biasing)
 * [2026-12-23, 12:49:15](https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.youtube.com/watch?v=Cz3uqZJfPNA)
 * [2026-12-23, 12:30:49](https://lobste.rs/s/wysxm4/linn_rekursiv_story) - [The Linn Rekursiv Story](https://www.merlintec.com/old-self-interest/msg00259.html)
 * [2026-12-23, 05:52:57](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
