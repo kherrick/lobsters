@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 03:05:40](https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms) - [Fast ISO Week Date Algorithms](https://www.benjoffe.com/fast-iso-week-date)
 * [2026-12-23, 03:02:59](https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet) - [Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)
 * [2026-12-22, 22:25:31](https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes) - [tufazip: Learning to Compress a Billion Bytes of Wikipedia](https://tufalabs.ai/research/tufazip/)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
@@ -18,7 +19,6 @@
 * [2026-12-22, 08:52:51](https://lobste.rs/s/pvn3lv/small_website_discoverability_crisis) - [The Small Website Discoverability Crisis (2021)](https://www.marginalia.nu/log/19-website-discoverability-crisis)
 * [2026-12-22, 05:42:17](https://lobste.rs/s/givqzm/joy_missing_out) - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
 * [2026-12-22, 04:35:02](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs) - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
-* [2026-12-22, 02:30:02](https://lobste.rs/s/ipqvkv/more_permissive_assignment_expression) - [More Permissive Assignment Expression Grammar](https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21)
 * [2026-12-22, 00:26:47](https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid) - [Apple has a private CSS property to add Liquid Glass effects to web content](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
 * [2026-12-21, 23:11:01](https://lobste.rs/s/e5wpnr/death_flash) - [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 * [2026-12-21, 21:50:17](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023) - [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
