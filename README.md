@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 05:29:27](https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic) - [Bloom: a (wip) design language for agentic development](https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/)
 * [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
 * [2026-12-23, 04:58:59](https://lobste.rs/s/ss1wkp/using_threads_asynchronous_exceptions) - [Using threads and asynchronous exceptions to solve AoC1.1](https://blog.romes.pt/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html)
 * [2026-12-23, 03:05:40](https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms) - [Fast ISO Week Date Algorithms](https://www.benjoffe.com/fast-iso-week-date)
@@ -7,7 +8,6 @@
 * [2026-12-22, 22:25:31](https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes) - [tufazip: Learning to Compress a Billion Bytes of Wikipedia](https://tufalabs.ai/research/tufazip/)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 20:42:13](https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string) - [libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms](https://libcbench.clickhouse.com/)
-* [2026-12-22, 19:37:44](https://lobste.rs/s/3ikyro/meteorology_countercyclical_diurnal) - [Meteorology: Countercyclical Diurnal Cycles](https://matttproud.com/blog/posts/meteo-counter-cyclical.html)
 * [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
 * [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
