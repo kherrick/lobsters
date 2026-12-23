@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 21:12:05](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps) - [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
 * [2026-12-23, 20:32:26](https://lobste.rs/s/pod7yi/beating_optimized_cuda_by_18_with) - [Beating optimized CUDA by 18% with ordinary Rust](https://vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 20:07:09](https://lobste.rs/s/x0znfm/we_migrated_from_cargo_mise_sccache) - [We migrated from {Cargo, mise, sccache, pitchfork} to Buck2](https://ersc.io/blog/buck2-migration)
 * [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
