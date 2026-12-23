@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-23, 01:54:01",
-      "https://lobste.rs/s/nz1s1g/forgejo_organization_on_codeberg"
-    ],
-    [
-      "Forgejo organization on Codeberg compromised",
-      "https://social.anoxinon.de/@Codeberg/117831508891479730"
-    ]
-  ],
-  [
-    [
       "2026-12-22, 22:25:31",
       "https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes"
     ],
@@ -37,6 +27,16 @@
     [
       "libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms",
       "https://libcbench.clickhouse.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-22, 19:48:24",
+      "https://lobste.rs/s/jxhvfl/addressing_head_line_blocking_raft"
+    ],
+    [
+      "Addressing Head-of-Line Blocking in Raft",
+      "https://joekoshakow.com/blogs/2026-12-21-addressing-head-of-line-blocking-in-raft.html"
     ]
   ],
   [
