@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 12:49:15](https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.youtube.com/watch?v=Cz3uqZJfPNA)
 * [2026-12-23, 12:30:49](https://lobste.rs/s/wysxm4/linn_rekursiv_story) - [The Linn Rekursiv Story](https://www.merlintec.com/old-self-interest/msg00259.html)
 * [2026-12-23, 05:52:57](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 05:29:27](https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic) - [Bloom: a (wip) design language for agentic development](https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/)
@@ -24,7 +25,6 @@
 * [2026-12-22, 04:35:02](https://lobste.rs/s/xplxoo/curl_2026_unwrapped_with_graphs) - [Curl 2026 unwrapped with graphs](https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/)
 * [2026-12-22, 00:26:47](https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid) - [Apple has a private CSS property to add Liquid Glass effects to web content](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
 * [2026-12-21, 23:11:01](https://lobste.rs/s/e5wpnr/death_flash) - [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
-* [2026-12-21, 21:50:17](https://lobste.rs/s/raco1t/lockfree_programming_mental_model_2023) - [Lockfree Programming: A Mental Model (2023)](https://xorvoid.com/lockfree_programming_a_mental_model.html)
 
 ## [Archives](archives/index.md)
 

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 12:49:15](https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.youtube.com/watch?v=Cz3uqZJfPNA)
 * [2026-12-23, 12:30:49](https://lobste.rs/s/wysxm4/linn_rekursiv_story) - [The Linn Rekursiv Story](https://www.merlintec.com/old-self-interest/msg00259.html)
 * [2026-12-23, 05:52:57](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 05:29:27](https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic) - [Bloom: a (wip) design language for agentic development](https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/)
