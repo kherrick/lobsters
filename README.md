@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
+* [2026-12-23, 19:59:45](https://lobste.rs/s/e22jbw/paged_out_issue_10) - [Paged Out! Issue #10](https://pagedout.institute/download/PagedOut_010.pdf)
 * [2026-12-23, 18:58:47](https://lobste.rs/s/q0miir/radicle_1_11_0) - [Radicle 1.11.0](https://radicle.dev/2026/12/23/radicle-1.11.0.html)
 * [2026-12-23, 17:31:31](https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 14:38:59](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) - [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)
@@ -17,14 +19,12 @@
 * [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
-* [2026-12-22, 17:10:50](https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with) - [Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
 * [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-22, 14:33:20](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request) - [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 * [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-22, 05:42:17](https://lobste.rs/s/givqzm/joy_missing_out) - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
 * [2026-12-22, 00:26:47](https://lobste.rs/s/xl2iuk/apple_has_private_css_property_add_liquid) - [Apple has a private CSS property to add Liquid Glass effects to web content](https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/)
-* [2026-12-21, 23:11:01](https://lobste.rs/s/e5wpnr/death_flash) - [The Death of Flash](https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/)
 
 ## [Archives](archives/index.md)
 
