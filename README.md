@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 05:52:57](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 05:29:27](https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic) - [Bloom: a (wip) design language for agentic development](https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/)
 * [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
 * [2026-12-23, 04:58:59](https://lobste.rs/s/ss1wkp/using_threads_asynchronous_exceptions) - [Using threads and asynchronous exceptions to solve AoC1.1](https://blog.romes.pt/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html)
@@ -13,7 +14,6 @@
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
 * [2026-12-22, 17:10:50](https://lobste.rs/s/vrrbj3/unflattening_singleton_array_one_with) - [Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements](https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html)
-* [2026-12-22, 16:44:21](https://lobste.rs/s/7ueqq7/proofs_prompts) - [Proofs and Prompts](https://proofsandprompts.com/)
 * [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-22, 14:33:20](https://lobste.rs/s/neinfz/dirigo_fast_small_clojure_http_request) - [Dirigo: A fast and small Clojure HTTP request router engine](https://www.alexvear.com/blog/dirigo/)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 05:52:57](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 05:29:27](https://lobste.rs/s/lzueys/bloom_wip_design_language_for_agentic) - [Bloom: a (wip) design language for agentic development](https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/)
 * [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
 * [2026-12-23, 04:58:59](https://lobste.rs/s/ss1wkp/using_threads_asynchronous_exceptions) - [Using threads and asynchronous exceptions to solve AoC1.1](https://blog.romes.pt/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html)
