@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 14:20:08](https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
 * [2026-12-23, 12:54:55](https://lobste.rs/s/7ksczq/tree_biasing_fidget_bytecode) - [Tree biasing in the Fidget bytecode interpreter](https://mattkeeter.com/blog/2026-12-22-tree-biasing)
 * [2026-12-23, 12:49:15](https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.youtube.com/watch?v=Cz3uqZJfPNA)
 * [2026-12-23, 12:30:49](https://lobste.rs/s/wysxm4/linn_rekursiv_story) - [The Linn Rekursiv Story](https://www.merlintec.com/old-self-interest/msg00259.html)
@@ -8,7 +9,6 @@
 * [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
 * [2026-12-23, 03:05:40](https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms) - [Fast ISO Week Date Algorithms](https://www.benjoffe.com/fast-iso-week-date)
 * [2026-12-23, 03:02:59](https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet) - [Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)
-* [2026-12-22, 22:25:31](https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes) - [tufazip: Learning to Compress a Billion Bytes of Wikipedia](https://tufalabs.ai/research/tufazip/)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 20:42:13](https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string) - [libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms](https://libcbench.clickhouse.com/)
 * [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
