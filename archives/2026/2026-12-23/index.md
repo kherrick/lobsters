@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 21:50:56](https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives) - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
 * [2026-12-23, 21:12:05](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps) - [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
 * [2026-12-23, 20:32:26](https://lobste.rs/s/pod7yi/beating_optimized_cuda_by_18_with) - [Beating optimized CUDA by 18% with ordinary Rust](https://vectorware.com/blog/beating-cuda-with-ordinary-rust/)
 * [2026-12-23, 20:07:09](https://lobste.rs/s/x0znfm/we_migrated_from_cargo_mise_sccache) - [We migrated from {Cargo, mise, sccache, pitchfork} to Buck2](https://ersc.io/blog/buck2-migration)
