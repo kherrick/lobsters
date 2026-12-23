@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 18:58:47](https://lobste.rs/s/q0miir/radicle_1_11_0) - [Radicle 1.11.0](https://radicle.dev/2026/12/23/radicle-1.11.0.html)
 * [2026-12-23, 17:31:31](https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 14:38:59](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) - [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)
 * [2026-12-23, 14:20:08](https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
@@ -12,7 +13,6 @@
 * [2026-12-23, 03:05:40](https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms) - [Fast ISO Week Date Algorithms](https://www.benjoffe.com/fast-iso-week-date)
 * [2026-12-23, 03:02:59](https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet) - [Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
-* [2026-12-22, 20:42:13](https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string) - [libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms](https://libcbench.clickhouse.com/)
 * [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
 * [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
