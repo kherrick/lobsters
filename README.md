@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-22, 23:00:59](https://lobste.rs/s/3llrja/blood_stupidly_fast_language_for) - [Blood: a stupidly fast language for building anything](https://blood-lang.org/)
+* [2026-12-23, 01:54:01](https://lobste.rs/s/nz1s1g/forgejo_organization_on_codeberg) - [Forgejo organization on Codeberg compromised](https://social.anoxinon.de/@Codeberg/117831508891479730)
 * [2026-12-22, 22:25:31](https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes) - [tufazip: Learning to Compress a Billion Bytes of Wikipedia](https://tufalabs.ai/research/tufazip/)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 20:42:13](https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string) - [libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms](https://libcbench.clickhouse.com/)
