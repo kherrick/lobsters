@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
 * [2026-12-23, 04:58:59](https://lobste.rs/s/ss1wkp/using_threads_asynchronous_exceptions) - [Using threads and asynchronous exceptions to solve AoC1.1](https://blog.romes.pt/posts/2026-12-03-using-4016017-threads-and-asynchronous-exceptions.html)
 * [2026-12-23, 03:05:40](https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms) - [Fast ISO Week Date Algorithms](https://www.benjoffe.com/fast-iso-week-date)
 * [2026-12-23, 03:02:59](https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet) - [Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)
