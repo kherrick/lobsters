@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 20:07:09](https://lobste.rs/s/x0znfm/we_migrated_from_cargo_mise_sccache) - [We migrated from {Cargo, mise, sccache, pitchfork} to Buck2](https://ersc.io/blog/buck2-migration)
 * [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
 * [2026-12-23, 19:59:45](https://lobste.rs/s/e22jbw/paged_out_issue_10) - [Paged Out! Issue #10](https://pagedout.institute/download/PagedOut_010.pdf)
 * [2026-12-23, 18:58:47](https://lobste.rs/s/q0miir/radicle_1_11_0) - [Radicle 1.11.0](https://radicle.dev/2026/12/23/radicle-1.11.0.html)

@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-23, 20:07:09](https://lobste.rs/s/x0znfm/we_migrated_from_cargo_mise_sccache) - [We migrated from {Cargo, mise, sccache, pitchfork} to Buck2](https://ersc.io/blog/buck2-migration)
 * [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
 * [2026-12-23, 19:59:45](https://lobste.rs/s/e22jbw/paged_out_issue_10) - [Paged Out! Issue #10](https://pagedout.institute/download/PagedOut_010.pdf)
 * [2026-12-23, 18:58:47](https://lobste.rs/s/q0miir/radicle_1_11_0) - [Radicle 1.11.0](https://radicle.dev/2026/12/23/radicle-1.11.0.html)
@@ -16,7 +17,6 @@
 * [2026-12-23, 03:02:59](https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet) - [Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 19:23:25](https://lobste.rs/s/r16ajs/jiggle_physics_excel) - [Jiggle physics in Excel](https://www.youtube.com/watch?v=2v4gI2tIaNg)
-* [2026-12-22, 19:15:55](https://lobste.rs/s/09rm6i/only_1024_bytes_reveal_your_character) - [Only 1024 bytes to reveal your character encoding](https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
 * [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
