@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-23](index.md)
 
+* [2026-12-23, 14:38:59](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) - [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)
 * [2026-12-23, 14:20:08](https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
 * [2026-12-23, 12:54:55](https://lobste.rs/s/7ksczq/tree_biasing_fidget_bytecode) - [Tree biasing in the Fidget bytecode interpreter](https://mattkeeter.com/blog/2026-12-22-tree-biasing)
 * [2026-12-23, 12:49:15](https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.youtube.com/watch?v=Cz3uqZJfPNA)
