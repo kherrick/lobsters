@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-24, 15:44:49",
+      "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks"
+    ],
+    [
+      "Happy Holidays to you and all of your folks",
+      "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks"
+    ]
+  ],
+  [
+    [
       "2026-12-24, 15:13:31",
       "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0"
     ],
@@ -137,16 +147,6 @@
     [
       "Migrating off Gmail in 14 easy steps",
       "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 20:32:26",
-      "https://lobste.rs/s/pod7yi/beating_optimized_cuda_by_18_with"
-    ],
-    [
-      "Beating optimized CUDA by 18% with ordinary Rust",
-      "https://vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     ]
   ],
   [
