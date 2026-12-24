@@ -1,10 +1,10 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 13:23:53](https://lobste.rs/s/pct003/gram_3_8_0_released) - [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
 * [2026-12-24, 13:19:01](https://lobste.rs/s/vhwecq/unlocking_power_sqlite_with_coffi_jdk_22) - [Unlocking the power of SQLite with coffi (JDK 22 FFI)](https://www.youtube.com/watch?v=xZ8RDsTFksg)
 * [2026-12-24, 13:05:37](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015) - [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html)
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
-* [2026-12-24, 11:33:08](https://lobste.rs/s/u6xqh9/scene_web_series) - [The Scene web-series](https://archive.org/details/the_scene_season_1)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
 * [2026-12-24, 05:58:33](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly) - [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
 * [2026-12-24, 03:27:20](https://lobste.rs/s/3jxdg0/super_vga_edge_yesterday) - [Super VGA and the edge of yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
