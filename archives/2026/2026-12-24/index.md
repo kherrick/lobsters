@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 22:23:47](https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware) - [AI agents look a lot like malware](https://www.youtube.com/watch?v=YgsgyhA4LpU)
+* [2026-12-24, 22:22:00](https://lobste.rs/s/vzghrd/airdrop_me_if_you_can) - [AirDrop Me If You Can](https://calif.io/research/airdrop)
 * [2026-12-24, 20:23:55](https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective) - [TheA1200 from a power user's perspective](https://datagubbe.se/emu1200/)
 * [2026-12-24, 20:11:52](https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025) - [backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
