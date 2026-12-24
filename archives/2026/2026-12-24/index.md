@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 11:33:44](https://lobste.rs/s/lg98sw/database_theory_lean_dblib) - [Database theory in Lean · DBLib](https://databasetheory.github.io/DBLib/)
+* [2026-12-24, 11:33:08](https://lobste.rs/s/u6xqh9/scene_web_series) - [The Scene web-series](https://archive.org/details/the_scene_season_1)
 * [2026-12-24, 10:36:44](https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux) - [How do you do isolation on desktop Linux?](https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux)
 * [2026-12-24, 08:24:36](https://lobste.rs/s/c0q9uv/we_are_entering_software_singularity) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
