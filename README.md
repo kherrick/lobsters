@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 23:47:34](https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting) - [New Floating Point Parsing/Formatting Implementation](https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24)
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
 * [2026-12-24, 22:39:19](https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100) - [What if I told you Matrix can be 100% metadata private?](https://matrix.org/blog/2026/12/24/metadata-private-matrix/)
@@ -10,7 +11,6 @@
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
 * [2026-12-24, 15:13:31](https://lobste.rs/s/ccll5t/announcing_rust_1_101_0) - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 * [2026-12-24, 13:23:53](https://lobste.rs/s/pct003/gram_3_8_0_released) - [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
-* [2026-12-24, 13:19:01](https://lobste.rs/s/vhwecq/unlocking_power_sqlite_with_coffi_jdk_22) - [Unlocking the power of SQLite with coffi (JDK 22 FFI)](https://www.youtube.com/watch?v=xZ8RDsTFksg)
 * [2026-12-24, 13:05:37](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015) - [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html)
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
