@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 14:26:55](https://lobste.rs/s/qllqam/can_you_slop_out_high_assurance) - [Can You Slop Out High-Assurance Cryptography?](https://mrosenberg.pub/blog/cryptoslop/)
 * [2026-12-24, 13:23:53](https://lobste.rs/s/pct003/gram_3_8_0_released) - [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
 * [2026-12-24, 13:19:01](https://lobste.rs/s/vhwecq/unlocking_power_sqlite_with_coffi_jdk_22) - [Unlocking the power of SQLite with coffi (JDK 22 FFI)](https://www.youtube.com/watch?v=xZ8RDsTFksg)
 * [2026-12-24, 13:05:37](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015) - [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html)
@@ -24,7 +25,6 @@
 * [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
-* [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 
 ## [Archives](archives/index.md)
 
