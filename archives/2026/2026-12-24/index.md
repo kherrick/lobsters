@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 * [2026-12-24, 11:33:44](https://lobste.rs/s/lg98sw/database_theory_lean_dblib) - [Database theory in Lean · DBLib](https://databasetheory.github.io/DBLib/)
 * [2026-12-24, 11:33:08](https://lobste.rs/s/u6xqh9/scene_web_series) - [The Scene web-series](https://archive.org/details/the_scene_season_1)
 * [2026-12-24, 10:36:44](https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux) - [How do you do isolation on desktop Linux?](https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux)
