@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 13:19:01](https://lobste.rs/s/vhwecq/unlocking_power_sqlite_with_coffi_jdk_22) - [Unlocking the power of SQLite with coffi (JDK 22 FFI)](https://www.youtube.com/watch?v=xZ8RDsTFksg)
 * [2026-12-24, 13:05:37](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015) - [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html)
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
@@ -19,7 +20,6 @@
 * [2026-12-23, 17:31:31](https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 * [2026-12-23, 14:38:59](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports) - [Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)
 * [2026-12-23, 14:20:08](https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
-* [2026-12-23, 12:49:15](https://lobste.rs/s/qnqjwa/so_i_rewrote_my_game_c3) - [So, I rewrote my game in C3](https://www.youtube.com/watch?v=Cz3uqZJfPNA)
 * [2026-12-23, 05:52:57](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
