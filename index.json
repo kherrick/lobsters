@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-24, 08:24:36",
-      "https://lobste.rs/s/c0q9uv/we_are_entering_software_singularity"
-    ],
-    [
-      "We are entering the software singularity",
-      "https://borischerny.com/ai/2026/12/21/software-singularity.html"
-    ]
-  ],
-  [
-    [
       "2026-12-24, 08:18:22",
       "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its"
     ],
@@ -207,6 +197,16 @@
     [
       "why c can get away with incomplete arrays being a \"real type\" but hare can't",
       "https://sebsite.pw/w/20260910-incompletearrays.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-23, 03:05:40",
+      "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms"
+    ],
+    [
+      "Fast ISO Week Date Algorithms",
+      "https://www.benjoffe.com/fast-iso-week-date"
     ]
   ],
   [
