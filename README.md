@@ -7,6 +7,7 @@
 * [2026-12-24, 13:05:37](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015) - [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html)
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
+* [2026-12-24, 11:33:44](https://lobste.rs/s/lg98sw/database_theory_lean_dblib) - [Database theory in Lean · DBLib](https://databasetheory.github.io/DBLib/)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
 * [2026-12-24, 05:58:33](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly) - [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
 * [2026-12-24, 03:27:20](https://lobste.rs/s/3jxdg0/super_vga_edge_yesterday) - [Super VGA and the edge of yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
@@ -23,7 +24,6 @@
 * [2026-12-23, 14:20:08](https://lobste.rs/s/wpz5w2/predictive_store_forwarding_on_zen_3) - [Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)
 * [2026-12-23, 05:52:57](https://lobste.rs/s/z1mpzo/disproof_flagship_hypothesis_leaves) - [Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)
 * [2026-12-23, 05:12:05](https://lobste.rs/s/ydk2zi/why_c_can_get_away_with_incomplete_arrays) - [why c can get away with incomplete arrays being a \"real type\" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)
-* [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 
 ## [Archives](archives/index.md)
