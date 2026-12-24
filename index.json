@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-24, 11:49:05",
+      "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
+    ],
+    [
+      "Futhark 1.0 released",
+      "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html"
+    ]
+  ],
+  [
+    [
       "2026-12-24, 11:33:44",
       "https://lobste.rs/s/lg98sw/database_theory_lean_dblib"
     ],
@@ -197,16 +207,6 @@
     [
       "why c can get away with incomplete arrays being a \"real type\" but hare can't",
       "https://sebsite.pw/w/20260910-incompletearrays.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 03:05:40",
-      "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms"
-    ],
-    [
-      "Fast ISO Week Date Algorithms",
-      "https://www.benjoffe.com/fast-iso-week-date"
     ]
   ],
   [
