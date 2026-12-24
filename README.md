@@ -1,7 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
-* [2026-12-24, 11:33:44](https://lobste.rs/s/lg98sw/database_theory_lean_dblib) - [Database theory in Lean · DBLib](https://databasetheory.github.io/DBLib/)
 * [2026-12-24, 11:33:08](https://lobste.rs/s/u6xqh9/scene_web_series) - [The Scene web-series](https://archive.org/details/the_scene_season_1)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
 * [2026-12-24, 05:58:33](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly) - [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
