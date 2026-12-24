@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-24, 23:47:34",
+      "https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting"
+    ],
+    [
+      "New Floating Point Parsing/Formatting Implementation",
+      "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24"
+    ]
+  ],
+  [
+    [
       "2026-12-24, 23:17:34",
       "https://lobste.rs/s/dwk7u1/roc_is_sans_io"
     ],
@@ -97,16 +107,6 @@
     [
       "Gram 3.8.0 released",
       "https://gram-editor.com/posts/release-3.8.0/"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 13:19:01",
-      "https://lobste.rs/s/vhwecq/unlocking_power_sqlite_with_coffi_jdk_22"
-    ],
-    [
-      "Unlocking the power of SQLite with coffi (JDK 22 FFI)",
-      "https://www.youtube.com/watch?v=xZ8RDsTFksg"
     ]
   ],
   [
