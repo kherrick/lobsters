@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-24](index.md)
 
+* [2026-12-24, 10:36:44](https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux) - [How do you do isolation on desktop Linux?](https://lobste.rs/s/yapj15/how_do_you_do_isolation_on_desktop_linux)
 * [2026-12-24, 08:24:36](https://lobste.rs/s/c0q9uv/we_are_entering_software_singularity) - [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
 * [2026-12-24, 07:53:44](https://lobste.rs/s/o3cfzh/wails_v3_2_0_fluidui_constructor) - [Wails v3.2.0: FluidUI and Constructor](https://wails.io/blog/wails-v3-2-released/)
