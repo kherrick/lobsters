@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 22:39:19](https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100) - [What if I told you Matrix can be 100% metadata private?](https://matrix.org/blog/2026/12/24/metadata-private-matrix/)
 * [2026-12-24, 22:23:47](https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware) - [AI agents look a lot like malware](https://www.youtube.com/watch?v=YgsgyhA4LpU)
 * [2026-12-24, 22:22:00](https://lobste.rs/s/vzghrd/airdrop_me_if_you_can) - [AirDrop Me If You Can](https://calif.io/research/airdrop)
 * [2026-12-24, 20:23:55](https://lobste.rs/s/de2kev/thea1200_from_power_user_s_perspective) - [TheA1200 from a power user's perspective](https://datagubbe.se/emu1200/)
@@ -13,7 +14,6 @@
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
 * [2026-12-24, 05:58:33](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly) - [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
-* [2026-12-24, 03:27:20](https://lobste.rs/s/3jxdg0/super_vga_edge_yesterday) - [Super VGA and the edge of yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
 * [2026-12-24, 01:50:45](https://lobste.rs/s/xertbr/if_you_give_module_subtype) - [If You Give a Module a Subtype](https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html)
 * [2026-12-24, 01:45:53](https://lobste.rs/s/rcikmo/standing_on_shoulders_giants) - [Standing on the shoulders of giants](https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/)
 * [2026-12-23, 21:12:05](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps) - [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
