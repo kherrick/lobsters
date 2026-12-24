@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 05:52:15](https://lobste.rs/s/o2frhv/keeping_track_intent_ai_generated_code) - [Keeping track of intent in AI-generated code](https://dlants.me/intents.html)
 * [2026-12-24, 03:27:20](https://lobste.rs/s/3jxdg0/super_vga_edge_yesterday) - [Super VGA and the edge of yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
 * [2026-12-24, 02:10:27](https://lobste.rs/s/4pd2lq/idno_2_0_community_platform_for_modern) - [Idno 2.0: A community platform for the modern open web](https://werd.io/introducing-idno-2-0/)
 * [2026-12-24, 01:50:45](https://lobste.rs/s/xertbr/if_you_give_module_subtype) - [If You Give a Module a Subtype](https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html)
@@ -23,7 +24,6 @@
 * [2026-12-23, 03:02:59](https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet) - [Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
-* [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 
 ## [Archives](archives/index.md)
