@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-24, 01:50:45](https://lobste.rs/s/xertbr/if_you_give_module_subtype) - [If You Give a Module a Subtype](https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html)
+* [2026-12-24, 02:10:27](https://lobste.rs/s/4pd2lq/idno_2_0_community_platform_for_modern) - [Idno 2.0: A community platform for the modern open web](https://werd.io/introducing-idno-2-0/)
 * [2026-12-24, 01:45:53](https://lobste.rs/s/rcikmo/standing_on_shoulders_giants) - [Standing on the shoulders of giants](https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/)
 * [2026-12-23, 21:50:56](https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives) - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
 * [2026-12-23, 21:12:05](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps) - [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
