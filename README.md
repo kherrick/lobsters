@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
 * [2026-12-24, 03:27:20](https://lobste.rs/s/3jxdg0/super_vga_edge_yesterday) - [Super VGA and the edge of yesterday](https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/)
+* [2026-12-24, 02:10:27](https://lobste.rs/s/4pd2lq/idno_2_0_community_platform_for_modern) - [Idno 2.0: A community platform for the modern open web](https://werd.io/introducing-idno-2-0/)
 * [2026-12-24, 01:50:45](https://lobste.rs/s/xertbr/if_you_give_module_subtype) - [If You Give a Module a Subtype](https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html)
 * [2026-12-24, 01:45:53](https://lobste.rs/s/rcikmo/standing_on_shoulders_giants) - [Standing on the shoulders of giants](https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/)
 * [2026-12-23, 21:50:56](https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives) - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
@@ -24,7 +25,6 @@
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
-* [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 
 ## [Archives](archives/index.md)
 
