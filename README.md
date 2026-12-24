@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-24, 01:45:53](https://lobste.rs/s/rcikmo/standing_on_shoulders_giants) - [Standing on the shoulders of giants](https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/)
 * [2026-12-23, 21:50:56](https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives) - [An 8-year-old Linux kernel flaw gives attackers root access](https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/)
 * [2026-12-23, 21:12:05](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps) - [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
 * [2026-12-23, 20:32:26](https://lobste.rs/s/pod7yi/beating_optimized_cuda_by_18_with) - [Beating optimized CUDA by 18% with ordinary Rust](https://vectorware.com/blog/beating-cuda-with-ordinary-rust/)
@@ -20,7 +21,6 @@
 * [2026-12-22, 21:30:20](https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted) - [Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)
 * [2026-12-22, 18:05:54](https://lobste.rs/s/pejtxv/rising_cost_securing_hyper) - [The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)
 * [2026-12-22, 17:46:14](https://lobste.rs/s/c3miur/farewell_etaoin_shrdlu_last_day_hot_metal) - [Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)](https://vimeo.com/127605643)
-* [2026-12-22, 14:51:38](https://lobste.rs/s/mywfba/2027_will_be_pivotal_year_for_rust) - [2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)
 * [2026-12-22, 10:59:44](https://lobste.rs/s/azcrgi/ai_programming_languages_theory) - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)
 * [2026-12-22, 10:13:44](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives) - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/)
 * [2026-12-22, 05:42:17](https://lobste.rs/s/givqzm/joy_missing_out) - [The Joy of Missing Out](https://luminousmen.com/post/the-joy-of-missing-out/)
