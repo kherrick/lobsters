@@ -16,6 +16,7 @@
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
 * [2026-12-24, 22:39:19](https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100) - [What if I told you Matrix can be 100% metadata private?](https://matrix.org/blog/2026/12/24/metadata-private-matrix/)
+* [2026-12-24, 22:23:47](https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware) - [AI agents look a lot like malware](https://www.youtube.com/watch?v=YgsgyhA4LpU)
 * [2026-12-24, 22:22:00](https://lobste.rs/s/vzghrd/airdrop_me_if_you_can) - [AirDrop Me If You Can](https://calif.io/research/airdrop)
 * [2026-12-24, 20:11:52](https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025) - [backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
@@ -24,7 +25,6 @@
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
-* [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
 
 ## [Archives](archives/index.md)
 
