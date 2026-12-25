@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 01:08:51](https://lobste.rs/s/ejmvgc/getting_started_with_open_models) - [Getting started with open models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
 * [2026-12-24, 23:47:34](https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting) - [New Floating Point Parsing/Formatting Implementation](https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24)
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
@@ -17,7 +18,6 @@
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
 * [2026-12-24, 05:58:33](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly) - [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
 * [2026-12-24, 01:50:45](https://lobste.rs/s/xertbr/if_you_give_module_subtype) - [If You Give a Module a Subtype](https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html)
-* [2026-12-24, 01:45:53](https://lobste.rs/s/rcikmo/standing_on_shoulders_giants) - [Standing on the shoulders of giants](https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/)
 * [2026-12-23, 21:12:05](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps) - [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
 * [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
 * [2026-12-23, 19:59:45](https://lobste.rs/s/e22jbw/paged_out_issue_10) - [Paged Out! Issue #10](https://pagedout.institute/download/PagedOut_010.pdf)
