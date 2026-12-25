@@ -1,7 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 04:55:09](https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0) - [Writing an ASan Runtime in Zig #0](https://dzfrias.dev/blog/asan-zig-0/)
 * [2026-12-25, 03:20:52](https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis) - [Scheme Index (R7RS large + SRFIs)](https://scheme-index.aartaka.me/r7rs_all.html)
-* [2026-12-25, 02:58:35](https://lobste.rs/s/gblpaf/anacron_was_backdoored_what_now) - [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 * [2026-12-25, 02:30:13](https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde) - [New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix](https://www.phoronix.com/news/KDE-Tokamak-Design-Style)
 * [2026-12-24, 23:47:34](https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting) - [New Floating Point Parsing/Formatting Implementation](https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24)
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
