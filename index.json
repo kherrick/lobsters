@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-25, 05:03:31",
+      "https://lobste.rs/s/zkkjzg/irc_docs_links"
+    ],
+    [
+      "IRC docs and links",
+      "https://ircdocs.horse/"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 04:55:09",
       "https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0"
     ],
@@ -237,16 +247,6 @@
     [
       "What the hell happened to SkyMall's IP addresses?",
       "https://quin.fyi/posts/skymall.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-23, 14:38:59",
-      "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
-    ],
-    [
-      "Please just email me security reports",
-      "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports"
     ]
   ]
 ]
