@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-25, 18:02:55",
+      "https://lobste.rs/s/psr9vz/dev_mystery_hunt"
+    ],
+    [
+      "Dev Mystery Hunt",
+      "https://www.youtube.com/watch?v=GLnhonvVacE"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 17:32:22",
       "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language"
     ],
@@ -237,16 +247,6 @@
     [
       "Futhark 1.0 released",
       "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 08:18:22",
-      "https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its"
-    ],
-    [
-      "Lock SSH keys to your laptop by using its Trusted Platform Module",
-      "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html"
     ]
   ]
 ]
