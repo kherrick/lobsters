@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 15:02:41](https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver) - [Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)
 * [2026-12-25, 13:56:29](https://lobste.rs/s/nzyzma/ruby_4_1_0_released) - [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
 * [2026-12-25, 12:41:56](https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go) - [Distrobox 2.0.0 released (rewritten in Go)](https://www.phoronix.com/news/Distrobox-2.0-Released)
 * [2026-12-25, 11:55:38](https://lobste.rs/s/oyfp7p/i_built_live_commentator_for_my_kids_table) - [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/)
@@ -22,7 +23,6 @@
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
-* [2026-12-24, 05:58:33](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly) - [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
 * [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
 * [2026-12-23, 17:31:31](https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 
