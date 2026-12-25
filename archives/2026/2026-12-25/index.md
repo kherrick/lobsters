@@ -4,4 +4,5 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 02:30:13](https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde) - [New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix](https://www.phoronix.com/news/KDE-Tokamak-Design-Style)
 * [2026-12-25, 01:08:51](https://lobste.rs/s/ejmvgc/getting_started_with_open_models) - [Getting started with open models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
