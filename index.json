@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-25, 15:02:41",
+      "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver"
+    ],
+    [
+      "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+      "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 13:56:29",
       "https://lobste.rs/s/nzyzma/ruby_4_1_0_released"
     ],
@@ -217,16 +227,6 @@
     [
       "Lock SSH keys to your laptop by using its Trusted Platform Module",
       "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 05:58:33",
-      "https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly"
-    ],
-    [
-      "Hundreds of papers include randomly generated data (follow-up)",
-      "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/"
     ]
   ],
   [
