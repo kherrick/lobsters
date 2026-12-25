@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-25, 01:08:51",
+      "https://lobste.rs/s/ejmvgc/getting_started_with_open_models"
+    ],
+    [
+      "Getting started with open models",
+      "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+    ]
+  ],
+  [
+    [
       "2026-12-24, 23:47:34",
       "https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting"
     ],
@@ -167,16 +177,6 @@
     [
       "If You Give a Module a Subtype",
       "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 01:45:53",
-      "https://lobste.rs/s/rcikmo/standing_on_shoulders_giants"
-    ],
-    [
-      "Standing on the shoulders of giants",
-      "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/"
     ]
   ],
   [
