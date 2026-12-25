@@ -1,9 +1,9 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 02:58:35](https://lobste.rs/s/gblpaf/anacron_was_backdoored_what_now) - [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 * [2026-12-25, 02:30:13](https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde) - [New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix](https://www.phoronix.com/news/KDE-Tokamak-Design-Style)
 * [2026-12-24, 23:47:34](https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting) - [New Floating Point Parsing/Formatting Implementation](https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24)
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
-* [2026-12-24, 22:50:33](https://lobste.rs/s/lawhyh/day_mathematics_changed_ai_crisis_alain) - [The day mathematics changed: the AI crisis - Alain Goriely](https://www.youtube.com/watch?v=gnOr9TbViPk)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
 * [2026-12-24, 22:39:19](https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100) - [What if I told you Matrix can be 100% metadata private?](https://matrix.org/blog/2026/12/24/metadata-private-matrix/)
 * [2026-12-24, 22:23:47](https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware) - [AI agents look a lot like malware](https://www.youtube.com/watch?v=YgsgyhA4LpU)
