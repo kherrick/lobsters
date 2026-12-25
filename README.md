@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 13:56:29](https://lobste.rs/s/nzyzma/ruby_4_1_0_released) - [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
 * [2026-12-25, 12:41:56](https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go) - [Distrobox 2.0.0 released (rewritten in Go)](https://www.phoronix.com/news/Distrobox-2.0-Released)
 * [2026-12-25, 11:55:38](https://lobste.rs/s/oyfp7p/i_built_live_commentator_for_my_kids_table) - [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/)
 * [2026-12-25, 08:41:55](https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me) - [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
@@ -18,7 +19,6 @@
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
 * [2026-12-24, 15:13:31](https://lobste.rs/s/ccll5t/announcing_rust_1_101_0) - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 * [2026-12-24, 13:23:53](https://lobste.rs/s/pct003/gram_3_8_0_released) - [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
-* [2026-12-24, 13:05:37](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015) - [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html)
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 * [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
