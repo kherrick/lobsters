@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 07:32:57](https://lobste.rs/s/folnqa/zerotier_data_security_incident) - [ZeroTier data security incident](https://status.zerotier.com/posts/details/PEAUZTB)
 * [2026-12-25, 05:03:31](https://lobste.rs/s/zkkjzg/irc_docs_links) - [IRC docs and links](https://ircdocs.horse/)
 * [2026-12-25, 04:55:09](https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0) - [Writing an ASan Runtime in Zig #0](https://dzfrias.dev/blog/asan-zig-0/)
 * [2026-12-25, 03:20:52](https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis) - [Scheme Index (R7RS large + SRFIs)](https://scheme-index.aartaka.me/r7rs_all.html)

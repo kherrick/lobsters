@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 07:32:57](https://lobste.rs/s/folnqa/zerotier_data_security_incident) - [ZeroTier data security incident](https://status.zerotier.com/posts/details/PEAUZTB)
 * [2026-12-25, 05:03:31](https://lobste.rs/s/zkkjzg/irc_docs_links) - [IRC docs and links](https://ircdocs.horse/)
 * [2026-12-25, 04:55:09](https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0) - [Writing an ASan Runtime in Zig #0](https://dzfrias.dev/blog/asan-zig-0/)
 * [2026-12-25, 03:20:52](https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis) - [Scheme Index (R7RS large + SRFIs)](https://scheme-index.aartaka.me/r7rs_all.html)
@@ -22,7 +23,6 @@
 * [2026-12-24, 05:58:33](https://lobste.rs/s/w6ry5b/hundreds_papers_include_randomly) - [Hundreds of papers include randomly generated data (follow-up)](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)
 * [2026-12-23, 21:12:05](https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps) - [Migrating off Gmail in 14 easy steps](https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html)
 * [2026-12-23, 20:00:34](https://lobste.rs/s/s1pwtn/shellvetica_font_operating_system) - [The Shellvetica Font Operating System](https://eieio.games/shellvetica/)
-* [2026-12-23, 19:59:45](https://lobste.rs/s/e22jbw/paged_out_issue_10) - [Paged Out! Issue #10](https://pagedout.institute/download/PagedOut_010.pdf)
 * [2026-12-23, 18:58:47](https://lobste.rs/s/q0miir/radicle_1_11_0) - [Radicle 1.11.0](https://radicle.dev/2026/12/23/radicle-1.11.0.html)
 * [2026-12-23, 17:31:31](https://lobste.rs/s/92kjv2/what_hell_happened_skymall_s_ip_addresses) - [What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 
