@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 18:02:55](https://lobste.rs/s/psr9vz/dev_mystery_hunt) - [Dev Mystery Hunt](https://www.youtube.com/watch?v=GLnhonvVacE)
 * [2026-12-25, 17:32:22](https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language) - [What makes a Quantum Programming Language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
 * [2026-12-25, 16:41:37](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend)
 * [2026-12-25, 15:10:08](https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix) - [The Grug Brained AI-Developer: An LLM appendix](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)

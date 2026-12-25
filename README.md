@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 18:02:55](https://lobste.rs/s/psr9vz/dev_mystery_hunt) - [Dev Mystery Hunt](https://www.youtube.com/watch?v=GLnhonvVacE)
 * [2026-12-25, 17:32:22](https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language) - [What makes a Quantum Programming Language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
 * [2026-12-25, 16:41:37](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend)
 * [2026-12-25, 15:10:08](https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix) - [The Grug Brained AI-Developer: An LLM appendix](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
@@ -24,7 +25,6 @@
 * [2026-12-24, 13:23:53](https://lobste.rs/s/pct003/gram_3_8_0_released) - [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
 * [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
-* [2026-12-24, 08:18:22](https://lobste.rs/s/wtxxgm/lock_ssh_keys_your_laptop_by_using_its) - [Lock SSH keys to your laptop by using its Trusted Platform Module](https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html)
 
 ## [Archives](archives/index.md)
 
