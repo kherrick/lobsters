@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-25](index.md)
 
+* [2026-12-25, 08:41:55](https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me) - [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
 * [2026-12-25, 07:32:57](https://lobste.rs/s/folnqa/zerotier_data_security_incident) - [ZeroTier data security incident](https://status.zerotier.com/posts/details/PEAUZTB)
 * [2026-12-25, 05:03:31](https://lobste.rs/s/zkkjzg/irc_docs_links) - [IRC docs and links](https://ircdocs.horse/)
 * [2026-12-25, 04:55:09](https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0) - [Writing an ASan Runtime in Zig #0](https://dzfrias.dev/blog/asan-zig-0/)
