@@ -1,11 +1,11 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-25, 17:32:22](https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language) - [What makes a Quantum Programming Language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
 * [2026-12-25, 16:41:37](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend)
 * [2026-12-25, 15:10:08](https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix) - [The Grug Brained AI-Developer: An LLM appendix](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 * [2026-12-25, 15:02:41](https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver) - [Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)
 * [2026-12-25, 13:56:29](https://lobste.rs/s/nzyzma/ruby_4_1_0_released) - [Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/)
 * [2026-12-25, 12:41:56](https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go) - [Distrobox 2.0.0 released (rewritten in Go)](https://www.phoronix.com/news/Distrobox-2.0-Released)
-* [2026-12-25, 11:55:38](https://lobste.rs/s/oyfp7p/i_built_live_commentator_for_my_kids_table) - [I built a live commentator for my kids' table hockey game](https://simedw.com/2026/12/23/tinyrink-ice-hockey/)
 * [2026-12-25, 08:41:55](https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me) - [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
 * [2026-12-25, 07:32:57](https://lobste.rs/s/folnqa/zerotier_data_security_incident) - [ZeroTier data security incident](https://status.zerotier.com/posts/details/PEAUZTB)
 * [2026-12-25, 05:03:31](https://lobste.rs/s/zkkjzg/irc_docs_links) - [IRC docs and links](https://ircdocs.horse/)
