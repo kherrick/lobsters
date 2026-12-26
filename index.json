@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-26, 09:41:11",
+      "https://lobste.rs/s/abnuoo/c3_0_8_7_released"
+    ],
+    [
+      "C3 0.8.7 Released",
+      "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/"
+    ]
+  ],
+  [
+    [
       "2026-12-26, 04:51:38",
       "https://lobste.rs/s/rxkhqz/handwritten_digit_recognition"
     ],
@@ -157,16 +167,6 @@
     [
       "New \"Tokamak\" Visual Style Shown For KDE Plasma",
       "https://www.phoronix.com/news/KDE-Tokamak-Design-Style"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 23:47:34",
-      "https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting"
-    ],
-    [
-      "New Floating Point Parsing/Formatting Implementation",
-      "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24"
     ]
   ],
   [
