@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 22:02:16](https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for) - [CLF: A Dependent Logical Framework for Concurrent Computations (2004)](https://www.cs.cmu.edu/~fp/papers/clf04.pdf)
 * [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 19:28:34](https://lobste.rs/s/qfjprq/protocol_for_malleable_software) - [A protocol for malleable software](https://stevekrouse.com/fabric)
 * [2026-12-26, 18:56:00](https://lobste.rs/s/mgqnsc/building_skateboard_talks_trash_when_you) - [Building A Skateboard That Talks Trash When You Don’t Land Your Tricks](https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/)
