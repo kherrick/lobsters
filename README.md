@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-26, 19:28:34](https://lobste.rs/s/qfjprq/protocol_for_malleable_software) - [A protocol for malleable software](https://stevekrouse.com/fabric)
+* [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 18:56:00](https://lobste.rs/s/mgqnsc/building_skateboard_talks_trash_when_you) - [Building A Skateboard That Talks Trash When You Don’t Land Your Tricks](https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/)
 * [2026-12-26, 16:40:00](https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case) - [My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
 * [2026-12-26, 15:50:37](https://lobste.rs/s/ggkpun/moonotype_font_runs_lua) - [Moonotype, a font that runs Lua](https://moonotype.jross.dev/)
