@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-26, 14:42:59](https://lobste.rs/s/fabg4b/end_era) - [End Of An Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 * [2026-12-26, 14:38:31](https://lobste.rs/s/b4uvul/how_bart_works) - [How BART works](https://gaissmai.github.io/bart/)
 * [2026-12-26, 13:41:39](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site) - [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/)
 * [2026-12-26, 11:55:25](https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning) - [10-411: Compilers for Machine Learning](https://10-411.com/)
@@ -17,7 +18,6 @@
 * [2026-12-25, 12:41:56](https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go) - [Distrobox 2.0.0 released (rewritten in Go)](https://www.phoronix.com/news/Distrobox-2.0-Released)
 * [2026-12-25, 08:41:55](https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me) - [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
 * [2026-12-25, 05:03:31](https://lobste.rs/s/zkkjzg/irc_docs_links) - [IRC docs and links](https://ircdocs.horse/)
-* [2026-12-25, 04:55:09](https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0) - [Writing an ASan Runtime in Zig #0](https://dzfrias.dev/blog/asan-zig-0/)
 * [2026-12-25, 02:30:13](https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde) - [New \"Tokamak\" Visual Style Shown For KDE Plasma](https://www.phoronix.com/news/KDE-Tokamak-Design-Style)
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
