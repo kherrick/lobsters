@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-26, 04:51:38](https://lobste.rs/s/rxkhqz/handwritten_digit_recognition) - [Handwritten Digit Recognition](https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition)
 * [2026-12-26, 04:50:51](https://lobste.rs/s/nwenxs/comparing_parallel_functional_array) - [Comparing parallel functional array languages: Programming and performance](https://www.sciencedirect.com/science/article/pii/S074373152600153X)
 * [2026-12-26, 04:30:05](https://lobste.rs/s/dxvhd8/freenet_1_0) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 18:02:55](https://lobste.rs/s/psr9vz/dev_mystery_hunt) - [Dev Mystery Hunt](https://www.youtube.com/watch?v=GLnhonvVacE)
@@ -19,7 +20,6 @@
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
 * [2026-12-24, 22:39:19](https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100) - [What if I told you Matrix can be 100% metadata private?](https://matrix.org/blog/2026/12/24/metadata-private-matrix/)
-* [2026-12-24, 22:22:00](https://lobste.rs/s/vzghrd/airdrop_me_if_you_can) - [AirDrop Me If You Can](https://calif.io/research/airdrop)
 * [2026-12-24, 20:11:52](https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025) - [backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
 * [2026-12-24, 15:13:31](https://lobste.rs/s/ccll5t/announcing_rust_1_101_0) - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
