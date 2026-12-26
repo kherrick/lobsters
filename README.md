@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-26, 01:18:35](https://lobste.rs/s/v3au4k/how_influence_your_coworker_s_agents) - [How to influence your coworker’s agents](https://sitong.dev/writing/how-to-influence-your-coworkers-agents)
 * [2026-12-25, 19:09:07](https://lobste.rs/s/tkjxz5/jolt_gpu_kernels_native_region_subset_on) - [Jolt GPU kernels: the native region subset on a GPU](https://yogthos.net/posts/2026-12-25-gpu-kernels.html)
 * [2026-12-25, 18:02:55](https://lobste.rs/s/psr9vz/dev_mystery_hunt) - [Dev Mystery Hunt](https://www.youtube.com/watch?v=GLnhonvVacE)
 * [2026-12-25, 17:32:22](https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language) - [What makes a Quantum Programming Language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
@@ -23,7 +24,6 @@
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
 * [2026-12-24, 15:13:31](https://lobste.rs/s/ccll5t/announcing_rust_1_101_0) - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 * [2026-12-24, 13:23:53](https://lobste.rs/s/pct003/gram_3_8_0_released) - [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
-* [2026-12-24, 13:03:34](https://lobste.rs/s/zofm3d/mgba_0_11_0) - [mGBA 0.11.0](https://mgba.io/2026/12/23/mgba-0.11.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 
 ## [Archives](archives/index.md)
