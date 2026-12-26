@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-26, 16:40:00",
+      "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case"
+    ],
+    [
+      "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
+    ]
+  ],
+  [
+    [
       "2026-12-26, 15:50:37",
       "https://lobste.rs/s/ggkpun/moonotype_font_runs_lua"
     ],
@@ -157,16 +167,6 @@
     [
       "Ruby 4.1.0 Released",
       "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 12:41:56",
-      "https://lobste.rs/s/ybywia/distrobox_2_0_0_released_rewritten_go"
-    ],
-    [
-      "Distrobox 2.0.0 released (rewritten in Go)",
-      "https://www.phoronix.com/news/Distrobox-2.0-Released"
     ]
   ],
   [
