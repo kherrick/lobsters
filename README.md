@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-26, 10:22:50](https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly) - [Static site hosting, only slightly overengineered](https://overengineer.dev/blog/2026/12/26/static-site-hosting/)
 * [2026-12-26, 09:41:11](https://lobste.rs/s/abnuoo/c3_0_8_7_released) - [C3 0.8.7 Released](https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/)
 * [2026-12-26, 04:51:38](https://lobste.rs/s/rxkhqz/handwritten_digit_recognition) - [Handwritten Digit Recognition](https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition)
 * [2026-12-26, 04:50:51](https://lobste.rs/s/nwenxs/comparing_parallel_functional_array) - [Comparing parallel functional array languages: Programming and performance](https://www.sciencedirect.com/science/article/pii/S074373152600153X)
@@ -23,7 +24,6 @@
 * [2026-12-24, 20:11:52](https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025) - [backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
 * [2026-12-24, 15:13:31](https://lobste.rs/s/ccll5t/announcing_rust_1_101_0) - [Announcing Rust 1.101.0](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
-* [2026-12-24, 13:23:53](https://lobste.rs/s/pct003/gram_3_8_0_released) - [Gram 3.8.0 released](https://gram-editor.com/posts/release-3.8.0/)
 * [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 
 ## [Archives](archives/index.md)
