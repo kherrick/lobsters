@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 09:41:11](https://lobste.rs/s/abnuoo/c3_0_8_7_released) - [C3 0.8.7 Released](https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/)
 * [2026-12-26, 04:51:38](https://lobste.rs/s/rxkhqz/handwritten_digit_recognition) - [Handwritten Digit Recognition](https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition)
 * [2026-12-26, 04:50:51](https://lobste.rs/s/nwenxs/comparing_parallel_functional_array) - [Comparing parallel functional array languages: Programming and performance](https://www.sciencedirect.com/science/article/pii/S074373152600153X)
 * [2026-12-26, 04:30:05](https://lobste.rs/s/dxvhd8/freenet_1_0) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)

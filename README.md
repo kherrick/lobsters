@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-26, 09:41:11](https://lobste.rs/s/abnuoo/c3_0_8_7_released) - [C3 0.8.7 Released](https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/)
 * [2026-12-26, 04:51:38](https://lobste.rs/s/rxkhqz/handwritten_digit_recognition) - [Handwritten Digit Recognition](https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition)
 * [2026-12-26, 04:50:51](https://lobste.rs/s/nwenxs/comparing_parallel_functional_array) - [Comparing parallel functional array languages: Programming and performance](https://www.sciencedirect.com/science/article/pii/S074373152600153X)
 * [2026-12-26, 04:30:05](https://lobste.rs/s/dxvhd8/freenet_1_0) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
@@ -16,7 +17,6 @@
 * [2026-12-25, 04:55:09](https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0) - [Writing an ASan Runtime in Zig #0](https://dzfrias.dev/blog/asan-zig-0/)
 * [2026-12-25, 03:20:52](https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis) - [Scheme Index (R7RS large + SRFIs)](https://scheme-index.aartaka.me/r7rs_all.html)
 * [2026-12-25, 02:30:13](https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde) - [New \"Tokamak\" Visual Style Shown For KDE Plasma](https://www.phoronix.com/news/KDE-Tokamak-Design-Style)
-* [2026-12-24, 23:47:34](https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting) - [New Floating Point Parsing/Formatting Implementation](https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24)
 * [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
 * [2026-12-24, 22:39:19](https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100) - [What if I told you Matrix can be 100% metadata private?](https://matrix.org/blog/2026/12/24/metadata-private-matrix/)
