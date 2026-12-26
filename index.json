@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-26, 14:42:59",
+      "https://lobste.rs/s/fabg4b/end_era"
+    ],
+    [
+      "End Of An Era",
+      "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
+    ]
+  ],
+  [
+    [
       "2026-12-26, 14:38:31",
       "https://lobste.rs/s/b4uvul/how_bart_works"
     ],
@@ -167,16 +177,6 @@
     [
       "IRC docs and links",
       "https://ircdocs.horse/"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 04:55:09",
-      "https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0"
-    ],
-    [
-      "Writing an ASan Runtime in Zig #0",
-      "https://dzfrias.dev/blog/asan-zig-0/"
     ]
   ],
   [
