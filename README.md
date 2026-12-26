@@ -2,6 +2,7 @@
 
 * [2026-12-26, 22:02:16](https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for) - [CLF: A Dependent Logical Framework for Concurrent Computations (2004)](https://www.cs.cmu.edu/~fp/papers/clf04.pdf)
 * [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
+* [2026-12-26, 19:28:34](https://lobste.rs/s/qfjprq/protocol_for_malleable_software) - [A protocol for malleable software](https://stevekrouse.com/fabric)
 * [2026-12-26, 18:56:00](https://lobste.rs/s/mgqnsc/building_skateboard_talks_trash_when_you) - [Building A Skateboard That Talks Trash When You Don’t Land Your Tricks](https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/)
 * [2026-12-26, 16:40:00](https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case) - [My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
 * [2026-12-26, 15:50:37](https://lobste.rs/s/ggkpun/moonotype_font_runs_lua) - [Moonotype, a font that runs Lua](https://moonotype.jross.dev/)
@@ -15,7 +16,6 @@
 * [2026-12-26, 04:50:51](https://lobste.rs/s/nwenxs/comparing_parallel_functional_array) - [Comparing parallel functional array languages: Programming and performance](https://www.sciencedirect.com/science/article/pii/S074373152600153X)
 * [2026-12-26, 04:30:05](https://lobste.rs/s/dxvhd8/freenet_1_0) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 18:02:55](https://lobste.rs/s/psr9vz/dev_mystery_hunt) - [Dev Mystery Hunt](https://www.youtube.com/watch?v=GLnhonvVacE)
-* [2026-12-25, 17:32:22](https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language) - [What makes a Quantum Programming Language?](https://abhamra.com/blog/what-makes-a-quantum-pl/)
 * [2026-12-25, 16:41:37](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend)
 * [2026-12-25, 15:10:08](https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix) - [The Grug Brained AI-Developer: An LLM appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 * [2026-12-25, 15:02:41](https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver) - [Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)
