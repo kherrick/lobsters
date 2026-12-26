@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-26, 15:02:29",
+      "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
+    ],
+    [
+      "Glibc cbrt is not monotonic",
+      "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+    ]
+  ],
+  [
+    [
       "2026-12-26, 14:42:59",
       "https://lobste.rs/s/fabg4b/end_era"
     ],
@@ -207,16 +217,6 @@
     [
       "I Got an E-Ink Keychain Thing",
       "https://abhi.now/blog/an-eink-keychain-thing/"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 22:39:19",
-      "https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100"
-    ],
-    [
-      "What if I told you Matrix can be 100% metadata private?",
-      "https://matrix.org/blog/2026/12/24/metadata-private-matrix/"
     ]
   ],
   [
