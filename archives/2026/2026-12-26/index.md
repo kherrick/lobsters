@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 14:38:31](https://lobste.rs/s/b4uvul/how_bart_works) - [How BART works](https://gaissmai.github.io/bart/)
 * [2026-12-26, 13:41:39](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site) - [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/)
 * [2026-12-26, 11:55:25](https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning) - [10-411: Compilers for Machine Learning](https://10-411.com/)
 * [2026-12-26, 10:22:50](https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly) - [Static site hosting, only slightly overengineered](https://overengineer.dev/blog/2026/12/26/static-site-hosting/)
