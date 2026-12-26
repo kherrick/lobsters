@@ -21,10 +21,10 @@
 * [2026-12-25, 08:41:55](https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me) - [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
 * [2026-12-25, 05:03:31](https://lobste.rs/s/zkkjzg/irc_docs_links) - [IRC docs and links](https://ircdocs.horse/)
 * [2026-12-25, 02:30:13](https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde) - [New \"Tokamak\" Visual Style Shown For KDE Plasma](https://www.phoronix.com/news/KDE-Tokamak-Design-Style)
+* [2026-12-24, 23:17:34](https://lobste.rs/s/dwk7u1/roc_is_sans_io) - [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
 * [2026-12-24, 20:11:52](https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025) - [backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 * [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
-* [2026-12-24, 11:49:05](https://lobste.rs/s/s0q0jc/futhark_1_0_released) - [Futhark 1.0 released](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)
 
 ## [Archives](archives/index.md)
 
