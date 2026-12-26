@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 15:02:29](https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic) - [Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic)
 * [2026-12-26, 14:42:59](https://lobste.rs/s/fabg4b/end_era) - [End Of An Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
 * [2026-12-26, 14:38:31](https://lobste.rs/s/b4uvul/how_bart_works) - [How BART works](https://gaissmai.github.io/bart/)
 * [2026-12-26, 13:41:39](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site) - [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/)
