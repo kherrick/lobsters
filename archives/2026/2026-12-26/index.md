@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-26](index.md)
 
+* [2026-12-26, 19:28:34](https://lobste.rs/s/qfjprq/protocol_for_malleable_software) - [A protocol for malleable software](https://stevekrouse.com/fabric)
 * [2026-12-26, 18:56:00](https://lobste.rs/s/mgqnsc/building_skateboard_talks_trash_when_you) - [Building A Skateboard That Talks Trash When You Don’t Land Your Tricks](https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/)
 * [2026-12-26, 18:38:33](https://lobste.rs/s/4wzumb/ftlc_faster_than_light_compiler_for_c_c) - [FTLC: Faster Than Light Compiler for C/C++](https://rysana.com/ftlc)
 * [2026-12-26, 16:40:00](https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case) - [My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
