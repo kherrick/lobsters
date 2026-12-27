@@ -4,4 +4,5 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 01:47:06](https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans) - [[sic] is by humans, for humans and about humans - statement of purpose](https://sic.pm/about/purpose/)
 * [2026-12-27, 01:05:41](https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen) - [News/Merry Christmas 2026! NEVER SEEN](https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN)
