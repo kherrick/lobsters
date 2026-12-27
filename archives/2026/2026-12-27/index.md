@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 18:10:59](https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4) - [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
+* [2026-12-27, 18:09:04](https://lobste.rs/s/vbndef/arming_java_digging_into_obscure) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 * [2026-12-27, 17:05:54](https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
 * [2026-12-27, 16:49:14](https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on) - [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 16:16:47](https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
