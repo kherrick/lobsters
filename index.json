@@ -61,12 +61,52 @@
   ],
   [
     [
+      "2026-12-26, 15:02:29",
+      "https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic"
+    ],
+    [
+      "Glibc cbrt is not monotonic",
+      "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic"
+    ]
+  ],
+  [
+    [
       "2026-12-26, 14:38:31",
       "https://lobste.rs/s/b4uvul/how_bart_works"
     ],
     [
       "How BART works",
       "https://gaissmai.github.io/bart/"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 13:41:39",
+      "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"
+    ],
+    [
+      "Publishing Git repos with a static site generator",
+      "https://alexwlchan.net/2026/static-git/"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 11:55:25",
+      "https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning"
+    ],
+    [
+      "10-411: Compilers for Machine Learning",
+      "https://10-411.com/"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 10:22:50",
+      "https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly"
+    ],
+    [
+      "Static site hosting, only slightly overengineered",
+      "https://overengineer.dev/blog/2026/12/26/static-site-hosting/"
     ]
   ],
   [
@@ -101,22 +141,22 @@
   ],
   [
     [
+      "2026-12-26, 04:30:05",
+      "https://lobste.rs/s/dxvhd8/freenet_1_0"
+    ],
+    [
+      "Freenet 1.0",
+      "https://freenet.org/about/news/freenet-1-0/"
+    ]
+  ],
+  [
+    [
       "2026-12-25, 18:02:55",
       "https://lobste.rs/s/psr9vz/dev_mystery_hunt"
     ],
     [
       "Dev Mystery Hunt",
       "https://www.youtube.com/watch?v=GLnhonvVacE"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 17:32:22",
-      "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language"
-    ],
-    [
-      "What makes a Quantum Programming Language?",
-      "https://abhamra.com/blog/what-makes-a-quantum-pl/"
     ]
   ],
   [
@@ -181,36 +221,6 @@
   ],
   [
     [
-      "2026-12-25, 04:55:09",
-      "https://lobste.rs/s/qfsoht/writing_asan_runtime_zig_0"
-    ],
-    [
-      "Writing an ASan Runtime in Zig #0",
-      "https://dzfrias.dev/blog/asan-zig-0/"
-    ]
-  ],
-  [
-    [
-      "2026-12-25, 03:20:52",
-      "https://lobste.rs/s/rov17e/scheme_index_r7rs_large_srfis"
-    ],
-    [
-      "Scheme Index (R7RS large + SRFIs)",
-      "https://scheme-index.aartaka.me/r7rs_all.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 23:17:34",
-      "https://lobste.rs/s/dwk7u1/roc_is_sans_io"
-    ],
-    [
-      "Roc is sans-io",
-      "https://arjunbajaj.com/roc-is-sans-io/"
-    ]
-  ],
-  [
-    [
       "2026-12-24, 22:47:48",
       "https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing"
     ],
@@ -221,12 +231,12 @@
   ],
   [
     [
-      "2026-12-24, 22:39:19",
-      "https://lobste.rs/s/aawbfo/what_if_i_told_you_matrix_can_be_100"
+      "2026-12-24, 20:11:52",
+      "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"
     ],
     [
-      "What if I told you Matrix can be 100% metadata private?",
-      "https://matrix.org/blog/2026/12/24/metadata-private-matrix/"
+      "backdoor in upstream anacron since Dec 2025",
+      "https://www.openwall.com/lists/oss-security/2026/12/24/12"
     ]
   ],
   [
@@ -237,16 +247,6 @@
     [
       "Happy Holidays to you and all of your folks",
       "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks"
-    ]
-  ],
-  [
-    [
-      "2026-12-24, 13:23:53",
-      "https://lobste.rs/s/pct003/gram_3_8_0_released"
-    ],
-    [
-      "Gram 3.8.0 released",
-      "https://gram-editor.com/posts/release-3.8.0/"
     ]
   ]
 ]
