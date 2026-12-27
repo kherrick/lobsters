@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-27, 08:19:01](https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work) - [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
 * [2026-12-27, 08:03:08](https://lobste.rs/s/cqrtcv/netbsd_operating_system_refuses_retire) - [NetBSD The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 01:47:06](https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans) - [[sic] is by humans, for humans and about humans - statement of purpose](https://sic.pm/about/purpose/)
 * [2026-12-27, 01:05:41](https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen) - [News/Merry Christmas 2026! NEVER SEEN](https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN)
@@ -24,7 +25,6 @@
 * [2026-12-25, 08:41:55](https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me) - [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
 * [2026-12-24, 22:47:48](https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing) - [I Got an E-Ink Keychain Thing](https://abhi.now/blog/an-eink-keychain-thing/)
 * [2026-12-24, 20:11:52](https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025) - [backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-* [2026-12-24, 15:44:49](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks) - [Happy Holidays to you and all of your folks](https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks)
 
 ## [Archives](archives/index.md)
 
