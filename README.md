@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-27, 01:05:41](https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen) - [News/Merry Christmas 2026! NEVER SEEN](https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN)
 * [2026-12-26, 22:02:16](https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for) - [CLF: A Dependent Logical Framework for Concurrent Computations (2004)](https://www.cs.cmu.edu/~fp/papers/clf04.pdf)
 * [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 19:28:34](https://lobste.rs/s/qfjprq/protocol_for_malleable_software) - [A protocol for malleable software](https://stevekrouse.com/fabric)
@@ -12,7 +13,6 @@
 * [2026-12-26, 11:55:25](https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning) - [10-411: Compilers for Machine Learning](https://10-411.com/)
 * [2026-12-26, 10:22:50](https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly) - [Static site hosting, only slightly overengineered](https://overengineer.dev/blog/2026/12/26/static-site-hosting/)
 * [2026-12-26, 09:41:11](https://lobste.rs/s/abnuoo/c3_0_8_7_released) - [C3 0.8.7 Released](https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/)
-* [2026-12-26, 04:51:38](https://lobste.rs/s/rxkhqz/handwritten_digit_recognition) - [Handwritten Digit Recognition](https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition)
 * [2026-12-26, 04:50:51](https://lobste.rs/s/nwenxs/comparing_parallel_functional_array) - [Comparing parallel functional array languages: Programming and performance](https://www.sciencedirect.com/science/article/pii/S074373152600153X)
 * [2026-12-26, 04:30:05](https://lobste.rs/s/dxvhd8/freenet_1_0) - [Freenet 1.0](https://freenet.org/about/news/freenet-1-0/)
 * [2026-12-25, 18:02:55](https://lobste.rs/s/psr9vz/dev_mystery_hunt) - [Dev Mystery Hunt](https://www.youtube.com/watch?v=GLnhonvVacE)
