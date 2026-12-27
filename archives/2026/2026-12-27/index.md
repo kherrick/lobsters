@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 21:23:09](https://lobste.rs/s/5zcxj3/vistara_making_cxl_real) - [Vistara: Making CXL Real](https://assets.kad8.com/vistara_camera_ready.pdf)
 * [2026-12-27, 21:14:02](https://lobste.rs/s/8skmvv/dither_programming_language) - [Dither Programming Language](https://dither-lang.netlify.app/)
 * [2026-12-27, 18:10:59](https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4) - [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
 * [2026-12-27, 18:09:04](https://lobste.rs/s/vbndef/arming_java_digging_into_obscure) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
