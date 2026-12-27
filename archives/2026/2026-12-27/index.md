@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 16:16:47](https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 * [2026-12-27, 14:37:41](https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault) - [ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)](https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/)
 * [2026-12-27, 13:50:58](https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 13:49:48](https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding) - [\"Goodbye, World!\" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
