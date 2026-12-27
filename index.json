@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-27, 16:49:14",
+      "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on"
+    ],
+    [
+      "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "https://chunkofcoal.com/posts/gpu-json/"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 16:16:47",
       "https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked"
     ],
@@ -217,16 +227,6 @@
     [
       "Static site hosting, only slightly overengineered",
       "https://overengineer.dev/blog/2026/12/26/static-site-hosting/"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 04:50:51",
-      "https://lobste.rs/s/nwenxs/comparing_parallel_functional_array"
-    ],
-    [
-      "Comparing parallel functional array languages: Programming and performance",
-      "https://www.sciencedirect.com/science/article/pii/S074373152600153X"
     ]
   ],
   [
