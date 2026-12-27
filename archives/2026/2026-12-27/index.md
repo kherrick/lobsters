@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 13:01:36](https://lobste.rs/s/tf7snb/endings_beginnings_software) - [Endings and Beginnings of Software Development](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)
 * [2026-12-27, 12:36:57](https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming) - [40C3: Model Citizens Streaming](https://streaming.media.ccc.de/40c3)
 * [2026-12-27, 10:43:16](https://lobste.rs/s/v3eafa/conflagrate_software) - [conflagrate.software](https://conflagrate.software)
 * [2026-12-27, 09:41:57](https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems) - [Self-study - CMU Intro to Database Systems Project 2 BPlusTree](https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/)
