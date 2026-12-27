@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 09:33:17](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4) - [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 * [2026-12-27, 08:19:01](https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work) - [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
 * [2026-12-27, 08:03:08](https://lobste.rs/s/cqrtcv/netbsd_operating_system_refuses_retire) - [NetBSD The operating system that refuses to retire](https://yespress.io/netbsd)
 * [2026-12-27, 01:47:06](https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans) - [[sic] is by humans, for humans and about humans - statement of purpose](https://sic.pm/about/purpose/)
