@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-27](index.md)
 
+* [2026-12-27, 17:05:54](https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
 * [2026-12-27, 16:49:14](https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on) - [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 16:16:47](https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 * [2026-12-27, 14:37:41](https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault) - [ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)](https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/)
