@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-27, 18:10:59",
+      "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4"
+    ],
+    [
+      "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 18:09:04",
+      "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure"
+    ],
+    [
+      "ARMing Java: digging into an obscure hardware JVM",
+      "https://fractalfir.github.io/generated_html/jazelle.html"
+    ]
+  ],
+  [
+    [
       "2026-12-27, 17:05:54",
       "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
     ],
@@ -141,16 +161,6 @@
   ],
   [
     [
-      "2026-12-26, 22:02:16",
-      "https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for"
-    ],
-    [
-      "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
-      "https://www.cs.cmu.edu/~fp/papers/clf04.pdf"
-    ]
-  ],
-  [
-    [
       "2026-12-26, 19:56:57",
       "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non"
     ],
@@ -217,16 +227,6 @@
     [
       "Publishing Git repos with a static site generator",
       "https://alexwlchan.net/2026/static-git/"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 11:55:25",
-      "https://lobste.rs/s/jgumtv/10_411_compilers_for_machine_learning"
-    ],
-    [
-      "10-411: Compilers for Machine Learning",
-      "https://10-411.com/"
     ]
   ],
   [
