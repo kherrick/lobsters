@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-27, 13:27:34](https://lobste.rs/s/l57z3d/confinement_problem_age_agents) - [The Confinement Problem in the Age of Agents](https://nvidia.github.io/OpenShell-Research/dev-notes/posts/2026-12-18-confinement-problem-part-1/)
 * [2026-12-27, 13:01:36](https://lobste.rs/s/tf7snb/endings_beginnings_software) - [Endings and Beginnings of Software Development](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)
 * [2026-12-27, 12:36:57](https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming) - [40C3: Model Citizens Streaming](https://streaming.media.ccc.de/40c3)
 * [2026-12-27, 10:43:16](https://lobste.rs/s/v3eafa/conflagrate_software) - [conflagrate.software](https://conflagrate.software)
@@ -24,7 +25,6 @@
 * [2026-12-25, 15:10:08](https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix) - [The Grug Brained AI-Developer: An LLM appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a)
 * [2026-12-25, 15:02:41](https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver) - [Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage](https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders)
 * [2026-12-25, 08:41:55](https://lobste.rs/s/bbzmrx/my_vibe_coded_go_wifi_supplicant_gets_me) - [My vibe-coded Go WiFi supplicant gets me online](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)
-* [2026-12-24, 20:11:52](https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025) - [backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
 
 ## [Archives](archives/index.md)
 
