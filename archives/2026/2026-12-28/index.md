@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
+* [2026-12-28, 15:49:27](https://lobste.rs/s/xkjtsj/aptiv_s_model_runner_controller_unified) - [Aptiv’s Model Runner Controller: A Unified Software Layer for Automotive Edge AI](https://www.aptiv.com/en/insights/article/a-unified-software-layer-for-automotive-edge-ai)
 * [2026-12-28, 15:29:19](https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software) - [Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
 * [2026-12-28, 15:28:12](https://lobste.rs/s/igzc2t/openssh_10_7) - [OpenSSH: 10.7](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 15:14:29](https://lobste.rs/s/zjot2h/galaxy_ansible_com_currently_down_due) - [galaxy.ansible.com currently down due to a security breach](https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041?page=2)
