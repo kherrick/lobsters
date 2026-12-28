@@ -31,16 +31,6 @@
   ],
   [
     [
-      "2026-12-28, 15:14:29",
-      "https://lobste.rs/s/zjot2h/galaxy_ansible_com_currently_down_due"
-    ],
-    [
-      "galaxy.ansible.com currently down due to a security breach",
-      "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041?page=2"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 14:42:14",
       "https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch"
     ],
@@ -247,6 +237,16 @@
     [
       "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
       "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 13:41:39",
+      "https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"
+    ],
+    [
+      "Publishing Git repos with a static site generator",
+      "https://alexwlchan.net/2026/static-git/"
     ]
   ]
 ]
