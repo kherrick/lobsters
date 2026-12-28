@@ -11,16 +11,6 @@
   ],
   [
     [
-      "2026-12-28, 19:43:34",
-      "https://lobste.rs/s/godlvt/commontraces_real_coding_agent_traces"
-    ],
-    [
-      "commontraces: real coding-agent traces in the public domain",
-      "https://commontraces.org/"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 19:31:29",
       "https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without"
     ],
@@ -177,6 +167,16 @@
     [
       "ARMing Java: digging into an obscure hardware JVM",
       "https://fractalfir.github.io/generated_html/jazelle.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 17:05:54",
+      "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
+    ],
+    [
+      "Spooky False Sharing at a Distance",
+      "https://orlp.net/blog/spooky-false-sharing/"
     ]
   ],
   [
