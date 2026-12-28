@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 09:13:31](https://lobste.rs/s/6txmdx/abolish_ai_there_are_many_who_reject_logic) - [Abolish AI – There are many who reject the logic of the machine. You are not alone](https://abolish-ai.net/)
 * [2026-12-28, 06:20:18](https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 05:02:39](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there) - [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
 * [2026-12-28, 03:42:03](https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable) - [cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot](https://cargo-portable.netlify.app/)
@@ -10,7 +11,6 @@
 * [2026-12-27, 17:05:54](https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance) - [Spooky False Sharing at a Distance](https://orlp.net/blog/spooky-false-sharing/)
 * [2026-12-27, 16:49:14](https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on) - [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 16:16:47](https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
-* [2026-12-27, 14:37:41](https://lobste.rs/s/cpcpn4/shardstow_offline_neural_ebook_vault) - [ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)](https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/)
 * [2026-12-27, 13:50:58](https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
 * [2026-12-27, 13:49:48](https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding) - [\"Goodbye, World!\" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
 * [2026-12-27, 13:48:43](https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj) - [Adventures in hipsterland: trying out JJ](https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/)
