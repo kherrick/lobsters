@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-28, 22:50:11",
+      "https://lobste.rs/s/ykau9f/filthy_human_hands_license_v1_0"
+    ],
+    [
+      "Filthy Human Hands License v1.0",
+      "https://whirling.top/fhh/"
+    ]
+  ],
+  [
+    [
       "2026-12-28, 20:23:17",
       "https://lobste.rs/s/ispedv/from_sequential_parallel_maximum"
     ],
@@ -167,16 +177,6 @@
     [
       "ARMing Java: digging into an obscure hardware JVM",
       "https://fractalfir.github.io/generated_html/jazelle.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 17:05:54",
-      "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
-    ],
-    [
-      "Spooky False Sharing at a Distance",
-      "https://orlp.net/blog/spooky-false-sharing/"
     ]
   ],
   [
