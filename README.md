@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 04:21:30](https://lobste.rs/s/agmk58/pulling_up_ladder_locking_down_future) - [Pulling Up the Ladder, Locking Down the Future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)
 * [2026-12-28, 03:42:03](https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable) - [cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot](https://cargo-portable.netlify.app/)
 * [2026-12-27, 21:23:09](https://lobste.rs/s/5zcxj3/vistara_making_cxl_real) - [Vistara: Making CXL Real](https://assets.kad8.com/vistara_camera_ready.pdf)
 * [2026-12-27, 21:14:02](https://lobste.rs/s/8skmvv/dither_programming_language) - [Dither Programming Language](https://dither-lang.netlify.app/)
@@ -20,7 +21,6 @@
 * [2026-12-27, 01:47:06](https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans) - [[sic] is by humans, for humans and about humans - statement of purpose](https://sic.pm/about/purpose/)
 * [2026-12-27, 01:05:41](https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen) - [News/Merry Christmas 2026! NEVER SEEN](https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN)
 * [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
-* [2026-12-26, 19:28:34](https://lobste.rs/s/qfjprq/protocol_for_malleable_software) - [A protocol for malleable software](https://stevekrouse.com/fabric)
 * [2026-12-26, 16:40:00](https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case) - [My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)](https://www.ralfj.de/blog/2026/12/22/dnssec.html)
 * [2026-12-26, 15:50:37](https://lobste.rs/s/ggkpun/moonotype_font_runs_lua) - [Moonotype, a font that runs Lua](https://moonotype.jross.dev/)
 * [2026-12-26, 15:02:29](https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic) - [Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic)
