@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 03:42:03](https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable) - [cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot](https://cargo-portable.netlify.app/)
 * [2026-12-27, 21:23:09](https://lobste.rs/s/5zcxj3/vistara_making_cxl_real) - [Vistara: Making CXL Real](https://assets.kad8.com/vistara_camera_ready.pdf)
 * [2026-12-27, 21:14:02](https://lobste.rs/s/8skmvv/dither_programming_language) - [Dither Programming Language](https://dither-lang.netlify.app/)
 * [2026-12-27, 18:10:59](https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4) - [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
@@ -24,7 +25,6 @@
 * [2026-12-26, 15:50:37](https://lobste.rs/s/ggkpun/moonotype_font_runs_lua) - [Moonotype, a font that runs Lua](https://moonotype.jross.dev/)
 * [2026-12-26, 15:02:29](https://lobste.rs/s/h30ad1/glibc_cbrt_is_not_monotonic) - [Glibc cbrt is not monotonic](https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic)
 * [2026-12-26, 13:41:39](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site) - [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/)
-* [2026-12-26, 10:22:50](https://lobste.rs/s/npbk6t/static_site_hosting_only_slightly) - [Static site hosting, only slightly overengineered](https://overengineer.dev/blog/2026/12/26/static-site-hosting/)
 
 ## [Archives](archives/index.md)
 
