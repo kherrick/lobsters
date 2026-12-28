@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-28, 11:08:43",
+      "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"
+    ],
+    [
+      "Insecure RSA Keys in China's Passport-issuing certificates",
+      "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
+    ]
+  ],
+  [
+    [
       "2026-12-28, 10:19:54",
       "https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port"
     ],
@@ -207,16 +217,6 @@
     [
       "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
       "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
-    ]
-  ],
-  [
-    [
-      "2026-12-26, 16:40:00",
-      "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case"
-    ],
-    [
-      "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
-      "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
     ]
   ],
   [
