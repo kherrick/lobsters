@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 19:43:34](https://lobste.rs/s/godlvt/commontraces_real_coding_agent_traces) - [commontraces: real coding-agent traces in the public domain](https://commontraces.org/)
 * [2026-12-28, 19:31:29](https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without) - [SQLite with synchronous=NORMAL, without losing data](https://obeli.sk/blog/group-fsync/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
 * [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
@@ -24,7 +25,6 @@
 * [2026-12-27, 12:36:57](https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming) - [40C3: Model Citizens Streaming](https://streaming.media.ccc.de/40c3)
 * [2026-12-27, 10:43:16](https://lobste.rs/s/v3eafa/conflagrate_software) - [conflagrate.software](https://conflagrate.software)
 * [2026-12-27, 09:33:17](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4) - [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
-* [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 
 ## [Archives](archives/index.md)
 

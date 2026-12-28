@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 19:43:34](https://lobste.rs/s/godlvt/commontraces_real_coding_agent_traces) - [commontraces: real coding-agent traces in the public domain](https://commontraces.org/)
 * [2026-12-28, 19:31:29](https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without) - [SQLite with synchronous=NORMAL, without losing data](https://obeli.sk/blog/group-fsync/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
 * [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
