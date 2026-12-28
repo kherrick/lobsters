@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 20:23:17](https://lobste.rs/s/ispedv/from_sequential_parallel_maximum) - [From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo](https://liljedue.dk/blog/maximum-subarray-sum-2/)
 * [2026-12-28, 19:43:34](https://lobste.rs/s/godlvt/commontraces_real_coding_agent_traces) - [commontraces: real coding-agent traces in the public domain](https://commontraces.org/)
 * [2026-12-28, 19:31:29](https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without) - [SQLite with synchronous=NORMAL, without losing data](https://obeli.sk/blog/group-fsync/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
@@ -21,7 +22,6 @@
 * [2026-12-27, 16:49:14](https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on) - [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 16:16:47](https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 * [2026-12-27, 13:50:58](https://lobste.rs/s/qt3qth/new_collision_attacks_on_sha_512) - [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595)
-* [2026-12-27, 13:49:48](https://lobste.rs/s/ztcmo5/goodbye_world_funeral_for_coding) - [\"Goodbye, World!\" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/)
 * [2026-12-27, 12:36:57](https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming) - [40C3: Model Citizens Streaming](https://streaming.media.ccc.de/40c3)
 * [2026-12-27, 10:43:16](https://lobste.rs/s/v3eafa/conflagrate_software) - [conflagrate.software](https://conflagrate.software)
 * [2026-12-27, 09:33:17](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4) - [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)

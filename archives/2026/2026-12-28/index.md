@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 20:23:17](https://lobste.rs/s/ispedv/from_sequential_parallel_maximum) - [From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo](https://liljedue.dk/blog/maximum-subarray-sum-2/)
 * [2026-12-28, 19:43:34](https://lobste.rs/s/godlvt/commontraces_real_coding_agent_traces) - [commontraces: real coding-agent traces in the public domain](https://commontraces.org/)
 * [2026-12-28, 19:31:29](https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without) - [SQLite with synchronous=NORMAL, without losing data](https://obeli.sk/blog/group-fsync/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
