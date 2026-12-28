@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 06:20:18](https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 05:02:39](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there) - [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
 * [2026-12-28, 03:42:03](https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable) - [cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot](https://cargo-portable.netlify.app/)
 * [2026-12-27, 21:23:09](https://lobste.rs/s/5zcxj3/vistara_making_cxl_real) - [Vistara: Making CXL Real](https://assets.kad8.com/vistara_camera_ready.pdf)
@@ -15,7 +16,6 @@
 * [2026-12-27, 13:48:43](https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj) - [Adventures in hipsterland: trying out JJ](https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/)
 * [2026-12-27, 12:36:57](https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming) - [40C3: Model Citizens Streaming](https://streaming.media.ccc.de/40c3)
 * [2026-12-27, 10:43:16](https://lobste.rs/s/v3eafa/conflagrate_software) - [conflagrate.software](https://conflagrate.software)
-* [2026-12-27, 09:41:57](https://lobste.rs/s/sis64k/self_study_cmu_intro_database_systems) - [Self-study - CMU Intro to Database Systems Project 2 BPlusTree](https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/)
 * [2026-12-27, 09:33:17](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4) - [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 * [2026-12-27, 08:19:01](https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work) - [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
 * [2026-12-27, 01:47:06](https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans) - [[sic] is by humans, for humans and about humans - statement of purpose](https://sic.pm/about/purpose/)
