@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
 * [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
 * [2026-12-28, 15:49:27](https://lobste.rs/s/xkjtsj/aptiv_s_model_runner_controller_unified) - [Aptiv’s Model Runner Controller: A Unified Software Layer for Automotive Edge AI](https://www.aptiv.com/en/insights/article/a-unified-software-layer-for-automotive-edge-ai)
 * [2026-12-28, 15:29:19](https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software) - [Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)

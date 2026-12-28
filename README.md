@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
 * [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
 * [2026-12-28, 15:29:19](https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software) - [Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
 * [2026-12-28, 15:28:12](https://lobste.rs/s/igzc2t/openssh_10_7) - [OpenSSH: 10.7](https://www.openssh.org/releasenotes.html)
@@ -24,7 +25,6 @@
 * [2026-12-27, 10:43:16](https://lobste.rs/s/v3eafa/conflagrate_software) - [conflagrate.software](https://conflagrate.software)
 * [2026-12-27, 09:33:17](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4) - [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 * [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
-* [2026-12-26, 13:41:39](https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site) - [Publishing Git repos with a static site generator](https://alexwlchan.net/2026/static-git/)
 
 ## [Archives](archives/index.md)
 
