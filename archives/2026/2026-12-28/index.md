@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-28](index.md)
 
+* [2026-12-28, 15:14:29](https://lobste.rs/s/zjot2h/galaxy_ansible_com_currently_down_due) - [galaxy.ansible.com currently down due to a security breach](https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041?page=2)
 * [2026-12-28, 14:42:14](https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch) - [Ho-ho-ho, it's a new pkgsrc (2026Q4) branch](https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html)
 * [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
