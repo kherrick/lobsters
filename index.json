@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-28, 19:31:29",
+      "https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without"
+    ],
+    [
+      "SQLite with synchronous=NORMAL, without losing data",
+      "https://obeli.sk/blog/group-fsync/"
+    ]
+  ],
+  [
+    [
       "2026-12-28, 17:51:01",
       "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone"
     ],
@@ -197,16 +207,6 @@
     [
       "\"Goodbye, World!\" A funeral for coding",
       "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 13:48:43",
-      "https://lobste.rs/s/jtabwc/adventures_hipsterland_trying_out_jj"
-    ],
-    [
-      "Adventures in hipsterland: trying out JJ",
-      "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/"
     ]
   ],
   [
