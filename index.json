@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-28, 19:31:29",
-      "https://lobste.rs/s/lr4qz1/sqlite_with_synchronous_normal_without"
-    ],
-    [
-      "SQLite with synchronous=NORMAL, without losing data",
-      "https://obeli.sk/blog/group-fsync/"
-    ]
-  ],
-  [
-    [
       "2026-12-28, 17:51:01",
       "https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone"
     ],
@@ -177,6 +167,16 @@
     [
       "ARMing Java: digging into an obscure hardware JVM",
       "https://fractalfir.github.io/generated_html/jazelle.html"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 17:05:54",
+      "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance"
+    ],
+    [
+      "Spooky False Sharing at a Distance",
+      "https://orlp.net/blog/spooky-false-sharing/"
     ]
   ],
   [
