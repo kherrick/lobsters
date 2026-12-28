@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 * [2026-12-28, 10:19:54](https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port) - [Game of Trees moves into OpenBSD base, port removed](https://www.undeadly.org/cgi?action=article;sid=20261227194742)
 * [2026-12-28, 10:19:09](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week)
@@ -19,7 +20,6 @@
 * [2026-12-27, 12:36:57](https://lobste.rs/s/rmqlk0/40c3_model_citizens_streaming) - [40C3: Model Citizens Streaming](https://streaming.media.ccc.de/40c3)
 * [2026-12-27, 10:43:16](https://lobste.rs/s/v3eafa/conflagrate_software) - [conflagrate.software](https://conflagrate.software)
 * [2026-12-27, 09:33:17](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4) - [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
-* [2026-12-27, 08:19:01](https://lobste.rs/s/e7py4w/rust_s_llm_policy_doesn_t_work) - [Rust’s LLM policy doesn’t work](https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/)
 * [2026-12-27, 01:05:41](https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen) - [News/Merry Christmas 2026! NEVER SEEN](https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN)
 * [2026-12-26, 19:56:57](https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non) - [Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)
 * [2026-12-26, 15:50:37](https://lobste.rs/s/ggkpun/moonotype_font_runs_lua) - [Moonotype, a font that runs Lua](https://moonotype.jross.dev/)
