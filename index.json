@@ -61,16 +61,6 @@
   ],
   [
     [
-      "2026-12-27, 21:23:09",
-      "https://lobste.rs/s/5zcxj3/vistara_making_cxl_real"
-    ],
-    [
-      "Vistara: Making CXL Real",
-      "https://assets.kad8.com/vistara_camera_ready.pdf"
-    ]
-  ],
-  [
-    [
       "2026-12-27, 21:14:02",
       "https://lobste.rs/s/8skmvv/dither_programming_language"
     ],
@@ -217,6 +207,16 @@
     [
       "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
       "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+    ]
+  ],
+  [
+    [
+      "2026-12-26, 16:40:00",
+      "https://lobste.rs/s/oirdib/my_blog_does_not_have_dnssec_any_more_case"
+    ],
+    [
+      "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
     ]
   ],
   [
