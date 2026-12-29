@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 10:56:55](https://lobste.rs/s/y8ymjl/drawerllm_always_on_local_ai_server_for) - [DrawerLLM: Always on local AI Server for the tablets sitting in your drawer](https://yazlabs.com/case-studies/drawerllm/)
 * [2026-12-29, 10:44:57](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly) - [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/)
 * [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-29, 10:14:51](https://lobste.rs/s/kjgmuk/i_go_olympics_4kb_coding) - [I Go to Olympics of 4KB Coding](https://www.youtube.com/watch?v=PeZNLvD4mds)
@@ -11,7 +12,6 @@
 * [2026-12-29, 01:42:21](https://lobste.rs/s/rpiohy/effective_ml_revisited_2011) - [Effective ML Revisited (2011)](https://blog.janestreet.com/effective-ml-revisited/)
 * [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 * [2026-12-29, 00:19:08](https://lobste.rs/s/046wo4/reflex_verifying_real_world_distributed) - [ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement](https://arxiv.org/abs/2612.17672)
-* [2026-12-28, 20:23:17](https://lobste.rs/s/ispedv/from_sequential_parallel_maximum) - [From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo](https://liljedue.dk/blog/maximum-subarray-sum-2/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
 * [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
 * [2026-12-28, 15:29:19](https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software) - [Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
