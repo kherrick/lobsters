@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 13:33:45](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut) - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/)
 * [2026-12-29, 13:14:05](https://lobste.rs/s/dcizs5/building_statically_typed_shell) - [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 10:44:57](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly) - [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/)
@@ -23,7 +24,6 @@
 * [2026-12-28, 10:19:09](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week)
 * [2026-12-28, 06:20:18](https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 05:02:39](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there) - [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
-* [2026-12-27, 16:49:14](https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on) - [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 16:16:47](https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
 
 ## [Archives](archives/index.md)
