@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 21:28:44](https://lobste.rs/s/si0r0r/new_version_2_7_0) - [New in version 2.7.0](https://sbcl.org/news.html#2.7.0)
+* [2026-12-29, 21:27:00](https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck) - [BeanDeck: a Z80 SBC \"cyber deck\"](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 20:24:40](https://lobste.rs/s/nherrd/birth_386bsd) - [The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
 * [2026-12-29, 20:03:07](https://lobste.rs/s/ddnyim/how_speed_up_rust_compiler_december_2026) - [How to speed up the Rust compiler in December 2026](https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html)

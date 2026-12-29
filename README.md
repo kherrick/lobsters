@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 21:28:44](https://lobste.rs/s/si0r0r/new_version_2_7_0) - [New in version 2.7.0](https://sbcl.org/news.html#2.7.0)
+* [2026-12-29, 21:27:00](https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck) - [BeanDeck: a Z80 SBC \"cyber deck\"](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 20:24:40](https://lobste.rs/s/nherrd/birth_386bsd) - [The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
 * [2026-12-29, 18:32:36](https://lobste.rs/s/edkzvc/small_quirky_needy_building_language) - [Small, quirky, needy: building language models from scratch (CCC talk)](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
@@ -7,7 +9,6 @@
 * [2026-12-29, 17:08:16](https://lobste.rs/s/c8ufwt/nice_plaintext_formats) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
-* [2026-12-29, 16:46:41](https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded) - [The rising threat of destructive embedded wiper malware against critical infrastructure](https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 * [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 13:33:45](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut) - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/)
@@ -20,7 +21,6 @@
 * [2026-12-29, 02:09:25](https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense) - [Using Merkle trees as a final line of defense (and a challenge!)](https://blog.magnolia-ca.eu/signer/)
 * [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
-* [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
 * [2026-12-28, 15:28:12](https://lobste.rs/s/igzc2t/openssh_10_7) - [OpenSSH: 10.7](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
