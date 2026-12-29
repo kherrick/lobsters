@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-29, 16:52:44](https://lobste.rs/s/ncqlfv/defining_slop) - [Defining slop](https://lpar.ATH0.com/posts/2026/12/defining-slop/)
+* [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
+* [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
 * [2026-12-29, 16:46:41](https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded) - [The rising threat of destructive embedded wiper malware against critical infrastructure](https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 * [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
@@ -18,7 +19,6 @@
 * [2026-12-28, 15:55:34](https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup) - [40c3 lobste.rs meetup](https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/)
 * [2026-12-28, 15:29:19](https://lobste.rs/s/rq5n6j/jucheware_inside_everyday_software) - [Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
 * [2026-12-28, 15:28:12](https://lobste.rs/s/igzc2t/openssh_10_7) - [OpenSSH: 10.7](https://www.openssh.org/releasenotes.html)
-* [2026-12-28, 14:42:14](https://lobste.rs/s/6zk2a1/ho_ho_ho_it_s_new_pkgsrc_2026q4_branch) - [Ho-ho-ho, it's a new pkgsrc (2026Q4) branch](https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html)
 * [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 * [2026-12-28, 10:19:54](https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port) - [Game of Trees moves into OpenBSD base, port removed](https://www.undeadly.org/cgi?action=article;sid=20261227194742)

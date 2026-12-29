@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
+* [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
 * [2026-12-29, 16:52:44](https://lobste.rs/s/ncqlfv/defining_slop) - [Defining slop](https://lpar.ATH0.com/posts/2026/12/defining-slop/)
 * [2026-12-29, 16:46:41](https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded) - [The rising threat of destructive embedded wiper malware against critical infrastructure](https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760)
 * [2026-12-29, 16:38:34](https://lobste.rs/s/62ai2k/metal_archives_graphs) - [Metal Archives Graphs](https://metal-archives-graphs.neocities.org/)
