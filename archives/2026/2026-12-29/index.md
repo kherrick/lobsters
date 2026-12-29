@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 13:33:45](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut) - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/)
 * [2026-12-29, 13:14:05](https://lobste.rs/s/dcizs5/building_statically_typed_shell) - [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 10:56:55](https://lobste.rs/s/y8ymjl/drawerllm_always_on_local_ai_server_for) - [DrawerLLM: Always on local AI Server for the tablets sitting in your drawer](https://yazlabs.com/case-studies/drawerllm/)
 * [2026-12-29, 10:44:57](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly) - [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/)
