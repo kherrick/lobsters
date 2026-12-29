@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 20:03:07](https://lobste.rs/s/ddnyim/how_speed_up_rust_compiler_december_2026) - [How to speed up the Rust compiler in December 2026](https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html)
 * [2026-12-29, 18:32:36](https://lobste.rs/s/edkzvc/small_quirky_needy_building_language) - [Small, quirky, needy: building language models from scratch (CCC talk)](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 17:59:41](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu) - [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/)
-* [2026-12-29, 17:48:51](https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai) - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
 * [2026-12-29, 17:08:16](https://lobste.rs/s/c8ufwt/nice_plaintext_formats) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
