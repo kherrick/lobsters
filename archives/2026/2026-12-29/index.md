@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 02:54:04](https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-29, 02:09:25](https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense) - [Using Merkle trees as a final line of defense (and a challenge!)](https://blog.magnolia-ca.eu/signer/)
 * [2026-12-29, 01:42:21](https://lobste.rs/s/rpiohy/effective_ml_revisited_2011) - [Effective ML Revisited (2011)](https://blog.janestreet.com/effective-ml-revisited/)
 * [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
