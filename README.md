@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-29, 20:03:07](https://lobste.rs/s/ddnyim/how_speed_up_rust_compiler_december_2026) - [How to speed up the Rust compiler in December 2026](https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html)
+* [2026-12-29, 20:24:40](https://lobste.rs/s/nherrd/birth_386bsd) - [The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
 * [2026-12-29, 18:32:36](https://lobste.rs/s/edkzvc/small_quirky_needy_building_language) - [Small, quirky, needy: building language models from scratch (CCC talk)](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 17:59:41](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu) - [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/)
 * [2026-12-29, 17:08:16](https://lobste.rs/s/c8ufwt/nice_plaintext_formats) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
