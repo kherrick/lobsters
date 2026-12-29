@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 16:38:34](https://lobste.rs/s/62ai2k/metal_archives_graphs) - [Metal Archives Graphs](https://metal-archives-graphs.neocities.org/)
 * [2026-12-29, 16:09:19](https://lobste.rs/s/q9kjph/days_keyboard_mouse_are_over) - [The Days of Keyboard and Mouse are Over](https://www.gibney.org/keyboard_and_mouse)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 * [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
