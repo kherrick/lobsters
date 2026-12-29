@@ -101,6 +101,16 @@
   ],
   [
     [
+      "2026-12-29, 01:42:21",
+      "https://lobste.rs/s/rpiohy/effective_ml_revisited_2011"
+    ],
+    [
+      "Effective ML Revisited (2011)",
+      "https://blog.janestreet.com/effective-ml-revisited/"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 01:08:58",
       "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained"
     ],
@@ -227,16 +237,6 @@
     [
       "30 years on Linux, and where I'm going from there",
       "https://chronicles.mad-scientist.club/tales/xxx/"
-    ]
-  ],
-  [
-    [
-      "2026-12-27, 16:49:14",
-      "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on"
-    ],
-    [
-      "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
-      "https://chunkofcoal.com/posts/gpu-json/"
     ]
   ],
   [
