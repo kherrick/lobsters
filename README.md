@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 05:58:05](https://lobste.rs/s/jqfali/html_cheat_sheet) - [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html)
 * [2026-12-29, 02:54:04](https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-29, 02:09:25](https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense) - [Using Merkle trees as a final line of defense (and a challenge!)](https://blog.magnolia-ca.eu/signer/)
 * [2026-12-29, 01:42:21](https://lobste.rs/s/rpiohy/effective_ml_revisited_2011) - [Effective ML Revisited (2011)](https://blog.janestreet.com/effective-ml-revisited/)
@@ -17,7 +18,6 @@
 * [2026-12-28, 10:19:09](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week)
 * [2026-12-28, 06:20:18](https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 05:02:39](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there) - [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
-* [2026-12-28, 03:42:03](https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable) - [cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot](https://cargo-portable.netlify.app/)
 * [2026-12-27, 21:14:02](https://lobste.rs/s/8skmvv/dither_programming_language) - [Dither Programming Language](https://dither-lang.netlify.app/)
 * [2026-12-27, 18:09:04](https://lobste.rs/s/vbndef/arming_java_digging_into_obscure) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 * [2026-12-27, 16:49:14](https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on) - [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json/)
