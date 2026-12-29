@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 20:24:40](https://lobste.rs/s/nherrd/birth_386bsd) - [The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
 * [2026-12-29, 18:32:36](https://lobste.rs/s/edkzvc/small_quirky_needy_building_language) - [Small, quirky, needy: building language models from scratch (CCC talk)](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)
 * [2026-12-29, 17:59:41](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu) - [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/)
@@ -24,7 +25,6 @@
 * [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 * [2026-12-28, 10:19:54](https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port) - [Game of Trees moves into OpenBSD base, port removed](https://www.undeadly.org/cgi?action=article;sid=20261227194742)
-* [2026-12-28, 05:02:39](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there) - [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
 
 ## [Archives](archives/index.md)
 
