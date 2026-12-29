@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 06:59:06](https://lobste.rs/s/gvcect/albums_i_listen_when_i_code) - [Albums I listen to when I code](https://jaydip.me/music)
 * [2026-12-29, 05:58:05](https://lobste.rs/s/jqfali/html_cheat_sheet) - [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html)
 * [2026-12-29, 02:54:04](https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-29, 02:09:25](https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense) - [Using Merkle trees as a final line of defense (and a challenge!)](https://blog.magnolia-ca.eu/signer/)
