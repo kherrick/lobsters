@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-29, 20:41:35",
+      "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"
+    ],
+    [
+      "glibc local privilege escalation bug",
+      "https://wakefield.co/research/glibc-local-privilege-escalation"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 20:24:40",
       "https://lobste.rs/s/nherrd/birth_386bsd"
     ],
@@ -237,16 +247,6 @@
     [
       "Game of Trees moves into OpenBSD base, port removed",
       "https://www.undeadly.org/cgi?action=article;sid=20261227194742"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 05:02:39",
-      "https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there"
-    ],
-    [
-      "30 years on Linux, and where I'm going from there",
-      "https://chronicles.mad-scientist.club/tales/xxx/"
     ]
   ]
 ]
