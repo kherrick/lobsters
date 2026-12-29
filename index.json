@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-29, 21:28:44",
+      "https://lobste.rs/s/si0r0r/new_version_2_7_0"
+    ],
+    [
+      "New in version 2.7.0",
+      "https://sbcl.org/news.html#2.7.0"
+    ]
+  ],
+  [
+    [
+      "2026-12-29, 21:27:00",
+      "https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck"
+    ],
+    [
+      "BeanDeck: a Z80 SBC \"cyber deck\"",
+      "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/"
+    ]
+  ],
+  [
+    [
       "2026-12-29, 20:41:35",
       "https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug"
     ],
@@ -67,16 +87,6 @@
     [
       "How Quake 3 changed my life",
       "https://microfox.dev/blog/12-09-btx"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 16:46:41",
-      "https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded"
-    ],
-    [
-      "The rising threat of destructive embedded wiper malware against critical infrastructure",
-      "https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760"
     ]
   ],
   [
@@ -197,16 +207,6 @@
     [
       "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
       "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 15:55:34",
-      "https://lobste.rs/s/m9biid/40c3_lobste_rs_meetup"
-    ],
-    [
-      "40c3 lobste.rs meetup",
-      "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/"
     ]
   ],
   [
