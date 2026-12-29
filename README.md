@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 17:08:16](https://lobste.rs/s/c8ufwt/nice_plaintext_formats) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
 * [2026-12-29, 16:46:41](https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded) - [The rising threat of destructive embedded wiper malware against critical infrastructure](https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760)
@@ -23,7 +24,6 @@
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 * [2026-12-28, 10:19:54](https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port) - [Game of Trees moves into OpenBSD base, port removed](https://www.undeadly.org/cgi?action=article;sid=20261227194742)
 * [2026-12-28, 10:19:09](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week) - [What are you doing this week?](https://lobste.rs/s/ylovdt/what_are_you_doing_this_week)
-* [2026-12-28, 06:20:18](https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 05:02:39](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there) - [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
 
 ## [Archives](archives/index.md)
