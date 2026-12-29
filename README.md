@@ -1,7 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 16:52:44](https://lobste.rs/s/ncqlfv/defining_slop) - [Defining slop](https://lpar.ATH0.com/posts/2026/12/defining-slop/)
 * [2026-12-29, 16:46:41](https://lobste.rs/s/wgkmho/rising_threat_destructive_embedded) - [The rising threat of destructive embedded wiper malware against critical infrastructure](https://streaming.media.ccc.de/40c3/relive/54799172-8fe8-5049-854c-e37132393760)
-* [2026-12-29, 16:38:34](https://lobste.rs/s/62ai2k/metal_archives_graphs) - [Metal Archives Graphs](https://metal-archives-graphs.neocities.org/)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 * [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 13:33:45](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut) - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/)
