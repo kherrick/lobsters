@@ -1,5 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
+* [2026-12-29, 10:14:51](https://lobste.rs/s/kjgmuk/i_go_olympics_4kb_coding) - [I Go to Olympics of 4KB Coding](https://www.youtube.com/watch?v=PeZNLvD4mds)
 * [2026-12-29, 08:43:37](https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli) - [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html)
 * [2026-12-29, 06:59:06](https://lobste.rs/s/gvcect/albums_i_listen_when_i_code) - [Albums I listen to when I code](https://jaydip.me/music)
 * [2026-12-29, 05:58:05](https://lobste.rs/s/jqfali/html_cheat_sheet) - [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html)
@@ -21,10 +23,8 @@
 * [2026-12-28, 06:20:18](https://lobste.rs/s/e4vojc/fm_radio_cartridge_for_game_boy) - [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 * [2026-12-28, 05:02:39](https://lobste.rs/s/fuaovk/30_years_on_linux_where_i_m_going_from_there) - [30 years on Linux, and where I'm going from there](https://chronicles.mad-scientist.club/tales/xxx/)
 * [2026-12-27, 21:14:02](https://lobste.rs/s/8skmvv/dither_programming_language) - [Dither Programming Language](https://dither-lang.netlify.app/)
-* [2026-12-27, 18:09:04](https://lobste.rs/s/vbndef/arming_java_digging_into_obscure) - [ARMing Java: digging into an obscure hardware JVM](https://fractalfir.github.io/generated_html/jazelle.html)
 * [2026-12-27, 16:49:14](https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on) - [JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans](https://chunkofcoal.com/posts/gpu-json/)
 * [2026-12-27, 16:16:47](https://lobste.rs/s/yjn8p0/windows_3_1_source_code_leaked) - [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
-* [2026-12-27, 09:33:17](https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4) - [Asahi Linux Progress Report: Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
 
 ## [Archives](archives/index.md)
 
