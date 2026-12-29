@@ -10,7 +10,7 @@
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
-* [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/google_says_attacker_copied_gemini_4) - [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+* [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing) - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 13:33:45](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut) - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/)
 * [2026-12-29, 13:14:05](https://lobste.rs/s/dcizs5/building_statically_typed_shell) - [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 10:44:57](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly) - [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/)
