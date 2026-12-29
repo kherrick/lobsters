@@ -51,16 +51,6 @@
   ],
   [
     [
-      "2026-12-29, 06:59:06",
-      "https://lobste.rs/s/gvcect/albums_i_listen_when_i_code"
-    ],
-    [
-      "Albums I listen to when I code",
-      "https://jaydip.me/music"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 05:58:05",
       "https://lobste.rs/s/jqfali/html_cheat_sheet"
     ],
@@ -117,6 +107,16 @@
     [
       "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
       "https://arxiv.org/abs/2612.17672"
+    ]
+  ],
+  [
+    [
+      "2026-12-28, 20:23:17",
+      "https://lobste.rs/s/ispedv/from_sequential_parallel_maximum"
+    ],
+    [
+      "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+      "https://liljedue.dk/blog/maximum-subarray-sum-2/"
     ]
   ],
   [
