@@ -21,16 +21,6 @@
   ],
   [
     [
-      "2026-12-29, 10:56:55",
-      "https://lobste.rs/s/y8ymjl/drawerllm_always_on_local_ai_server_for"
-    ],
-    [
-      "DrawerLLM: Always on local AI Server for the tablets sitting in your drawer",
-      "https://yazlabs.com/case-studies/drawerllm/"
-    ]
-  ],
-  [
-    [
       "2026-12-29, 10:44:57",
       "https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly"
     ],
@@ -237,6 +227,16 @@
     [
       "30 years on Linux, and where I'm going from there",
       "https://chronicles.mad-scientist.club/tales/xxx/"
+    ]
+  ],
+  [
+    [
+      "2026-12-27, 16:49:14",
+      "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on"
+    ],
+    [
+      "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "https://chunkofcoal.com/posts/gpu-json/"
     ]
   ],
   [
