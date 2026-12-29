@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-29, 23:36:59](https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s) - [Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities](https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities)
 * [2026-12-29, 22:02:02](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp) - [oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 21:27:00](https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck) - [BeanDeck: a Z80 SBC \"cyber deck\"](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
@@ -24,7 +25,6 @@
 * [2026-12-28, 15:28:12](https://lobste.rs/s/igzc2t/openssh_10_7) - [OpenSSH: 10.7](https://www.openssh.org/releasenotes.html)
 * [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
-* [2026-12-28, 10:19:54](https://lobste.rs/s/v5nvh5/game_trees_moves_into_openbsd_base_port) - [Game of Trees moves into OpenBSD base, port removed](https://www.undeadly.org/cgi?action=article;sid=20261227194742)
 
 ## [Archives](archives/index.md)
 
