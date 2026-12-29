@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
+* [2026-12-29, 10:44:57](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly) - [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/)
 * [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-29, 10:14:51](https://lobste.rs/s/kjgmuk/i_go_olympics_4kb_coding) - [I Go to Olympics of 4KB Coding](https://www.youtube.com/watch?v=PeZNLvD4mds)
 * [2026-12-29, 08:43:37](https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli) - [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html)
