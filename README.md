@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-30, 17:33:10](https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage) - [A deep dive into an NSO zero-click iMessage exploit (2021)](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html)
+* [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)
 * [2026-12-30, 15:06:20](https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have) - [32 of the top 100 Clojure projects have licensing or provenance gaps](https://tomekw.com/clojure-licensing-gaps/)
 * [2026-12-30, 14:19:12](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027) - [London meetup - 24th Jan 2027](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
