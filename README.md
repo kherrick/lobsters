@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-30, 14:05:00](https://lobste.rs/s/azxatm/are_we_anacron_attack_safe) - [are we anacron-attack safe?](https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/)
+* [2026-12-30, 14:19:12](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027) - [London meetup - 24th Jan 2027](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:10:24](https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew) - [Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline](https://kol-ot.org/en/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
