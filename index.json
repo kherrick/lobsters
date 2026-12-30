@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-30, 13:00:37",
+      "https://lobste.rs/s/ptd3nj/cryptography_s_main_character_syndrome"
+    ],
+    [
+      "Cryptography's Main-Character-Syndrome Problem",
+      "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 12:10:24",
       "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew"
     ],
@@ -237,16 +247,6 @@
     [
       "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
       "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/"
-    ]
-  ],
-  [
-    [
-      "2026-12-28, 11:08:43",
-      "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport"
-    ],
-    [
-      "Insecure RSA Keys in China's Passport-issuing certificates",
-      "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html"
     ]
   ]
 ]
