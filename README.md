@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
@@ -10,7 +11,6 @@
 * [2026-12-29, 21:27:00](https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck) - [BeanDeck: a Z80 SBC \"cyber deck\"](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 20:24:40](https://lobste.rs/s/nherrd/birth_386bsd) - [The Birth of 386BSD](https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/)
-* [2026-12-29, 17:59:41](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu) - [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/)
 * [2026-12-29, 17:08:16](https://lobste.rs/s/c8ufwt/nice_plaintext_formats) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
