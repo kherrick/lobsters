@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-30, 00:08:55](https://lobste.rs/s/z0ros3/honeycomb_incident_nov_25_2026) - [Honeycomb Incident – Nov 25, 2026](https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/)
+* [2026-12-30, 00:21:01](https://lobste.rs/s/zunzoe/one_year_contributing_c3) - [One Year of Contributing to C3](https://manulinares.github.io/blog/a-year-of-c3/)
 * [2026-12-29, 22:02:02](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp) - [oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 21:27:00](https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck) - [BeanDeck: a Z80 SBC \"cyber deck\"](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
