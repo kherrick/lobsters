@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 14:05:00](https://lobste.rs/s/azxatm/are_we_anacron_attack_safe) - [are we anacron-attack safe?](https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/)
 * [2026-12-30, 13:00:37](https://lobste.rs/s/ptd3nj/cryptography_s_main_character_syndrome) - [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:10:24](https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew) - [Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline](https://kol-ot.org/en/)
