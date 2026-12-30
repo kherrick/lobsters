@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 23:09:34](https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos) - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:52:05](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector) - [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
 * [2026-12-30, 22:46:17](https://lobste.rs/s/kvklwz/nsa_just_dropped_more_info_on) - [The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
 * [2026-12-30, 20:27:51](https://lobste.rs/s/dafscp/olive_css_vanilla_tailwind_s_class_names) - [Olive CSS: (vanilla) Tailwind's class names, a Lisp engine, no JavaScript](https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/)
