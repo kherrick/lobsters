@@ -1,7 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-30, 03:52:31](https://lobste.rs/s/775oww/picotron_fantasy_workstation_v0_3_0_e) - [Picotron - fantasy workstation v0.3.0 e released](https://www.lexaloffle.com/dl/docs/picotron_changelog.txt)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
-* [2026-12-30, 02:23:47](https://lobste.rs/s/n6ozqc/multimedia_patents_dolby_audio_ac_3_e_ac_3) - [Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD](https://jbkempf.com/blog/2026/multimedia-patents-dolby/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
 * [2026-12-29, 22:27:32](https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://kpdyer.com/publications/dualcoll.pdf)
