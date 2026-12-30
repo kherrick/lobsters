@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 09:21:04](https://lobste.rs/s/eev7ht/what_happens_if_you_randomly_close_your) - [What happens if you randomly close your TCP connections?](https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections)
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 08:09:29](https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude) - [Anthropic's hidden tracking tool in Claude](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool)
 * [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)

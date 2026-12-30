@@ -1,10 +1,10 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-30, 09:21:04](https://lobste.rs/s/eev7ht/what_happens_if_you_randomly_close_your) - [What happens if you randomly close your TCP connections?](https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections)
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
-* [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
 * [2026-12-29, 23:36:59](https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s) - [Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities](https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities)
 * [2026-12-29, 22:27:32](https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://kpdyer.com/publications/dualcoll.pdf)
