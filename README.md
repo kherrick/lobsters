@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-30, 08:09:29](https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude) - [Anthropic's hidden tracking tool in Claude](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool)
+* [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
