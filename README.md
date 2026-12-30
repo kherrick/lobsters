@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-30, 08:09:29](https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude) - [Anthropic's hidden tracking tool in Claude](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool)
 * [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
@@ -16,7 +17,6 @@
 * [2026-12-29, 16:55:25](https://lobste.rs/s/5bbpgl/how_quake_3_changed_my_life) - [How Quake 3 changed my life](https://microfox.dev/blog/12-09-btx)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 * [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing) - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-* [2026-12-29, 13:33:45](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut) - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/)
 * [2026-12-29, 13:14:05](https://lobste.rs/s/dcizs5/building_statically_typed_shell) - [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-29, 08:43:37](https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli) - [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html)
