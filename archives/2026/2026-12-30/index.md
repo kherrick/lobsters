@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 12:10:24](https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew) - [Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline](https://kol-ot.org/en/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
 * [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
 * [2026-12-30, 09:21:04](https://lobste.rs/s/eev7ht/what_happens_if_you_randomly_close_your) - [What happens if you randomly close your TCP connections?](https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections)
