@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 20:27:51](https://lobste.rs/s/dafscp/olive_css_vanilla_tailwind_s_class_names) - [Olive CSS: (vanilla) Tailwind's class names, a Lisp engine, no JavaScript](https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/)
 * [2026-12-30, 20:01:03](https://lobste.rs/s/volb7w/break_die) - [Break or die](https://fzakaria.com/2026/12/30/break-or-die)
 * [2026-12-30, 17:45:43](https://lobste.rs/s/ehb0kl/experimenting_with_place_sets) - [Experimenting with Place Sets](https://brevzin.github.io/c++/2026/12/28/place-sets/)
 * [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)

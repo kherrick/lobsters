@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-30, 20:27:51](https://lobste.rs/s/dafscp/olive_css_vanilla_tailwind_s_class_names) - [Olive CSS: (vanilla) Tailwind's class names, a Lisp engine, no JavaScript](https://jointhefreeworld.org/blog/articles/development/olive-css-tailwinds-class-names-lisp-engine/)
 * [2026-12-30, 20:01:03](https://lobste.rs/s/volb7w/break_die) - [Break or die](https://fzakaria.com/2026/12/30/break-or-die)
 * [2026-12-30, 17:45:43](https://lobste.rs/s/ehb0kl/experimenting_with_place_sets) - [Experimenting with Place Sets](https://brevzin.github.io/c++/2026/12/28/place-sets/)
 * [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)
@@ -12,7 +13,6 @@
 * [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
-* [2026-12-30, 04:33:56](https://lobste.rs/s/y741d8/what_are_capability_based_systems_2016) - [What are Capability-Based Systems? (2016)](https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
