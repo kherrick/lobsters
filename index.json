@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-30, 02:08:21",
+      "https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached"
+    ],
+    [
+      "File descriptors with strings attached",
+      "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 01:35:53",
       "https://lobste.rs/s/m1g6ps/latch"
     ],
@@ -57,16 +67,6 @@
     [
       "The Birth of 386BSD",
       "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 18:32:36",
-      "https://lobste.rs/s/edkzvc/small_quirky_needy_building_language"
-    ],
-    [
-      "Small, quirky, needy: building language models from scratch (CCC talk)",
-      "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
     ]
   ],
   [
