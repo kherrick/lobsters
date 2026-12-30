@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-30, 09:21:04](https://lobste.rs/s/eev7ht/what_happens_if_you_randomly_close_your) - [What happens if you randomly close your TCP connections?](https://octri.dev/blog/what-happens-if-you-randomly-close-1024-tcp-connections)
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
+* [2026-12-30, 04:33:56](https://lobste.rs/s/y741d8/what_are_capability_based_systems_2016) - [What are Capability-Based Systems? (2016)](https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
