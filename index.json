@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-30, 02:23:47",
+      "https://lobste.rs/s/n6ozqc/multimedia_patents_dolby_audio_ac_3_e_ac_3"
+    ],
+    [
+      "Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD",
+      "https://jbkempf.com/blog/2026/multimedia-patents-dolby/"
+    ]
+  ],
+  [
+    [
       "2026-12-30, 02:08:21",
       "https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached"
     ],
@@ -197,16 +207,6 @@
     [
       "The recovery of the Morris Worm's original source code, after 38 years",
       "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 02:09:25",
-      "https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense"
-    ],
-    [
-      "Using Merkle trees as a final line of defense (and a challenge!)",
-      "https://blog.magnolia-ca.eu/signer/"
     ]
   ],
   [
