@@ -2,7 +2,6 @@
 
 * [2026-12-30, 15:06:20](https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have) - [32 of the top 100 Clojure projects have licensing or provenance gaps](https://tomekw.com/clojure-licensing-gaps/)
 * [2026-12-30, 14:19:12](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027) - [London meetup - 24th Jan 2027](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027)
-* [2026-12-30, 14:05:00](https://lobste.rs/s/azxatm/are_we_anacron_attack_safe) - [are we anacron-attack safe?](https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:10:24](https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew) - [Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline](https://kol-ot.org/en/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
@@ -25,6 +24,7 @@
 * [2026-12-29, 13:14:05](https://lobste.rs/s/dcizs5/building_statically_typed_shell) - [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
+* [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
 
 ## [Archives](archives/index.md)
 
