@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 20:01:03](https://lobste.rs/s/volb7w/break_die) - [Break or die](https://fzakaria.com/2026/12/30/break-or-die)
 * [2026-12-30, 17:45:43](https://lobste.rs/s/ehb0kl/experimenting_with_place_sets) - [Experimenting with Place Sets](https://brevzin.github.io/c++/2026/12/28/place-sets/)
 * [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)
 * [2026-12-30, 17:33:10](https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage) - [A deep dive into an NSO zero-click iMessage exploit (2021)](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html)
