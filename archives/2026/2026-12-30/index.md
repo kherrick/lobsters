@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 02:23:47](https://lobste.rs/s/n6ozqc/multimedia_patents_dolby_audio_ac_3_e_ac_3) - [Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD](https://jbkempf.com/blog/2026/multimedia-patents-dolby/)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)

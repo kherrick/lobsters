@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-30, 02:23:47](https://lobste.rs/s/n6ozqc/multimedia_patents_dolby_audio_ac_3_e_ac_3) - [Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD](https://jbkempf.com/blog/2026/multimedia-patents-dolby/)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
@@ -20,7 +21,6 @@
 * [2026-12-29, 08:43:37](https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli) - [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html)
 * [2026-12-29, 05:58:05](https://lobste.rs/s/jqfali/html_cheat_sheet) - [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html)
 * [2026-12-29, 02:54:04](https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
-* [2026-12-29, 02:09:25](https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense) - [Using Merkle trees as a final line of defense (and a challenge!)](https://blog.magnolia-ca.eu/signer/)
 * [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
 * [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
