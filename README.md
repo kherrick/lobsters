@@ -1,10 +1,10 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-30, 04:33:56](https://lobste.rs/s/y741d8/what_are_capability_based_systems_2016) - [What are Capability-Based Systems? (2016)](https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
+* [2026-12-29, 23:36:59](https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s) - [Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities](https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities)
 * [2026-12-29, 22:27:32](https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://kpdyer.com/publications/dualcoll.pdf)
 * [2026-12-29, 22:02:02](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp) - [oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 21:27:00](https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck) - [BeanDeck: a Z80 SBC \"cyber deck\"](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
