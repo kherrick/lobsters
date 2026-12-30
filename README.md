@@ -1,7 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-30, 04:33:56](https://lobste.rs/s/y741d8/what_are_capability_based_systems_2016) - [What are Capability-Based Systems? (2016)](https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html)
 * [2026-12-30, 03:52:31](https://lobste.rs/s/775oww/picotron_v0_3_0_e_released) - [Picotron v0.3.0 e released](https://www.lexaloffle.com/dl/docs/picotron_changelog.txt)
-* [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
+* [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
 * [2026-12-29, 22:27:32](https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://kpdyer.com/publications/dualcoll.pdf)
@@ -17,7 +18,6 @@
 * [2026-12-29, 15:03:43](https://lobste.rs/s/gr2lrw/unauthorized_exfiltration_from_testing) - [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 * [2026-12-29, 13:33:45](https://lobste.rs/s/dkuutk/deployhut_deploy_configs_for_sourcehut) - [deployhut: Deploy configs for sourcehut pages](https://deployhut.site/)
 * [2026-12-29, 13:14:05](https://lobste.rs/s/dcizs5/building_statically_typed_shell) - [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
-* [2026-12-29, 10:44:57](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly) - [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/)
 * [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-29, 08:43:37](https://lobste.rs/s/m2bjb4/tips_for_git_e_mail_patch_workflows_meli) - [Tips for git e-mail patch workflows in meli](https://meli-email.org/posts/2026-12-28-Patch-workflow.html)
 * [2026-12-29, 05:58:05](https://lobste.rs/s/jqfali/html_cheat_sheet) - [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html)

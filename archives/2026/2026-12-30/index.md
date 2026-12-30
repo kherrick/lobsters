@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 04:33:56](https://lobste.rs/s/y741d8/what_are_capability_based_systems_2016) - [What are Capability-Based Systems? (2016)](https://www2.seas.gwu.edu/~parmer/posts/2016-10-31-capability-based-systems.html)
 * [2026-12-30, 03:52:31](https://lobste.rs/s/775oww/picotron_v0_3_0_e_released) - [Picotron v0.3.0 e released](https://www.lexaloffle.com/dl/docs/picotron_changelog.txt)
 * [2026-12-30, 03:52:31](https://lobste.rs/s/775oww/picotron_fantasy_workstation_v0_3_0_e) - [Picotron - fantasy workstation v0.3.0 e released](https://www.lexaloffle.com/dl/docs/picotron_changelog.txt)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
