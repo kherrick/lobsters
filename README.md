@@ -1,6 +1,7 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
 * [2026-12-30, 20:01:03](https://lobste.rs/s/volb7w/break_die) - [Break or die](https://fzakaria.com/2026/12/30/break-or-die)
+* [2026-12-30, 17:45:43](https://lobste.rs/s/ehb0kl/experimenting_with_place_sets) - [Experimenting with Place Sets](https://brevzin.github.io/c++/2026/12/28/place-sets/)
 * [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)
 * [2026-12-30, 17:33:10](https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage) - [A deep dive into an NSO zero-click iMessage exploit (2021)](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html)
 * [2026-12-30, 15:06:20](https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have) - [32 of the top 100 Clojure projects have licensing or provenance gaps](https://tomekw.com/clojure-licensing-gaps/)
@@ -15,7 +16,6 @@
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
-* [2026-12-29, 23:36:59](https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s) - [Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities](https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities)
 * [2026-12-29, 22:02:02](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp) - [oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 17:08:16](https://lobste.rs/s/c8ufwt/nice_plaintext_formats) - [Nice Plaintext Formats](https://aartaka.me/plaintext-formats.html)
