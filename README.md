@@ -4,6 +4,7 @@
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:35:53](https://lobste.rs/s/m1g6ps/latch) - [Latch](https://latch.starlightnet.work/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
+* [2026-12-29, 22:27:32](https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://kpdyer.com/publications/dualcoll.pdf)
 * [2026-12-29, 22:02:02](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp) - [oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 21:27:00](https://lobste.rs/s/dgxkqb/beandeck_z80_sbc_cyber_deck) - [BeanDeck: a Z80 SBC \"cyber deck\"](https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
@@ -23,7 +24,6 @@
 * [2026-12-29, 02:54:04](https://lobste.rs/s/gjg1w9/recovery_morris_worm_s_original_source) - [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 * [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 * [2026-12-28, 17:51:01](https://lobste.rs/s/fltubv/why_you_can_t_just_run_newer_os_on_your_phone) - [Why you can't just run a newer OS on your phone (or: Device trees considered harmful)](https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/)
-* [2026-12-28, 13:42:12](https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this) - [youre telling me a QR coded this?](https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this)
 * [2026-12-28, 11:08:43](https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport) - [Insecure RSA Keys in China's Passport-issuing certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
 
 ## [Archives](archives/index.md)

@@ -5,6 +5,7 @@
 ### [Archives](../../index.md) for [2026-12-29](index.md)
 
 * [2026-12-29, 23:36:59](https://lobste.rs/s/ybhsup/modem_citizens_unleashing_qualcomm_s) - [Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities](https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities)
+* [2026-12-29, 22:27:32](https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0) - [The First Collisions for MD5 + SHA-1 and MD5 + SHA-0](https://kpdyer.com/publications/dualcoll.pdf)
 * [2026-12-29, 22:02:02](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp) - [oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 21:55:43](https://lobste.rs/s/jhk96f/riemann) - [Riemann](https://gist.github.com/ontouchstart/2162dbe1521a6341b5cc13a359e4706d#file-riemann-md)
 * [2026-12-29, 21:28:44](https://lobste.rs/s/si0r0r/new_version_2_7_0) - [New in version 2.7.0](https://sbcl.org/news.html#2.7.0)
