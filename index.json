@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-31, 19:26:45",
-      "https://lobste.rs/s/kcebgg/dos95_new_32_bit_operating_system_can_run"
-    ],
-    [
-      "DOS95: A new 32-bit operating system that can run DOS, Classic MacOS and Unix apps",
-      "https://getdos95.com/"
-    ]
-  ],
-  [
-    [
       "2026-12-31, 18:26:15",
       "https://lobste.rs/s/leains/ruby_4_1_changes"
     ],
@@ -247,6 +237,16 @@
     [
       "The story of my reward check from Don Knuth",
       "https://mathstodon.xyz/@byorgey/117673139818437657"
+    ]
+  ],
+  [
+    [
+      "2026-12-30, 08:26:57",
+      "https://lobste.rs/s/hmqabp/why_i_love_julia"
+    ],
+    [
+      "Why I love Julia",
+      "https://blog.ofdisorder.de/blogs/006.html"
     ]
   ]
 ]
