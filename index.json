@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-31, 20:13:39",
+      "https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert"
+    ],
+    [
+      "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+      "https://zyghost.com/articles/expert-witness.html"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 19:55:40",
       "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n"
     ],
@@ -237,16 +247,6 @@
     [
       "Upgrading SSH keys",
       "https://hugovk.dev/blog/2026/upgrading-ssh-keys/"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 10:58:40",
-      "https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth"
-    ],
-    [
-      "The story of my reward check from Don Knuth",
-      "https://mathstodon.xyz/@byorgey/117673139818437657"
     ]
   ]
 ]
