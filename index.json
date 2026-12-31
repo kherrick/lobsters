@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-31, 00:47:14",
+      "https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions"
+    ],
+    [
+      "Cryptographic Algorithm Transitions",
+      "https://csrc.nist.gov/projects/crypto-transitions"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 00:07:36",
       "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me"
     ],
@@ -217,16 +227,6 @@
     [
       "The next wave of software innovation will come from removing layers",
       "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 13:14:05",
-      "https://lobste.rs/s/dcizs5/building_statically_typed_shell"
-    ],
-    [
-      "Building a statically typed shell",
-      "https://crowdhailer.me/2026-12-29/statically-typed-shell/"
     ]
   ],
   [
