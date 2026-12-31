@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 22:35:04](https://lobste.rs/s/ejjfrn/mac_i_want_is_linux) - [The Mac I Want is Linux](https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/)
 * [2026-12-31, 22:07:02](https://lobste.rs/s/bmhq40/no_one_knows_what_s_coming) - [No One Knows What’s Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/)
 * [2026-12-31, 21:55:45](https://lobste.rs/s/eh6zyr/contributing_firefox_2026) - [Contributing to Firefox in 2026](https://sajidanwar.com/blog/2026/contributing-to-firefox/)
 * [2026-12-31, 20:13:39](https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert) - [The Contract Is the DRM, or, That One Time I Was an Expert Witness](https://zyghost.com/articles/expert-witness.html)

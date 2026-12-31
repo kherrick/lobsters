@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-31, 22:07:02](https://lobste.rs/s/bmhq40/no_one_knows_what_s_coming) - [No One Knows What’s Coming](https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/)
+* [2026-12-31, 22:35:04](https://lobste.rs/s/ejjfrn/mac_i_want_is_linux) - [The Mac I Want is Linux](https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/)
 * [2026-12-31, 20:13:39](https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert) - [The Contract Is the DRM, or, That One Time I Was an Expert Witness](https://zyghost.com/articles/expert-witness.html)
 * [2026-12-31, 19:55:40](https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n) - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
 * [2026-12-31, 18:26:15](https://lobste.rs/s/leains/ruby_4_1_changes) - [Ruby 4.1 changes](https://rubyreferences.github.io/rubychanges/4.1.html)
