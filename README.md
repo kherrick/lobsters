@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 12:34:56](https://lobste.rs/s/k5ermq/where_find_me) - [Where to find me](https://fasterthanli.me/articles/where-to-find-me-2027)
 * [2026-12-31, 12:10:32](https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992) - [Two notes on notation (1992)](https://arxiv.org/abs/math/9205211)
 * [2026-12-31, 12:09:32](https://lobste.rs/s/emwepb/alpha_axp_memory_model_atomic_memory) - [The Alpha AXP: The memory model and atomic memory operations (2017)](https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/)
 * [2026-12-31, 11:01:34](https://lobste.rs/s/ajwokq/marketing_is_not_dirty_word) - [Marketing is not a dirty word](https://www.youtube.com/watch?v=tCgXqqw_aNk)
@@ -21,7 +22,6 @@
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
 * [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
-* [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
