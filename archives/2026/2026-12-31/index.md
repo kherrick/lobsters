@@ -4,6 +4,8 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 12:10:32](https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992) - [Two notes on notation (1992)](https://arxiv.org/abs/math/9205211)
+* [2026-12-31, 12:09:32](https://lobste.rs/s/emwepb/alpha_axp_memory_model_atomic_memory) - [The Alpha AXP: The memory model and atomic memory operations (2017)](https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/)
 * [2026-12-31, 11:01:34](https://lobste.rs/s/ajwokq/marketing_is_not_dirty_word) - [Marketing is not a dirty word](https://www.youtube.com/watch?v=tCgXqqw_aNk)
 * [2026-12-31, 10:02:48](https://lobste.rs/s/szojpw/lobsters_interview_with_doug_moen) - [Lobsters Interview with Doug Moen](https://alexalejandre.com/interviews/doug-moen/)
 * [2026-12-31, 10:02:48](https://lobste.rs/s/szojpw/everything_document_doug_moen_on_curv) - [Everything a Document: Doug Moen on Curv and STEPS](https://alexalejandre.com/interviews/doug-moen/)
