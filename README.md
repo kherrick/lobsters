@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 13:38:29](https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too) - [I send HTML email, and you probably should, too](https://roblillack.net/write-html-email)
 * [2026-12-31, 12:34:56](https://lobste.rs/s/k5ermq/where_find_me) - [Where to find me](https://fasterthanli.me/articles/where-to-find-me-2027)
 * [2026-12-31, 12:10:32](https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992) - [Two notes on notation (1992)](https://arxiv.org/abs/math/9205211)
 * [2026-12-31, 12:09:32](https://lobste.rs/s/emwepb/alpha_axp_memory_model_atomic_memory) - [The Alpha AXP: The memory model and atomic memory operations (2017)](https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/)
@@ -17,7 +18,6 @@
 * [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)
 * [2026-12-30, 17:33:10](https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage) - [A deep dive into an NSO zero-click iMessage exploit (2021)](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html)
 * [2026-12-30, 15:06:20](https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have) - [32 of the top 100 Clojure projects have licensing or provenance gaps](https://tomekw.com/clojure-licensing-gaps/)
-* [2026-12-30, 14:19:12](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027) - [London meetup - 24th Jan 2027](https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
 * [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)

@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 13:38:29](https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too) - [I send HTML email, and you probably should, too](https://roblillack.net/write-html-email)
 * [2026-12-31, 12:34:56](https://lobste.rs/s/k5ermq/where_find_me) - [Where to find me](https://fasterthanli.me/articles/where-to-find-me-2027)
 * [2026-12-31, 12:10:32](https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992) - [Two notes on notation (1992)](https://arxiv.org/abs/math/9205211)
 * [2026-12-31, 12:09:32](https://lobste.rs/s/emwepb/alpha_axp_memory_model_atomic_memory) - [The Alpha AXP: The memory model and atomic memory operations (2017)](https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/)
