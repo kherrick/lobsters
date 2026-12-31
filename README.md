@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 14:24:59](https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable) - [Maybe We're All A Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
 * [2026-12-31, 13:38:29](https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too) - [I send HTML email, and you probably should, too](https://roblillack.net/write-html-email)
 * [2026-12-31, 12:34:56](https://lobste.rs/s/k5ermq/where_find_me) - [Where to find me](https://fasterthanli.me/articles/where-to-find-me-2027)
 * [2026-12-31, 12:10:32](https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992) - [Two notes on notation (1992)](https://arxiv.org/abs/math/9205211)
@@ -24,7 +25,6 @@
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
-* [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 
 ## [Archives](archives/index.md)
 
