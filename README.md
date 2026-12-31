@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 02:27:41](https://lobste.rs/s/lilq3f/introduction_hyperdimensional) - [Introduction to Hyperdimensional Computing with Gistish](https://alexalejandre.com/programming/lisp/gistish-intro/)
 * [2026-12-31, 01:31:20](https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat) - [What's under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
 * [2026-12-31, 00:47:14](https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-31, 00:07:36](https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me) - [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
@@ -24,7 +25,6 @@
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
 * [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
-* [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 
 ## [Archives](archives/index.md)
 
