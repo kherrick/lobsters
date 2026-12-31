@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 16:04:45](https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring) - [Sysadmins: Just use RSA-4096 and stop caring](https://just-use-rsa-4096-and-stop-caring.com/)
 * [2026-12-31, 15:54:12](https://lobste.rs/s/cdtviq/bracket_abstraction_over_combinator) - [Bracket Abstraction over Combinator Graphs](https://www.krook.dev/posts/graphbracket/post.html)
 * [2026-12-31, 14:24:59](https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable) - [Maybe We're All A Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
 * [2026-12-31, 13:38:29](https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too) - [I send HTML email, and you probably should, too](https://roblillack.net/write-html-email)
