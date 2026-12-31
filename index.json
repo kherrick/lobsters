@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-31, 02:27:41",
+      "https://lobste.rs/s/lilq3f/introduction_hyperdimensional"
+    ],
+    [
+      "Introduction to Hyperdimensional Computing with Gistish",
+      "https://alexalejandre.com/programming/lisp/gistish-intro/"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 01:31:20",
       "https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat"
     ],
@@ -237,16 +247,6 @@
     [
       "Why is everyone excited to be unemployed?",
       "https://foal.neocities.org/post/llm_programming"
-    ]
-  ],
-  [
-    [
-      "2026-12-29, 01:08:58",
-      "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained"
-    ],
-    [
-      "Linux man-pages are no longer maintained due to lack of funding",
-      "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/"
     ]
   ]
 ]
