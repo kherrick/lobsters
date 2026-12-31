@@ -1,6 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-31, 18:47:31](https://lobste.rs/s/8w3ymm/performance_prompts) - [Performance Prompts](https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html)
+* [2026-12-31, 19:26:45](https://lobste.rs/s/kcebgg/dos95_new_32_bit_operating_system_can_run) - [DOS95: A new 32-bit operating system that can run DOS, Classic MacOS and Unix apps](https://getdos95.com/)
 * [2026-12-31, 18:26:15](https://lobste.rs/s/leains/ruby_4_1_changes) - [Ruby 4.1 changes](https://rubyreferences.github.io/rubychanges/4.1.html)
 * [2026-12-31, 17:51:55](https://lobste.rs/s/yapdmp/building_tiny_proof_checker) - [Building a tiny proof checker](https://bernsteinbear.com/blog/tiny-proof/)
 * [2026-12-31, 16:59:06](https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually) - [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI)
