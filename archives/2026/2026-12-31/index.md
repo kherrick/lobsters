@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 17:51:55](https://lobste.rs/s/yapdmp/building_tiny_proof_checker) - [Building a tiny proof checker](https://bernsteinbear.com/blog/tiny-proof/)
 * [2026-12-31, 17:05:44](https://lobste.rs/s/brorqz/what_new_us_guidance_on_cryptography) - [What the new US guidance on cryptography means for your SSH Keys ·](https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers)
 * [2026-12-31, 16:59:06](https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually) - [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI)
 * [2026-12-31, 16:52:31](https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
