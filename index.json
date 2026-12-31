@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-31, 19:55:40",
+      "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n"
+    ],
+    [
+      "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "https://orlp.net/blog/anchorsort/"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 18:26:15",
       "https://lobste.rs/s/leains/ruby_4_1_changes"
     ],
@@ -237,16 +247,6 @@
     [
       "The story of my reward check from Don Knuth",
       "https://mathstodon.xyz/@byorgey/117673139818437657"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 08:26:57",
-      "https://lobste.rs/s/hmqabp/why_i_love_julia"
-    ],
-    [
-      "Why I love Julia",
-      "https://blog.ofdisorder.de/blogs/006.html"
     ]
   ]
 ]
