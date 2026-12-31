@@ -1,16 +1,6 @@
 [
   [
     [
-      "2026-12-31, 17:05:44",
-      "https://lobste.rs/s/brorqz/what_new_us_guidance_on_cryptography"
-    ],
-    [
-      "What the new US guidance on cryptography means for your SSH Keys ·",
-      "https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers"
-    ]
-  ],
-  [
-    [
       "2026-12-31, 16:59:06",
       "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually"
     ],
@@ -107,6 +97,16 @@
     [
       "Two notes on notation (1992)",
       "https://arxiv.org/abs/math/9205211"
+    ]
+  ],
+  [
+    [
+      "2026-12-31, 12:09:32",
+      "https://lobste.rs/s/emwepb/alpha_axp_memory_model_atomic_memory"
+    ],
+    [
+      "The Alpha AXP: The memory model and atomic memory operations (2017)",
+      "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/"
     ]
   ],
   [
