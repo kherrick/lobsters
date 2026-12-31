@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 16:59:06](https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually) - [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI)
 * [2026-12-31, 16:52:31](https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
 * [2026-12-31, 16:50:12](https://lobste.rs/s/calwi4/from_finding_bugs_shipping_fixes_scaling) - [From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs](https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms)
 * [2026-12-31, 16:48:41](https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is) - [NetBSD with hardware 3d acceleration is working on the Wii U](https://mstdn.ca/@jmcneill/117878391142282560)
