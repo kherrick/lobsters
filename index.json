@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-31, 18:47:31",
+      "https://lobste.rs/s/8w3ymm/performance_prompts"
+    ],
+    [
+      "Performance Prompts",
+      "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 18:26:15",
       "https://lobste.rs/s/leains/ruby_4_1_changes"
     ],
@@ -37,16 +47,6 @@
     [
       "ChatGPT Desktop uploads local code with training and analytics off",
       "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
-    ]
-  ],
-  [
-    [
-      "2026-12-31, 16:50:12",
-      "https://lobste.rs/s/calwi4/from_finding_bugs_shipping_fixes_scaling"
-    ],
-    [
-      "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
-      "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms"
     ]
   ],
   [
