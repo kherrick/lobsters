@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 01:31:20](https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat) - [What's under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
 * [2026-12-31, 00:47:14](https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-31, 00:07:36](https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me) - [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
 * [2026-12-30, 23:12:33](https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus) - [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/)
@@ -19,7 +20,6 @@
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
 * [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
-* [2026-12-29, 22:02:02](https://lobste.rs/s/0jq2xi/oss_security_cve_2026_157840_confusedtcp) - [oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4](https://www.openwall.com/lists/oss-security/2026/12/29/9)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
