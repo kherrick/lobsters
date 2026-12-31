@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 20:13:39](https://lobste.rs/s/z0phqc/contract_is_drm_one_time_i_was_expert) - [The Contract Is the DRM, or, That One Time I Was an Expert Witness](https://zyghost.com/articles/expert-witness.html)
 * [2026-12-31, 19:55:40](https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n) - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
 * [2026-12-31, 18:26:15](https://lobste.rs/s/leains/ruby_4_1_changes) - [Ruby 4.1 changes](https://rubyreferences.github.io/rubychanges/4.1.html)
 * [2026-12-31, 17:51:55](https://lobste.rs/s/yapdmp/building_tiny_proof_checker) - [Building a tiny proof checker](https://bernsteinbear.com/blog/tiny-proof/)
@@ -24,7 +25,6 @@
 * [2026-12-30, 22:52:05](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector) - [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
-* [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
 
 ## [Archives](archives/index.md)
 
