@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 03:00:43](https://lobste.rs/s/aa6hsx/multistep_machines) - [Multistep Machines](https://blog.cofree.coffee/2026-12-30-multistep-machines/)
 * [2026-12-31, 02:27:41](https://lobste.rs/s/lilq3f/introduction_hyperdimensional) - [Introduction to Hyperdimensional Computing with Gistish](https://alexalejandre.com/programming/lisp/gistish-intro/)
 * [2026-12-31, 01:31:20](https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat) - [What's under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
 * [2026-12-31, 00:47:14](https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
@@ -19,7 +20,6 @@
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 * [2026-12-30, 06:40:17](https://lobste.rs/s/li5lgt/troomi_wireless_military_grade_security) - [Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice](https://pentester.ca/blog/troomi)
 * [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
-* [2026-12-30, 02:08:21](https://lobste.rs/s/e7iwsj/file_descriptors_with_strings_attached) - [File descriptors with strings attached](https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/)
 * [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
