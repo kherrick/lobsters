@@ -1,6 +1,26 @@
 [
   [
     [
+      "2026-12-31, 12:10:32",
+      "https://lobste.rs/s/bd3lrb/two_notes_on_notation_1992"
+    ],
+    [
+      "Two notes on notation (1992)",
+      "https://arxiv.org/abs/math/9205211"
+    ]
+  ],
+  [
+    [
+      "2026-12-31, 12:09:32",
+      "https://lobste.rs/s/emwepb/alpha_axp_memory_model_atomic_memory"
+    ],
+    [
+      "The Alpha AXP: The memory model and atomic memory operations (2017)",
+      "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 11:01:34",
       "https://lobste.rs/s/ajwokq/marketing_is_not_dirty_word"
     ],
@@ -91,16 +111,6 @@
   ],
   [
     [
-      "2026-12-30, 23:12:33",
-      "https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus"
-    ],
-    [
-      "TinyGo on a Macintosh Plus",
-      "https://dave.cheney.net/tinygo-m68k/"
-    ]
-  ],
-  [
-    [
       "2026-12-30, 23:09:34",
       "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"
     ],
@@ -167,16 +177,6 @@
     [
       "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
       "https://gleam.run/news/banning-zerover-and-verifying-semver/"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 12:10:24",
-      "https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew"
-    ],
-    [
-      "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
-      "https://kol-ot.org/en/"
     ]
   ],
   [
