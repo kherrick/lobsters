@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 18:47:31](https://lobste.rs/s/8w3ymm/performance_prompts) - [Performance Prompts](https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html)
 * [2026-12-31, 18:26:15](https://lobste.rs/s/leains/ruby_4_1_changes) - [Ruby 4.1 changes](https://rubyreferences.github.io/rubychanges/4.1.html)
 * [2026-12-31, 17:51:55](https://lobste.rs/s/yapdmp/building_tiny_proof_checker) - [Building a tiny proof checker](https://bernsteinbear.com/blog/tiny-proof/)
 * [2026-12-31, 17:05:44](https://lobste.rs/s/brorqz/what_new_us_guidance_on_cryptography) - [What the new US guidance on cryptography means for your SSH Keys ·](https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers)
