@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-31, 16:04:45",
+      "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
+    ],
+    [
+      "Sysadmins: Just use RSA-4096 and stop caring",
+      "https://just-use-rsa-4096-and-stop-caring.com/"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 15:54:12",
       "https://lobste.rs/s/cdtviq/bracket_abstraction_over_combinator"
     ],
@@ -57,16 +67,6 @@
     [
       "The Alpha AXP: The memory model and atomic memory operations (2017)",
       "https://devblogs.microsoft.com/oldnewthing/20170817-00/?p=96835/"
-    ]
-  ],
-  [
-    [
-      "2026-12-31, 11:01:34",
-      "https://lobste.rs/s/ajwokq/marketing_is_not_dirty_word"
-    ],
-    [
-      "Marketing is not a dirty word",
-      "https://www.youtube.com/watch?v=tCgXqqw_aNk"
     ]
   ],
   [
