@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-31](index.md)
 
+* [2026-12-31, 19:55:40](https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n) - [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)
 * [2026-12-31, 19:26:45](https://lobste.rs/s/kcebgg/dos95_new_32_bit_operating_system_can_run) - [DOS95: A new 32-bit operating system that can run DOS, Classic MacOS and Unix apps](https://getdos95.com/)
 * [2026-12-31, 18:47:31](https://lobste.rs/s/8w3ymm/performance_prompts) - [Performance Prompts](https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html)
 * [2026-12-31, 18:26:15](https://lobste.rs/s/leains/ruby_4_1_changes) - [Ruby 4.1 changes](https://rubyreferences.github.io/rubychanges/4.1.html)
