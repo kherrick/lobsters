@@ -1,5 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 16:52:31](https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+* [2026-12-31, 16:50:12](https://lobste.rs/s/calwi4/from_finding_bugs_shipping_fixes_scaling) - [From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs](https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms)
+* [2026-12-31, 16:48:41](https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is) - [NetBSD with hardware 3d acceleration is working on the Wii U](https://mstdn.ca/@jmcneill/117878391142282560)
 * [2026-12-31, 16:04:45](https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring) - [Sysadmins: Just use RSA-4096 and stop caring](https://just-use-rsa-4096-and-stop-caring.com/)
 * [2026-12-31, 15:54:12](https://lobste.rs/s/cdtviq/bracket_abstraction_over_combinator) - [Bracket Abstraction over Combinator Graphs](https://www.krook.dev/posts/graphbracket/post.html)
 * [2026-12-31, 14:24:59](https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable) - [Maybe We're All A Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
@@ -18,13 +21,10 @@
 * [2026-12-30, 23:09:34](https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos) - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:52:05](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector) - [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
 * [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)
-* [2026-12-30, 17:33:10](https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage) - [A deep dive into an NSO zero-click iMessage exploit (2021)](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
 * [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
 * [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
-* [2026-12-30, 03:20:37](https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025) - [String operations are evil (2025)](https://boppreh.com/strings)
-* [2026-12-30, 01:32:46](https://lobste.rs/s/yyyevd/i_m_leaving_github_personally) - [I'm Leaving GitHub, Personally](https://matthewsanabria.com/posts/leaving-github-personally/)
 
 ## [Archives](archives/index.md)
 
