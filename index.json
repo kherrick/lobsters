@@ -1,6 +1,16 @@
 [
   [
     [
+      "2026-12-31, 18:26:15",
+      "https://lobste.rs/s/leains/ruby_4_1_changes"
+    ],
+    [
+      "Ruby 4.1 changes",
+      "https://rubyreferences.github.io/rubychanges/4.1.html"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 17:51:55",
       "https://lobste.rs/s/yapdmp/building_tiny_proof_checker"
     ],
@@ -237,16 +247,6 @@
     [
       "The story of my reward check from Don Knuth",
       "https://mathstodon.xyz/@byorgey/117673139818437657"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 08:26:57",
-      "https://lobste.rs/s/hmqabp/why_i_love_julia"
-    ],
-    [
-      "Why I love Julia",
-      "https://blog.ofdisorder.de/blogs/006.html"
     ]
   ]
 ]
