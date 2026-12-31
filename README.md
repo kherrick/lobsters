@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 00:47:14](https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-31, 00:07:36](https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me) - [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
 * [2026-12-30, 23:09:34](https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos) - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:52:05](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector) - [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
@@ -22,7 +23,6 @@
 * [2026-12-29, 20:41:35](https://lobste.rs/s/ldpnxo/glibc_local_privilege_escalation_bug) - [glibc local privilege escalation bug](https://wakefield.co/research/glibc-local-privilege-escalation)
 * [2026-12-29, 17:00:23](https://lobste.rs/s/zlspto/niri_v26_12_released) - [niri v26.12 released](https://mastodon.online/@YaLTeR/117870110467920545)
 * [2026-12-29, 15:20:08](https://lobste.rs/s/ohjgm2/next_wave_software_innovation_will_come) - [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
-* [2026-12-29, 13:14:05](https://lobste.rs/s/dcizs5/building_statically_typed_shell) - [Building a statically typed shell](https://crowdhailer.me/2026-12-29/statically-typed-shell/)
 * [2026-12-29, 10:21:24](https://lobste.rs/s/b4ne78/why_is_everyone_excited_be_unemployed) - [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming)
 * [2026-12-29, 01:08:58](https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained) - [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
 
