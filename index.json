@@ -1,6 +1,36 @@
 [
   [
     [
+      "2026-12-31, 16:52:31",
+      "https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with"
+    ],
+    [
+      "ChatGPT Desktop uploads local code with training and analytics off",
+      "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    ]
+  ],
+  [
+    [
+      "2026-12-31, 16:50:12",
+      "https://lobste.rs/s/calwi4/from_finding_bugs_shipping_fixes_scaling"
+    ],
+    [
+      "From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs",
+      "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms"
+    ]
+  ],
+  [
+    [
+      "2026-12-31, 16:48:41",
+      "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is"
+    ],
+    [
+      "NetBSD with hardware 3d acceleration is working on the Wii U",
+      "https://mstdn.ca/@jmcneill/117878391142282560"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 16:04:45",
       "https://lobste.rs/s/qudndk/sysadmins_just_use_rsa_4096_stop_caring"
     ],
@@ -181,16 +211,6 @@
   ],
   [
     [
-      "2026-12-30, 17:33:10",
-      "https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage"
-    ],
-    [
-      "A deep dive into an NSO zero-click iMessage exploit (2021)",
-      "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html"
-    ]
-  ],
-  [
-    [
       "2026-12-30, 13:00:26",
       "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
     ],
@@ -227,26 +247,6 @@
     [
       "Why I love Julia",
       "https://blog.ofdisorder.de/blogs/006.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 03:20:37",
-      "https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025"
-    ],
-    [
-      "String operations are evil (2025)",
-      "https://boppreh.com/strings"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 01:32:46",
-      "https://lobste.rs/s/yyyevd/i_m_leaving_github_personally"
-    ],
-    [
-      "I'm Leaving GitHub, Personally",
-      "https://matthewsanabria.com/posts/leaving-github-personally/"
     ]
   ]
 ]
