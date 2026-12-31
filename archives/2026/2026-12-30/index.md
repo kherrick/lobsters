@@ -4,6 +4,7 @@
 
 ### [Archives](../../index.md) for [2026-12-30](index.md)
 
+* [2026-12-30, 23:12:33](https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus) - [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/)
 * [2026-12-30, 23:09:34](https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos) - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:52:05](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector) - [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
 * [2026-12-30, 22:46:17](https://lobste.rs/s/kvklwz/nsa_just_dropped_more_info_on) - [The NSA just dropped more info on cryptography breakthroughs and urging everyone to migrate to PQC](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)

@@ -1,8 +1,8 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
-* [2026-12-31, 01:31:20](https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat) - [What's under VLC's Santa Hat?](https://priyavr.at/blog/vlc-santa-hat/)
 * [2026-12-31, 00:47:14](https://lobste.rs/s/pos6bh/cryptographic_algorithm_transitions) - [Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
 * [2026-12-31, 00:07:36](https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me) - [I just stole $960 from the lemmy.1095.me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
+* [2026-12-30, 23:12:33](https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus) - [TinyGo on a Macintosh Plus](https://dave.cheney.net/tinygo-m68k/)
 * [2026-12-30, 23:09:34](https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos) - [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
 * [2026-12-30, 22:52:05](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector) - [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
 * [2026-12-30, 20:01:03](https://lobste.rs/s/volb7w/break_die) - [Break or die](https://fzakaria.com/2026/12/30/break-or-die)
