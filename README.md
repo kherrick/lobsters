@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 15:54:12](https://lobste.rs/s/cdtviq/bracket_abstraction_over_combinator) - [Bracket Abstraction over Combinator Graphs](https://www.krook.dev/posts/graphbracket/post.html)
 * [2026-12-31, 14:24:59](https://lobste.rs/s/0sdx8h/maybe_we_re_all_bit_liable) - [Maybe We're All A Bit Liable?](https://leejo.github.io/2026/12/31/liability/)
 * [2026-12-31, 13:38:29](https://lobste.rs/s/xgv2np/i_send_html_email_you_probably_should_too) - [I send HTML email, and you probably should, too](https://roblillack.net/write-html-email)
 * [2026-12-31, 12:34:56](https://lobste.rs/s/k5ermq/where_find_me) - [Where to find me](https://fasterthanli.me/articles/where-to-find-me-2027)
@@ -18,7 +19,6 @@
 * [2026-12-30, 22:52:05](https://lobste.rs/s/erkoqx/drawing_2d_sdfs_as_if_they_were_vector) - [Drawing 2D SDFs as if they were vector shapes](https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/)
 * [2026-12-30, 17:38:27](https://lobste.rs/s/fzmi8w/fonts_can_do_what) - [Fonts can do WHAT?](https://techiavellian.com/fonts-can-do-what/)
 * [2026-12-30, 17:33:10](https://lobste.rs/s/malllr/deep_dive_into_nso_zero_click_imessage) - [A deep dive into an NSO zero-click iMessage exploit (2021)](https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html)
-* [2026-12-30, 15:06:20](https://lobste.rs/s/7lniyd/32_top_100_clojure_projects_have) - [32 of the top 100 Clojure projects have licensing or provenance gaps](https://tomekw.com/clojure-licensing-gaps/)
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
 * [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
