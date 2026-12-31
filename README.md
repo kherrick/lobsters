@@ -1,5 +1,6 @@
 # [Lobsters](https://kherrick.github.io/lobsters/)
 
+* [2026-12-31, 18:26:15](https://lobste.rs/s/leains/ruby_4_1_changes) - [Ruby 4.1 changes](https://rubyreferences.github.io/rubychanges/4.1.html)
 * [2026-12-31, 17:51:55](https://lobste.rs/s/yapdmp/building_tiny_proof_checker) - [Building a tiny proof checker](https://bernsteinbear.com/blog/tiny-proof/)
 * [2026-12-31, 16:59:06](https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually) - [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI)
 * [2026-12-31, 16:52:31](https://lobste.rs/s/wmwpyr/chatgpt_desktop_uploads_local_code_with) - [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
@@ -24,7 +25,6 @@
 * [2026-12-30, 13:00:26](https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam) - [Banning ZeroVer and verifying SemVer | Gleam v1.20.0](https://gleam.run/news/banning-zerover-and-verifying-semver/)
 * [2026-12-30, 12:03:40](https://lobste.rs/s/cyikc0/upgrading_ssh_keys) - [Upgrading SSH keys](https://hugovk.dev/blog/2026/upgrading-ssh-keys/)
 * [2026-12-30, 10:58:40](https://lobste.rs/s/t48tin/story_my_reward_check_from_don_knuth) - [The story of my reward check from Don Knuth](https://mathstodon.xyz/@byorgey/117673139818437657)
-* [2026-12-30, 08:26:57](https://lobste.rs/s/hmqabp/why_i_love_julia) - [Why I love Julia](https://blog.ofdisorder.de/blogs/006.html)
 
 ## [Archives](archives/index.md)
 
