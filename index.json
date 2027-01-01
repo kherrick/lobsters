@@ -1,6 +1,56 @@
 [
   [
     [
+      "2027-01-01, 18:54:41",
+      "https://lobste.rs/s/zautck/lisp_interpreter_sql"
+    ],
+    [
+      "Lisp interpreter in SQL",
+      "https://explainextended.com/2025/12/31/happy-new-year-17/"
+    ]
+  ],
+  [
+    [
+      "2027-01-01, 18:20:05",
+      "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai"
+    ],
+    [
+      "Doing more with less in the age of AI",
+      "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/"
+    ]
+  ],
+  [
+    [
+      "2027-01-01, 16:26:41",
+      "https://lobste.rs/s/yfugv7/hash_table_for_data_intensive_work"
+    ],
+    [
+      "A Hash Table for Data-Intensive Work",
+      "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/"
+    ]
+  ],
+  [
+    [
+      "2027-01-01, 15:49:15",
+      "https://lobste.rs/s/gmvfn9/qubes_virtio_gpu_technical_preview"
+    ],
+    [
+      "Qubes virtio-gpu Technical Preview",
+      "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790"
+    ]
+  ],
+  [
+    [
+      "2027-01-01, 14:13:39",
+      "https://lobste.rs/s/m0faiw/functor_applicative_monad"
+    ],
+    [
+      "Functor, Applicative, Monad",
+      "https://vitez.me/functor-applicative-monad"
+    ]
+  ],
+  [
+    [
       "2027-01-01, 11:47:46",
       "https://lobste.rs/s/hfeqfj/solving_advent_code_amplification"
     ],
@@ -61,16 +111,6 @@
   ],
   [
     [
-      "2026-12-31, 23:56:15",
-      "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex"
-    ],
-    [
-      "Meta: Should Lobsters allow LaTeX in comments?",
-      "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex"
-    ]
-  ],
-  [
-    [
       "2026-12-31, 22:35:04",
       "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux"
     ],
@@ -107,16 +147,6 @@
     [
       "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
       "https://orlp.net/blog/anchorsort/"
-    ]
-  ],
-  [
-    [
-      "2026-12-31, 18:26:15",
-      "https://lobste.rs/s/leains/ruby_4_1_changes"
-    ],
-    [
-      "Ruby 4.1 changes",
-      "https://rubyreferences.github.io/rubychanges/4.1.html"
     ]
   ],
   [
@@ -211,42 +241,12 @@
   ],
   [
     [
-      "2026-12-31, 07:19:40",
-      "https://lobste.rs/s/ousfca/permacomputing_101_2025"
-    ],
-    [
-      "permacomputing 101 (2025)",
-      "https://100r.co/site/permacomputing_101.html"
-    ]
-  ],
-  [
-    [
       "2026-12-31, 00:07:36",
       "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me"
     ],
     [
       "I just stole $960 from the lemmy.1095.me spambots",
       "https://fedia.io/m/fediverse@lemmy.world/t/4716636"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 23:09:34",
-      "https://lobste.rs/s/oycu6b/how_install_anubis_on_steamos"
-    ],
-    [
-      "How to install Anubis on SteamOS",
-      "https://xeiaso.net/blog/2026/anubis-steam-deck/"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 13:00:26",
-      "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
-    ],
-    [
-      "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-      "https://gleam.run/news/banning-zerover-and-verifying-semver/"
     ]
   ]
 ]
