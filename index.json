@@ -1,6 +1,26 @@
 [
   [
     [
+      "2027-01-01, 00:34:36",
+      "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025"
+    ],
+    [
+      "Cookies refreshed: RFC 10025",
+      "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/"
+    ]
+  ],
+  [
+    [
+      "2026-12-31, 23:56:15",
+      "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex"
+    ],
+    [
+      "Meta: Should Lobsters allow LaTeX in comments?",
+      "https://lobste.rs/s/aosbir/meta_should_lobsters_allow_latex"
+    ]
+  ],
+  [
+    [
       "2026-12-31, 22:35:04",
       "https://lobste.rs/s/ejjfrn/mac_i_want_is_linux"
     ],
@@ -171,16 +191,6 @@
   ],
   [
     [
-      "2026-12-31, 02:27:41",
-      "https://lobste.rs/s/lilq3f/introduction_hyperdimensional"
-    ],
-    [
-      "Introduction to Hyperdimensional Computing with Gistish",
-      "https://alexalejandre.com/programming/lisp/gistish-intro/"
-    ]
-  ],
-  [
-    [
       "2026-12-31, 01:31:20",
       "https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat"
     ],
@@ -237,16 +247,6 @@
     [
       "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
       "https://gleam.run/news/banning-zerover-and-verifying-semver/"
-    ]
-  ],
-  [
-    [
-      "2026-12-30, 12:03:40",
-      "https://lobste.rs/s/cyikc0/upgrading_ssh_keys"
-    ],
-    [
-      "Upgrading SSH keys",
-      "https://hugovk.dev/blog/2026/upgrading-ssh-keys/"
     ]
   ]
 ]
