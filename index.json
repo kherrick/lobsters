@@ -1,6 +1,36 @@
 [
   [
     [
+      "2027-01-02, 19:01:48",
+      "https://lobste.rs/s/vmor4l/inbox_zero_for_privacy_not_productivity"
+    ],
+    [
+      "Inbox Zero for Privacy, not Productivity",
+      "https://マリウス.com/inbox-zero-for-privacy-not-productivity/"
+    ]
+  ],
+  [
+    [
+      "2027-01-02, 17:25:34",
+      "https://lobste.rs/s/fnmqe9/please_reconsider_allowing_bare_repo"
+    ],
+    [
+      "Please reconsider allowing bare repo links",
+      "https://lobste.rs/s/fnmqe9/please_reconsider_allowing_bare_repo"
+    ]
+  ],
+  [
+    [
+      "2027-01-02, 15:15:14",
+      "https://lobste.rs/s/0dbqlo/navigating_future_open_source"
+    ],
+    [
+      "Navigating The Future Of Open Source",
+      "https://www.aeracode.org/2027/01/02/navigating-future-open-source/"
+    ]
+  ],
+  [
+    [
       "2027-01-02, 14:21:12",
       "https://lobste.rs/s/jgeomz/owl_alt_linux_mitigated_glibc_s_output"
     ],
@@ -37,16 +67,6 @@
     [
       "oss-security - Secureboot bypass using shim >=15.7",
       "https://www.openwall.com/lists/oss-security/2027/01/02/2"
-    ]
-  ],
-  [
-    [
-      "2027-01-02, 12:42:45",
-      "https://lobste.rs/s/dpyq51/6k_monitors"
-    ],
-    [
-      "6K Monitors",
-      "https://etbe.coker.com.au/2027/01/01/6k-monitors/"
     ]
   ],
   [
@@ -97,16 +117,6 @@
     [
       "Savia 84LP homebrew Z80 trainer",
       "https://alex-j-lowry.github.io/savia84l.html"
-    ]
-  ],
-  [
-    [
-      "2027-01-02, 07:54:58",
-      "https://lobste.rs/s/kujhxj/thunderbolt_runtime_for_bolt_scripting"
-    ],
-    [
-      "Thunderbolt: a runtime for the Bolt scripting language",
-      "https://sr.ht/~sircmpwn/thunderbolt/"
     ]
   ],
   [
@@ -217,16 +227,6 @@
     [
       "The Mac I Want is Linux",
       "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/"
-    ]
-  ],
-  [
-    [
-      "2026-12-31, 16:48:41",
-      "https://lobste.rs/s/3lymhc/netbsd_with_hardware_3d_acceleration_is"
-    ],
-    [
-      "NetBSD with hardware 3d acceleration is working on the Wii U",
-      "https://mstdn.ca/@jmcneill/117878391142282560"
     ]
   ],
   [
