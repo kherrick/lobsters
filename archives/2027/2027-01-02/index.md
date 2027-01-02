@@ -4,6 +4,9 @@
 
 ### [Archives](../../index.md) for [2027-01-02](index.md)
 
+* [2027-01-02, 19:01:48](https://lobste.rs/s/vmor4l/inbox_zero_for_privacy_not_productivity) - [Inbox Zero for Privacy, not Productivity](https://マリウス.com/inbox-zero-for-privacy-not-productivity/)
+* [2027-01-02, 17:25:34](https://lobste.rs/s/fnmqe9/please_reconsider_allowing_bare_repo) - [Please reconsider allowing bare repo links](https://lobste.rs/s/fnmqe9/please_reconsider_allowing_bare_repo)
+* [2027-01-02, 15:15:14](https://lobste.rs/s/0dbqlo/navigating_future_open_source) - [Navigating The Future Of Open Source](https://www.aeracode.org/2027/01/02/navigating-future-open-source/)
 * [2027-01-02, 14:21:12](https://lobste.rs/s/jgeomz/owl_alt_linux_mitigated_glibc_s_output) - [Owl/ALT Linux mitigated glibc's OUTPUT_CHARSET bug 20 years ago](https://www.openwall.com/lists/oss-security/2026/12/31/4)
 * [2027-01-02, 14:10:29](https://lobste.rs/s/m2nkwt/how_did_apple_silicon_get_50_faster_three) - [How did Apple Silicon get 50% faster in three years?](https://lemire.me/blog/2026/09/19/how-did-apple-silicon-get-50-faster-in-three-years/)
 * [2027-01-02, 13:56:47](https://lobste.rs/s/5q18vv/gleam_wrapped) - [Gleam wrapped](https://giacomocavalieri.me/writing/gleam-wrapped-2026)
