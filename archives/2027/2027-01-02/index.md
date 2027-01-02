@@ -4,6 +4,17 @@
 
 ### [Archives](../../index.md) for [2027-01-02](index.md)
 
+* [2027-01-02, 14:21:12](https://lobste.rs/s/jgeomz/owl_alt_linux_mitigated_glibc_s_output) - [Owl/ALT Linux mitigated glibc's OUTPUT_CHARSET bug 20 years ago](https://www.openwall.com/lists/oss-security/2026/12/31/4)
+* [2027-01-02, 14:10:29](https://lobste.rs/s/m2nkwt/how_did_apple_silicon_get_50_faster_three) - [How did Apple Silicon get 50% faster in three years?](https://lemire.me/blog/2026/09/19/how-did-apple-silicon-get-50-faster-in-three-years/)
+* [2027-01-02, 13:56:47](https://lobste.rs/s/5q18vv/gleam_wrapped) - [Gleam wrapped](https://giacomocavalieri.me/writing/gleam-wrapped-2026)
+* [2027-01-02, 13:19:06](https://lobste.rs/s/hwzxj9/oss_security_secureboot_bypass_using) - [oss-security - Secureboot bypass using shim >=15.7](https://www.openwall.com/lists/oss-security/2027/01/02/2)
+* [2027-01-02, 12:42:45](https://lobste.rs/s/dpyq51/6k_monitors) - [6K Monitors](https://etbe.coker.com.au/2027/01/01/6k-monitors/)
+* [2027-01-02, 10:52:17](https://lobste.rs/s/ju2ymr/spacex_odyssey_hacking_starlink_user) - [A SpaceX Odyssey: Hacking the Starlink User Terminal](https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal)
+* [2027-01-02, 10:51:01](https://lobste.rs/s/g72n30/blood_language_more_sweat_tears_than) - [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+* [2027-01-02, 10:41:18](https://lobste.rs/s/zuu3nm/credcheck_v6_1_has_been_released) - [credcheck v6.1 has been released](https://www.postgresql.org/about/news/credcheck-v61-has-been-released-3511/)
+* [2027-01-02, 10:07:28](https://lobste.rs/s/l2ci2i/how_why_windows_3_1_used_vga_latches_draw) - [How and why Windows 3.1 used VGA latches to draw window outlines](https://www.vidarholen.net/contents/blog/vga-latches/)
+* [2027-01-02, 09:26:46](https://lobste.rs/s/jyylr5/savia_84lp_homebrew_z80_trainer) - [Savia 84LP homebrew Z80 trainer](https://alex-j-lowry.github.io/savia84l.html)
+* [2027-01-02, 07:54:58](https://lobste.rs/s/kujhxj/thunderbolt_runtime_for_bolt_scripting) - [Thunderbolt: a runtime for the Bolt scripting language](https://sr.ht/~sircmpwn/thunderbolt/)
 * [2027-01-02, 06:25:11](https://lobste.rs/s/srglcb/busy_three_months) - [a busy three months](https://bal-e.org/speed/krabby/2027/a-busy-three-months/)
 * [2027-01-02, 03:37:00](https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag) - [meta: Add a neutral \"I disagree\" flag](https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag)
 * [2027-01-02, 00:23:53](https://lobste.rs/s/q122zg/synthesis_algorithmic_systems_1966) - [The synthesis of algorithmic systems (1966)](https://dl.acm.org/doi/10.1145/1283920.1283921)
