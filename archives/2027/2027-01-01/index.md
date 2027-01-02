@@ -4,10 +4,13 @@
 
 ### [Archives](../../index.md) for [2027-01-01](index.md)
 
+* [2027-01-01, 21:08:58](https://lobste.rs/s/qnnvqr/lean_introduction_dependent_types) - [A Lean introduction to dependent types](https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/)
+* [2027-01-01, 20:22:54](https://lobste.rs/s/kffs8c/pg_statement_rollback_v1_7_has_been) - [pg_statement_rollback v1.7 has been released](https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/)
 * [2027-01-01, 18:54:41](https://lobste.rs/s/zautck/lisp_interpreter_sql) - [Lisp interpreter in SQL](https://explainextended.com/2025/12/31/happy-new-year-17/)
 * [2027-01-01, 18:20:05](https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai) - [Doing more with less in the age of AI](https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/)
 * [2027-01-01, 16:26:41](https://lobste.rs/s/yfugv7/hash_table_for_data_intensive_work) - [A Hash Table for Data-Intensive Work](https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/)
 * [2027-01-01, 15:49:15](https://lobste.rs/s/gmvfn9/qubes_virtio_gpu_technical_preview) - [Qubes virtio-gpu Technical Preview](https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790)
+* [2027-01-01, 15:22:21](https://lobste.rs/s/y8xygr/agents_don_t_hallucinate) - [Agents Don’t Hallucinate](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)
 * [2027-01-01, 14:13:39](https://lobste.rs/s/m0faiw/functor_applicative_monad) - [Functor, Applicative, Monad](https://vitez.me/functor-applicative-monad)
 * [2027-01-01, 11:47:46](https://lobste.rs/s/hfeqfj/solving_advent_code_amplification) - [Solving Advent of Code “Amplification Circuit” in Co](https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/)
 * [2027-01-01, 11:16:13](https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend) - [What are you doing this weekend?](https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend)
