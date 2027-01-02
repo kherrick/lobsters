@@ -1,6 +1,26 @@
 [
   [
     [
+      "2027-01-02, 06:25:11",
+      "https://lobste.rs/s/srglcb/busy_three_months"
+    ],
+    [
+      "a busy three months",
+      "https://bal-e.org/speed/krabby/2027/a-busy-three-months/"
+    ]
+  ],
+  [
+    [
+      "2027-01-02, 03:37:00",
+      "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag"
+    ],
+    [
+      "meta: Add a neutral \"I disagree\" flag",
+      "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag"
+    ]
+  ],
+  [
+    [
       "2027-01-02, 00:23:53",
       "https://lobste.rs/s/q122zg/synthesis_algorithmic_systems_1966"
     ],
@@ -47,16 +67,6 @@
     [
       "Doing more with less in the age of AI",
       "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/"
-    ]
-  ],
-  [
-    [
-      "2027-01-01, 16:26:41",
-      "https://lobste.rs/s/yfugv7/hash_table_for_data_intensive_work"
-    ],
-    [
-      "A Hash Table for Data-Intensive Work",
-      "https://consurgent.net/blog/2026-12-31-a-hash-table-for-data-intensive-work/"
     ]
   ],
   [
@@ -157,16 +167,6 @@
     [
       "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
       "https://zyghost.com/articles/expert-witness.html"
-    ]
-  ],
-  [
-    [
-      "2026-12-31, 19:55:40",
-      "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n"
-    ],
-    [
-      "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "https://orlp.net/blog/anchorsort/"
     ]
   ],
   [
